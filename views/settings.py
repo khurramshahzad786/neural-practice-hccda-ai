@@ -30,7 +30,8 @@ def render() -> None:
     s = L.ss()
     cfg = s.settings
     ui.page_header("Settings", "Customise your learning experience.", crumb="Settings")
-    general, appearance, ai, privacy = st.tabs(["⚙️ General", "🎨 Appearance", "🤖 AI Tutor", "🔒 Privacy & data"])
+    general, appearance, ai, privacy = st.tabs([":material/tune: General", ":material/palette: Appearance",
+                                                 ":material/smart_toy: AI Tutor", ":material/lock: Privacy & data"])
 
     with general:
         keys = L.section_keys()
@@ -51,8 +52,9 @@ def render() -> None:
     with appearance:
         options = ["light", "dark", "system"]
         st.radio("Theme", options, index=options.index(ui.theme()), key="set_theme", horizontal=True,
-                 format_func={"light": "☀️ Light", "dark": "🌙 Dark", "system": "💻 System"}.get, on_change=_set_theme)
-        st.caption("System follows your device's light/dark setting. You can also switch with ☀️ | 🌙 at the top "
+                 format_func={"light": ":material/light_mode: Light", "dark": ":material/dark_mode: Dark",
+                              "system": ":material/computer: System"}.get, on_change=_set_theme)
+        st.caption("System follows your device's light/dark setting. You can also switch with the light/dark control at the top "
                    "of each page.")
 
     with ai:
@@ -66,7 +68,7 @@ def render() -> None:
             "- **Your API key** is never shown, logged or saved to disk, and is only sent to the AI provider you chose.\n"
             f"- **Right now:** {len(s.history)} finished session(s), {len(s.bookmarks)} bookmark(s), "
             f"{len(s.mistakes)} mistake(s), API key {'saved' if s.get('tutor_key') else 'not set'}.")
-        st.button("🗑 Clear all my data now", key="set_clear", type="primary", on_click=_clear_all)
+        st.button("Clear all my data now", key="set_clear", type="primary", icon=":material/delete:", on_click=_clear_all)
         if s.get("settings_notice"):
             st.success(s.pop("settings_notice"))
     ui.footer()

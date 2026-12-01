@@ -64,6 +64,6 @@ if L.ss().get("_page") not in (None, current):
 L.ss()._page = current
 
 with st.sidebar:
-    ui.html_block('<div class="np-side-note">🔒 Session-only: progress and your AI key are deleted when you close '
+    ui.html_block(f'<div class="np-side-note">{ui.icon("lock")} Session-only: progress and your AI key are deleted when you close '
                   "or refresh this tab.</div>")
 nav.run()

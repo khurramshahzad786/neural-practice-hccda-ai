@@ -32,7 +32,7 @@ def question_list(ids: list[str], key: str, show_answers: bool, note: dict[str, 
                                       "Correct" if i in q["answer"] else "") for i, o in enumerate(q["options"])]
                 ui.html_block("".join(rows) + ui.explanation_block(q))
             saved = qid in L.ss().bookmarks
-            st.button("🔖 Remove bookmark" if saved else "🔖 Bookmark", key=f"{key}_bm_{qid}",
+            st.button("Remove bookmark" if saved else "Bookmark", key=f"{key}_bm_{qid}", icon=":material/bookmark:",
                       on_click=L.toggle_bookmark, args=(qid,))
     if pages > 1:
         with st.container(key=f"row_{key}_pager"):
@@ -62,7 +62,7 @@ def render_bank() -> None:
         ids = [qid for qid in ids if needle in _norm(" ".join([L.BANK[qid]["question"], *L.BANK[qid]["options"],
                                                                 L.BANK[qid].get("explanation", "")]))]
     if not ids:
-        ui.empty_state("🔎", "No questions found", "Try a different search or clear the filters.")
+        ui.empty_state("search_off", "No questions found", "Try a different search or clear the filters.")
     else:
         if st.session_state.get("_bank_sig") != (query, tuple(sources), tuple(types)):
             st.session_state["_bank_sig"] = (query, tuple(sources), tuple(types))
@@ -76,10 +76,11 @@ def render_bookmarks() -> None:
     ui.page_header("Bookmarks", "Questions you saved during exams or in the Question Bank.", crumb="Bookmarks")
     ids = [qid for qid in L.BANK if qid in s.bookmarks]
     if not ids:
-        ui.empty_state("🔖", "No bookmarks yet", "Tap 🔖 Bookmark on any question to save it here. Bookmarks last "
+        ui.empty_state("bookmark", "No bookmarks yet", "Tap Bookmark on any question to save it here. Bookmarks last "
                        "for this browser session.")
     else:
-        st.button(f"▶  Practise my {len(ids)} bookmarked question(s)", key="bm_practice", type="primary",
+        st.button(f"Practise my {len(ids)} bookmarked question(s)", key="bm_practice", type="primary",
+                  icon=":material/play_arrow:",
                   on_click=L.start_exam, kwargs=dict(title="Bookmarked questions", ids=ids))
         question_list(ids, "bm", True)
     ui.footer()
@@ -91,9 +92,9 @@ def render_mistakes() -> None:
                    crumb="Mistake Notebook")
     ids = sorted((qid for qid in s.mistakes if qid in L.BANK), key=lambda q: -s.mistakes[q])
     if not ids:
-        ui.empty_state("📝", "No mistakes recorded", "Finish an exam and any wrong answers will appear here.")
+        ui.empty_state("task_alt", "No mistakes recorded", "Finish an exam and any wrong answers will appear here.")
     else:
-        st.button(f"▶  Practise my {len(ids)} mistake(s)", key="mk_practice", type="primary",
+        st.button(f"Practise my {len(ids)} mistake(s)", key="mk_practice", type="primary", icon=":material/play_arrow:",
                   on_click=L.start_exam, kwargs=dict(title="Mistake Notebook practice", ids=ids))
         notes = {qid: f"wrong {s.mistakes[qid]}×" for qid in ids}
         question_list(ids, "mk", True, notes)

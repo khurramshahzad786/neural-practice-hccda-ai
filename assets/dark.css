@@ -27,3 +27,7 @@
 [data-testid="stChatInput"] textarea, [data-testid="stChatInput"] > div{background:var(--np-card) !important;color:var(--np-ink) !important}
 [data-testid="stBottom"] > div{background:var(--np-bg) !important}
 [data-testid="stDataFrame"]{filter:invert(.9) hue-rotate(180deg)}
+[data-testid="stButtonGroup"] button[aria-checked="true"]{background:var(--np-sel-bg) !important;border-color:var(--np-brand) !important}
+[data-testid="stButtonGroup"] button[aria-checked="true"] p{color:var(--np-sel-ink) !important}
+.st-key-theme_box [data-testid="stButtonGroup"] button[aria-checked="true"]{background:var(--np-brand) !important}
+.st-key-theme_box [data-testid="stButtonGroup"] button[aria-checked="true"] *{color:#fff !important}

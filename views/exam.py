@@ -7,7 +7,7 @@ import streamlit as st
 import logic as L
 import ui
 
-FILTERS = {"all": "All", "answered": "Answered", "flagged": "Flagged", "open": "Left"}
+FILTERS = {"all": "All", "answered": "Done", "flagged": "Flagged", "open": "Left"}
 
 
 def go(page: str) -> None:
@@ -55,7 +55,7 @@ def header(pos: int, total: int) -> None:
             if L.is_mock():
                 countdown()
         flagged = pos in s.flags
-        c3.button("🚩" if flagged else "⚑", key=f"flag_{s.run}", help="Flag this question for review",
+        c3.button("", icon=":material/flag:", key=f"flag_{s.run}", help="Flag this question for review",
                   on_click=L.toggle_flag, args=(pos,), type="primary" if flagged else "secondary")
         c4.button("A+" if not s.get("font_big") else "A−", key="font_btn", help="Larger or smaller text",
                   on_click=toggle_big)
@@ -87,16 +87,18 @@ def question_panel(pos: int, total: int) -> None:
         c1.button("← Previous", key=f"prev_{s.run}", width="stretch", disabled=pos == 0, on_click=L.goto,
                   args=(pos - 1,))
         bookmarked = item["qid"] in s.bookmarks
-        c2.button("🔖 Saved" if bookmarked else "🔖 Bookmark", key=f"bm_{s.run}_{pos}", width="stretch",
+        c2.button("Saved" if bookmarked else "Bookmark", key=f"bm_{s.run}_{pos}", width="stretch",
+                  icon=":material/bookmark_added:" if bookmarked else ":material/bookmark_add:",
                   on_click=L.toggle_bookmark, args=(item["qid"],))
         if pos < total - 1:
             c3.button("Next →", key=f"next_{s.run}", type="primary", width="stretch", on_click=L.goto,
                       args=(pos + 1,))
         else:
-            c3.button("See results 🏁", key=f"fin_{s.run}", type="primary", width="stretch", on_click=L.finish)
+            c3.button("See results", key=f"fin_{s.run}", type="primary", width="stretch", icon=":material/flag_check:",
+                      on_click=L.finish)
 
     can_ask = L.reveal(pos)
-    st.button("🤖 Ask AI Tutor about this question", key=f"ask_{s.run}_{pos}", width="stretch",
+    st.button("Ask AI Tutor about this question", key=f"ask_{s.run}_{pos}", width="stretch", icon=":material/smart_toy:",
               disabled=not can_ask, on_click=ask_tutor, args=(pos,),
               help="Available after you answer (practice) or after you submit (mock exam)")
 
@@ -107,7 +109,7 @@ def navigator(pos: int, total: int) -> None:
     with st.container(border=True, key="nav_panel"):
         ui.html_block('<div class="np-panel-title">Question Navigator</div>')
         flt = st.segmented_control("Filter", list(FILTERS), key=f"navflt_{s.run}", default="all",
-                                   format_func=lambda k: f"{FILTERS[k]} ({_count(k, total)})",
+                                   format_func=lambda k: f"{FILTERS[k]} {_count(k, total)}",
                                    label_visibility="collapsed") or "all"
         shown = [p for p in range(total) if _match(flt, p)]
         if not shown:
@@ -138,7 +140,7 @@ def render() -> None:
     s = L.ss()
     if s.get("stage") != "exam" or not s.get("exam"):
         ui.page_header("Exam", crumb="Practice Exams")
-        ui.empty_state("📝", "No exam in progress", "Start one from Practice Exams or Mock Exams.")
+        ui.empty_state("assignment", "No exam in progress", "Start one from Practice Exams or Mock Exams.")
         st.button("Go to Practice Exams", key="exam_go_practice", type="primary", on_click=go, args=("practice",))
         return
     total, pos = len(s.exam), s.idx

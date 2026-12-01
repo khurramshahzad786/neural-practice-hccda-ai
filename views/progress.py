@@ -52,7 +52,7 @@ def render_progress() -> None:
                    crumb="My Progress")
     hist = s.history
     if not hist:
-        ui.empty_state("📈", "No finished exams yet", "Complete a practice or mock exam to see your progress here.")
+        ui.empty_state("insights", "No finished exams yet", "Complete a practice or mock exam to see your progress here.")
         st.button("Start practising", key="pg_start", type="primary", on_click=go, args=("practice",))
         ui.footer()
         return
@@ -60,10 +60,10 @@ def render_progress() -> None:
     avg = round(sum(h["pct"] for h in hist) / len(hist))
     change = hist[-1]["pct"] - hist[0]["pct"] if len(hist) > 1 else 0
     ui.stat_row([
-        ui.stat_card("🗓️", str(len(hist)), "Practice sessions", "blue"),
-        ui.stat_card("✍️", str(attempted), "Questions attempted", "amber"),
-        ui.stat_card("🎯", f"{avg}%", "Average score", "green"),
-        ui.stat_card("📈", f"{change:+d}%", "Change since first session", "violet"),
+        ui.stat_card("event_available", str(len(hist)), "Practice sessions", "blue"),
+        ui.stat_card("edit_square", str(attempted), "Questions attempted", "amber"),
+        ui.stat_card("target", f"{avg}%", "Average score", "green"),
+        ui.stat_card("trending_up", f"{change:+d}%", "Change since first session", "violet"),
     ])
     left, right = st.columns([1.6, 1], gap="large")
     with left, st.container(border=True, key="pg_trend"):
@@ -119,24 +119,28 @@ def render_study_plan() -> None:
         st.markdown("**Your next steps**\n\n" + "\n".join(f"- {t}" for t in tips))
         with st.container(key="row_plan_actions"):
             c1, c2, c3 = st.columns(3)
-            c1.button("📝 Mistake Notebook", key="plan_mk", width="stretch", on_click=go, args=("mistakes",))
-            c2.button("⏱ Take a Mock Exam", key="plan_mock", width="stretch", on_click=go, args=("mock",))
-            c3.button("🤖 Personal plan from AI Tutor", key="plan_ai", type="primary", width="stretch",
+            c1.button("Mistake Notebook", key="plan_mk", width="stretch", icon=":material/edit_note:", on_click=go, args=("mistakes",))
+            c2.button("Take a Mock Exam", key="plan_mock", width="stretch", icon=":material/timer:", on_click=go, args=("mock",))
+            c3.button("Personal plan from AI Tutor", key="plan_ai", type="primary", width="stretch",
+                      icon=":material/smart_toy:",
                       on_click=ask_plan)
-    st.markdown("##### Exam weighting · where the points are")
-    ui.html_block("".join(
-        f'<div class="np-bar"><div class="lbl"><span>{ui.esc(name)}</span><b>{w}%</b></div>'
-        f'<div class="trk"><div class="fill brand" style="width:{w * 4}%"></div></div><small>{ui.esc(topics)}</small></div>'
-        for name, w, topics in OUTLINE))
-    st.markdown("##### 7-day plan")
-    days = [
-        ("Day 1", "AI fundamentals: AI/ML/DL, AI schools and stages, Huawei full-stack AI. Practise: Huawei Exam."),
-        ("Day 2", "Requirement analysis: problem abstraction, data readiness, functional vs non-functional."),
-        ("Day 3", "Huawei Cloud EI APIs and OCR: scenarios, calling process, AK/SK and tokens."),
-        ("Day 4", "ModelArts: lifecycle, ExeML, training, deployment (real-time, batch, edge), AI Gallery."),
-        ("Day 5", "Foundation models and Pangu (L0/L1/L2), plus AI painting: diffusion, Stable Diffusion, ControlNet."),
-        ("Day 6", "Product testing: test data, metrics (precision, recall), robustness, error analysis, iteration."),
-        ("Day 7", "Two full mock exams; review every wrong answer with the AI Tutor and the Mistake Notebook."),
-    ]
-    ui.html_block("".join(f'<div class="np-day"><b>{d}</b><span>{ui.esc(t)}</span></div>' for d, t in days))
+    left, right = st.columns(2, gap="large")
+    with left:
+        st.markdown("##### Exam weighting · where the points are")
+        ui.html_block("".join(
+            f'<div class="np-bar"><div class="lbl"><span>{ui.esc(name)}</span><b>{w}%</b></div>'
+            f'<div class="trk"><div class="fill brand" style="width:{w * 4}%"></div></div><small>{ui.esc(topics)}</small></div>'
+            for name, w, topics in OUTLINE))
+    with right:
+        st.markdown("##### 7-day plan")
+        days = [
+            ("Day 1", "AI fundamentals: AI/ML/DL, AI schools and stages, Huawei full-stack AI. Practise: Huawei Exam."),
+            ("Day 2", "Requirement analysis: problem abstraction, data readiness, functional vs non-functional."),
+            ("Day 3", "Huawei Cloud EI APIs and OCR: scenarios, calling process, AK/SK and tokens."),
+            ("Day 4", "ModelArts: lifecycle, ExeML, training, deployment (real-time, batch, edge), AI Gallery."),
+            ("Day 5", "Foundation models and Pangu (L0/L1/L2), plus AI painting: diffusion, Stable Diffusion, ControlNet."),
+            ("Day 6", "Product testing: test data, metrics (precision, recall), robustness, error analysis, iteration."),
+            ("Day 7", "Two full mock exams; review every wrong answer with the AI Tutor and the Mistake Notebook."),
+        ]
+        ui.html_block("".join(f'<div class="np-day"><b>{d}</b><span>{ui.esc(t)}</span></div>' for d, t in days))
     ui.footer()

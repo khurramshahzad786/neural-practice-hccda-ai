@@ -82,9 +82,9 @@ def ai_setup() -> None:
     if s.get("tutor_key"):
         with st.container(key="row_key_saved"):
             c1, c2, c3 = st.columns([2, 1, 1], vertical_alignment="center")
-            c1.success("API key saved ✓ (hidden)")
-            c2.button("🔄 Load models", key="tutor_load_models", width="stretch", on_click=_load_models)
-            c3.button("🗑 Remove key", key="tutor_remove_key", width="stretch", on_click=remove_key)
+            c1.success("API key saved (hidden)", icon=":material/key:")
+            c2.button("Load models", key="tutor_load_models", width="stretch", icon=":material/refresh:", on_click=_load_models)
+            c3.button("Remove key", key="tutor_remove_key", width="stretch", icon=":material/key_off:", on_click=remove_key)
         models = list(s.get("tutor_models") or [T.DEFAULT_MODEL[s.tutor_provider]])
         current = s.get("tutor_model_pick", s.tutor_model)
         if current not in models:
@@ -101,7 +101,7 @@ def ai_setup() -> None:
             c2.button("Save key", key="tutor_save_key", type="primary", width="stretch", on_click=_save_key)
     if s.get("tutor_notice"):
         st.caption(s.pop("tutor_notice"))
-    ui.html_block(f'<div class="np-privacy">🔒 {ui.esc(PRIVACY)}</div>')
+    ui.html_block(f'<div class="np-privacy">{ui.icon("lock")} {ui.esc(PRIVACY)}</div>')
 
 
 # --------------------------------------------------------------------------- chat
@@ -131,15 +131,15 @@ def _context_card() -> str | None:
     with st.container(border=True, key="tutor_ctx"):
         c1, c2 = st.columns([5, 1], vertical_alignment="center")
         c1.markdown(f"**Asking about:** {ui.esc(q['question'][:160])}{'…' if len(q['question']) > 160 else ''}")
-        c2.button("✕ Clear", key="tutor_ctx_clear", width="stretch", on_click=lambda: s.pop("tutor_ask", None))
+        c2.button("Clear", key="tutor_ctx_clear", width="stretch", icon=":material/close:", on_click=lambda: s.pop("tutor_ask", None))
         with st.container(key="row_tutor_quick"):
             b1, b2, b3 = st.columns(3)
             for col, (label, prompt) in zip((b1, b2, b3), (
-                    ("💡 Explain this question", "Explain this question and why the correct answer is right."),
-                    ("❓ Why are the others wrong?", "Why is each of the other options wrong?"),
-                    ("🧪 Give me a similar question", "Give me one similar practice question (with its answer "
+                    (":material/lightbulb: Explain this question", "Explain this question and why the correct answer is right."),
+                    (":material/help: Why are the others wrong?", "Why is each of the other options wrong?"),
+                    (":material/science: Give me a similar question", "Give me one similar practice question (with its answer "
                                                      "hidden until I reply)."))):
-                col.button(label, key=f"tq_{label[:6]}", width="stretch", on_click=_queue,
+                col.button(label, key=f"tq_{label.split()[1][:8]}", width="stretch", on_click=_queue,
                            args=(prompt, f"{ctx}\n\nStudent request: {prompt}"))
     return ctx
 
@@ -151,10 +151,10 @@ def _system() -> str:
 def _respond(display: str, content: str) -> None:
     s = L.ss()
     s.tutor_msgs.append({"role": "user", "display": display, "content": content})
-    with st.chat_message("user", avatar="🧑‍🎓"):
+    with st.chat_message("user", avatar=":material/person:"):
         st.markdown(display)
     history = [T.Message(m["role"], m["content"]) for m in s.tutor_msgs]
-    with st.chat_message("assistant", avatar="🤖"):
+    with st.chat_message("assistant", avatar=":material/smart_toy:"):
         try:
             reply = st.write_stream(T.stream_reply(s.tutor_provider, s.tutor_key, s.tutor_model, _system(), history))
             s.tutor_msgs.append({"role": "assistant", "display": reply, "content": reply})
@@ -169,7 +169,7 @@ def render() -> None:
     ui.page_header("AI Tutor", "Your study companion for HCCDA-AI: ask questions, clarify concepts and review "
                    "practice questions.", crumb="AI Tutor")
     if _mock_running():
-        st.info("⏱ A mock exam is in progress. The tutor will explain general concepts but will not discuss your "
+        st.info("A mock exam is in progress. The tutor will explain general concepts but will not discuss your "
                 "exam questions until you submit.")
     if not s.get("tutor_key"):
         with st.container(border=True, key="tutor_setup"):
@@ -183,20 +183,20 @@ def render() -> None:
         c1, c2 = st.columns([4, 1], vertical_alignment="center")
         c1.markdown(f'<div class="np-status"><span class="dot"></span>{ui.esc(T.PROVIDERS[s.tutor_provider])} · '
                     f'<code>{ui.esc(s.tutor_model)}</code></div>', unsafe_allow_html=True)
-        c2.button("🧹 New chat", key="tutor_clear", width="stretch", on_click=_clear_chat)
+        c2.button("New chat", key="tutor_clear", width="stretch", icon=":material/add_comment:", on_click=_clear_chat)
 
     _context_card()
     if s.get("tutor_prefill"):
         prefill = s.tutor_prefill
-        st.button(f"📨 Send: “{prefill[:90]}…”", key="tutor_prefill_btn", on_click=_queue, args=(prefill, prefill))
+        st.button(f"Send: “{prefill[:90]}…”", key="tutor_prefill_btn", icon=":material/send:", on_click=_queue, args=(prefill, prefill))
         s.pop("tutor_prefill")
 
     if not s.tutor_msgs:
-        ui.empty_state("🤖", "Ask me anything about HCCDA-AI",
+        ui.empty_state("forum", "Ask me anything about HCCDA-AI",
                        "For example: “Explain ModelArts and its key features” or “What does ControlNet's zero "
                        "convolution do?”")
     for m in s.tutor_msgs:
-        with st.chat_message(m["role"], avatar="🧑‍🎓" if m["role"] == "user" else "🤖"):
+        with st.chat_message(m["role"], avatar=":material/person:" if m["role"] == "user" else ":material/smart_toy:"):
             st.markdown(m["display"])
 
     typed = st.chat_input("Ask anything about HCCDA-AI…", key="tutor_input")

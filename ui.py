@@ -20,7 +20,8 @@ PASS_PERCENT = 60
 TYPE_LABEL = {"single": "Single Answer", "multi": "Multiple Answer", "tf": "True / False"}
 SHORT_NAME = {"huawei": "Huawei Exam", "portal": "Online Portal", "scribd": "Scribd Set", "guide": "Prep Guide",
               "csdn": "CSDN Bank", "teacher": "Teacher Set"}
-SOURCE_ICON = {"huawei": "🏅", "portal": "🌐", "scribd": "📄", "guide": "📘", "csdn": "🗂️", "teacher": "👩‍🏫"}
+SOURCE_ICON = {"huawei": "verified", "portal": "language", "scribd": "description", "guide": "menu_book",
+               "csdn": "translate", "teacher": "school", "all": "hub"}  # Material Symbols names
 PROVENANCE = {"huawei": ("official", "Official answers"), "teacher": ("official", "Checked vs official"),
               "portal": ("explained", "With explanations"), "guide": ("explained", "Study guide"),
               "scribd": ("unofficial", "Unofficial answers"), "csdn": ("unofficial", "Translated · unofficial")}
@@ -46,6 +47,16 @@ def html_block(markup: str) -> None:
 def data_uri(path: str) -> str:
     p = Path(path)
     return "data:image/png;base64," + base64.b64encode(p.read_bytes()).decode() if p.exists() else ""
+
+
+def icon(name: str, cls: str = "") -> str:
+    """A Material Symbols (Rounded) icon by name, e.g. icon("bookmark")."""
+    return f'<span class="np-ic {cls}" aria-hidden="true">{name}</span>'
+
+
+def icon_html(value: str) -> str:
+    """Material icon when value looks like an icon name, else the text itself."""
+    return icon(value) if value.replace("_", "").isalpha() and value.islower() else esc(value)
 
 
 def mark_img(cls: str = "np-logo") -> str:
@@ -76,7 +87,7 @@ def _keep_theme() -> None:
 
 
 def page_header(title: str, subtitle: str = "", crumb: str = "") -> None:
-    """Page title on the left, ☀️ | 🌙 switch on the right."""
+    """Page title on the left, light/dark switch on the right."""
     with st.container(key="page_head"):
         left, right = st.columns([5, 1], vertical_alignment="center")
         crumb_html = f'<div class="np-crumb">{esc(crumb)}</div>' if crumb else ""
@@ -87,13 +98,14 @@ def page_header(title: str, subtitle: str = "", crumb: str = "") -> None:
 
 
 def theme_switch() -> None:
-    """The ☀️ | 🌙 control. Call once per page run."""
+    """The light/dark control. Call once per page run."""
     current = theme() if theme() in ("light", "dark") else "light"
     if L.ss().get("theme_switch") != current:
         L.ss().theme_switch = current
     with st.container(key="theme_box"):
         st.segmented_control("Theme", ["light", "dark"], key="theme_switch", on_change=_keep_theme,
-                             format_func={"light": "☀️", "dark": "🌙"}.get, label_visibility="collapsed")
+                             format_func={"light": ":material/light_mode:", "dark": ":material/dark_mode:"}.get,
+                             label_visibility="collapsed")
 
 
 def footer() -> None:
@@ -103,7 +115,7 @@ def footer() -> None:
 
 # --------------------------------------------------------------------------- cards
 def stat_card(icon: str, value: str, label: str, tone: str = "blue") -> str:
-    return (f'<div class="np-stat"><span class="np-stat-ic {tone}">{icon}</span>'
+    return (f'<div class="np-stat"><span class="np-stat-ic {tone}">{icon_html(icon)}</span>'
             f'<div><b>{esc(value)}</b><span>{esc(label)}</span></div></div>')
 
 
@@ -117,7 +129,7 @@ def source_badge(key: str) -> str:
 
 
 def empty_state(icon: str, title: str, text: str) -> None:
-    html_block(f'<div class="np-empty"><div class="ic">{icon}</div><b>{esc(title)}</b><p>{esc(text)}</p></div>')
+    html_block(f'<div class="np-empty"><div class="ic">{icon_html(icon)}</div><b>{esc(title)}</b><p>{esc(text)}</p></div>')
 
 
 # --------------------------------------------------------------------------- questions
@@ -129,7 +141,7 @@ def question_card(num: int | str, q: dict, hint: str = "", font_big: bool = Fals
         chips.append('<span class="np-flagchip">Outside exam outline</span>')
     if q.get("disputed"):
         chips.append('<span class="np-flagchip warn">Answer keys disagree</span>')
-    extra = f'<div class="hint">📎 {esc(q["note"])}</div>' if q.get("note") else ""
+    extra = f'<div class="hint">{icon("attach_file")} {esc(q["note"])}</div>' if q.get("note") else ""
     extra += f'<div class="hint">{esc(hint)}</div>' if hint else ""
     big = " big" if font_big else ""
     return (f'<div class="np-q{big}"><div class="np-badges">{"".join(chips)}</div>'
@@ -151,7 +163,7 @@ def explanation_block(q: dict) -> str:
     if q.get("explanation"):
         parts.append(f"<div><b>Explanation:</b> {esc(q['explanation'])}</div>")
     if q.get("ref"):
-        parts.append(f'<div class="ref">📚 {esc(q["ref"])}</div>')
+        parts.append(f'<div class="ref">{icon("library_books")} {esc(q["ref"])}</div>')
     return f'<div class="np-expl">{"".join(parts)}</div>' if parts else ""
 
 
@@ -171,12 +183,12 @@ def render_revealed(picked: list[int] | None, order: list[int], q: dict, show_ex
             rows.append(option_row(LETTERS[disp], text, "dim"))
     right = letters_for(q["answer"], order)
     if picked is None:
-        verdict = f'<div class="np-fb bad">⏭ Not answered. Correct answer: {right}</div>'
+        verdict = f'<div class="np-fb bad">{icon("do_not_disturb_on")} Not answered. Correct answer: {right}</div>'
     elif chosen == correct:
-        verdict = f'<div class="np-fb ok">✅ Correct answer! +{L.q_points(q)} points</div>'
+        verdict = f'<div class="np-fb ok">{icon("check_circle")} Correct answer! +{L.q_points(q)} points</div>'
     else:
         texts = "; ".join(esc(q["options"][i]) for i in sorted(q["answer"], key=order.index))
-        verdict = f'<div class="np-fb bad">❌ Incorrect. Correct answer: {right}<small>{texts}</small></div>'
+        verdict = f'<div class="np-fb bad">{icon("cancel")} Incorrect. Correct answer: {right}<small>{texts}</small></div>'
     html_block("".join(rows) + verdict + (explanation_block(q) if show_expl else ""))
 
 
@@ -188,7 +200,8 @@ def render_choices(pos: int, item: dict, q: dict) -> None:
     if q["type"] == "multi":
         sel = s.pending.get(pos, current)
         for disp, orig in enumerate(item["order"]):
-            st.button(f"{'☑' if orig in sel else '☐'}  {LETTERS[disp]}.  {md_label(q['options'][orig])}",
+            st.button(f"{':material/check_box:' if orig in sel else ':material/check_box_outline_blank:'}  "
+                      f"{LETTERS[disp]}.  {md_label(q['options'][orig])}",
                       key=f"m{int(orig in sel)}_{run}_{pos}_{orig}", width="stretch",
                       on_click=L.toggle_multi, args=(pos, orig))
         label = "Update answer" if current else "Submit answer"
