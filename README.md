@@ -2,19 +2,21 @@
 
 A free practice app for the Huawei **HCCDA-AI** certification, by **Neural ThinkPad**. Built with Streamlit.
 
-- **208 unique questions in labelled sections.** Every question shows where it comes from:
+- **251 unique questions in labelled sections.** Every question shows where it comes from:
 
   | Section | Questions | Answers |
   |---|---|---|
   | Huawei Practice Exam | 30 (100 points) | Official Huawei answers |
   | Online Practice Portal | 98 | Portal answers, each with an explanation and a course-day reference |
   | Scribd Practice Set | 80 | Unofficial: three answer keys compared (one written blind and checked against Huawei Cloud docs); disputed items are flagged |
-  | Teacher Practice Set | the same 30 as the Huawei exam | Merged into the Huawei section; the official answers take priority |
+  | CSDN Community Question Bank | 43 (+1 shared with Huawei) | Unofficial: from two public CSDN posts, translated from Chinese; one clear error corrected and flagged |
+  | Teacher Practice Set | 30 (its own section; the same questions as the Huawei exam) | Official Huawei answers. The teacher key matched on 29 of 30 |
 
 - **Instant feedback.** The correct answer and an explanation appear as soon as you answer.
-- **Fresh shuffle.** Each attempt shuffles the question order and the option positions (A/B/C/D).
+- **Real exam order.** Single-answer questions come first, then multiple-answer, then true/false. Each attempt shuffles the questions within each group and the option positions (A/B/C/D).
 - **Final score.** Shown with a breakdown by question type and by source, plus a review of every mistake.
-- **Dark and light themes.**
+- **Dark and light themes.** Use the 🌙 / ☀️ button at the top.
+- **Colour-coded question map.** Answered questions show green (correct) or red (wrong).
 - **Private sessions.** Each student's progress stays in their own browser session.
 - **Works on phones.**
 
@@ -32,6 +34,7 @@ A free practice app for the Huawei **HCCDA-AI** certification, by **Neural Think
 | `tools/transcriptions/<source>/` | Per-source question records (screenshots transcribed, PDFs parsed) |
 | `tools/build_questions.py` | Merges all sources, removes duplicates and resolves answers |
 | `tools/parse_scribd.py`, `tools/parse_teacher.py`, `tools/resolve_scribd.py` | PDF parsers and the 3-way answer vote for the Scribd set |
+| `tools/translate_csdn.py`, `tools/web_sources/` | English translations of the CSDN question banks, plus the original Chinese transcriptions |
 | `tools/build_report.md` | Latest build report: duplicates, disagreements and disputed answers |
 | `tests/test_app.py` | Behaviour tests (Streamlit `AppTest`) |
 

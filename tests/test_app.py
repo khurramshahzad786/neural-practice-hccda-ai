@@ -13,7 +13,12 @@ APP = str(ROOT / "app.py")
 DATA = json.loads((ROOT / "questions.json").read_text(encoding="utf-8"))
 BANK = {q["id"]: q for q in DATA["questions"]}
 SOURCES = {s["key"]: s for s in DATA["sources"]}
-SECTIONS = [k for k, s in SOURCES.items() if s["count"]]
+SECTIONS = [k for k, s in SOURCES.items() if s["count"] or s["also_count"]]
+
+
+def section_ids(key: str) -> list[str]:
+    """A section holds its own questions plus those that list it in also_in."""
+    return sorted(q for q, v in BANK.items() if v["source"] == key or key in v["also_in"])
 
 
 def new_app() -> AppTest:
@@ -90,7 +95,21 @@ def test_home_shows_one_start_button_per_section():
 def test_section_exam_has_every_question_of_that_source_once(section):
     at = start(new_app(), f"start_{section}")
     got = sorted(i["qid"] for i in at.session_state.exam)
-    assert got == sorted(q for q, v in BANK.items() if v["source"] == section)
+    assert got == section_ids(section)
+
+
+def test_teacher_section_has_its_30_questions_with_official_answers():
+    ids = section_ids("teacher")
+    assert len(ids) == 30
+    assert all(BANK[q]["source"] == "huawei" for q in ids)
+
+
+@pytest.mark.parametrize("key", ["start_huawei", "start_custom"])
+def test_exam_order_is_single_then_multi_then_true_false(key):
+    at = start(new_app(), key)
+    types = [BANK[i["qid"]]["type"] for i in at.session_state.exam]
+    rank = {"single": 0, "multi": 1, "tf": 2}
+    assert [rank[t] for t in types] == sorted(rank[t] for t in types)
 
 
 def test_restart_reshuffles_questions_and_options():
@@ -166,8 +185,23 @@ def test_custom_drill_filters_by_type():
     assert {BANK[i["qid"]]["type"] for i in at.session_state.exam} == {"multi"}
 
 
-def test_dark_theme_toggle():
+def test_moon_sun_button_switches_theme():
     at = new_app()
-    at.toggle(key="dark").set_value(True).run()
+    assert at.button(key="theme_btn").label == "🌙"
+    at.button(key="theme_btn").click().run()
     assert not at.exception
-    assert "--np-bg:#060a14" in page_html(at)
+    assert "--np-bg:#060a14" in page_html(at) and at.button(key="theme_btn").label == "☀️"
+    at.button(key="theme_btn").click().run()
+    assert "--np-bg:#060a14" not in page_html(at) and at.button(key="theme_btn").label == "🌙"
+
+
+def test_question_map_colours_correct_green_and_wrong_red():
+    at = start(new_app())
+    answer_current(at, correct=True)
+    at.session_state.idx = 1
+    at.run()
+    answer_current(at, correct=False)
+    css = page_html(at)
+    assert "nth-of-type(1){background:var(--np-ok)" in css
+    assert "nth-of-type(2){background:var(--np-bad)" in css
+    assert not any(e.type == "expander" for e in at.main)  # panels are always open

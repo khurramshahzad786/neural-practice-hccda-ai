@@ -1,0 +1,608 @@
+[
+ {
+  "file": "csdn_damodev_hccda_2023-1",
+  "type": "tf",
+  "qnum": 1,
+  "stem": "视觉追踪任务属于中级计算机视觉任务。",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-2",
+  "type": "tf",
+  "qnum": 2,
+  "stem": "医疗保险理赔可以使用华为云EI-文字识别API从而简化流程。",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-3",
+  "type": "tf",
+  "qnum": 3,
+  "stem": "Modelarts资源调度可分为Turbo和Economic两种模式。",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh",
+   "conflicts_with_other_source:csdn_damodev_hccda_bank_2026-2"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-4",
+  "type": "tf",
+  "qnum": 4,
+  "stem": "算力匮乏是当前计算机视觉技术面临的挑战。",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-5",
+  "type": "tf",
+  "qnum": 5,
+  "stem": "BLEU指标常用在机器翻译的技术领域中。",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-6",
+  "type": "tf",
+  "qnum": 6,
+  "stem": "Modelarts自动学习适用于算法工程师进行工程项目开发。",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-7",
+  "type": "tf",
+  "qnum": 7,
+  "stem": "华为自研的Ascend芯片是专门用于人工智能计算的芯片。",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-8",
+  "type": "tf",
+  "qnum": 8,
+  "stem": "Modelarts智能标注功能基于强化学习对样本进行自动标注。",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-9",
+  "type": "tf",
+  "qnum": 9,
+  "stem": "语音交互面临的挑战包括输入不统一，背景噪声影响，模型有效性差等。",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-10",
+  "type": "single",
+  "qnum": 10,
+  "stem": "当机器能够理解和思考，并且像人一样决策的时候，说明了人工智能已经进入了哪个阶段？",
+  "options": [
+   "计算智能",
+   "感知智能",
+   "认知智能",
+   "自主智能"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "认知智能"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-11",
+  "type": "single",
+  "qnum": 11,
+  "stem": "医疗影像分析运用了如下哪种人工智能技术？",
+  "options": [
+   "计算机视觉",
+   "自然语言处理",
+   "语音识别",
+   "推荐系统"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "计算机视觉"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-12",
+  "type": "single",
+  "qnum": 12,
+  "stem": "以下哪个华为云EI-API可以提供目标检测的服务？",
+  "options": [
+   "图像识别",
+   "图像搜索",
+   "内容审核",
+   "语音交互"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "图像识别"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh",
+   "source_label_dup"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-13",
+  "type": "single",
+  "qnum": 13,
+  "stem": "实体情感分析属于自然语言处理服务的哪个子任务范畴？",
+  "options": [
+   "语言理解",
+   "语言生成",
+   "机器翻译",
+   "图像搜索"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "语言理解"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-14",
+  "type": "single",
+  "qnum": 14,
+  "stem": "客服质检的应用场景，使用了语音交互服务的哪些能力？",
+  "options": [
+   "实时语音转写",
+   "录音文件识别",
+   "语音合成",
+   "一句话识别"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "录音文件识别"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-15",
+  "type": "single",
+  "qnum": 15,
+  "stem": "以下哪些功能不属于Modelarts模型仓库？",
+  "options": [
+   "训练模型导入",
+   "自定义镜像导入",
+   "定制模板导入",
+   "模型模板导入"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "定制模板导入"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-16",
+  "type": "single",
+  "qnum": 16,
+  "stem": "以下哪些选项不属于Modelarts AI模型压缩技术？",
+  "options": [
+   "模型剪枝",
+   "模型量化",
+   "模型优化",
+   "网络蒸馏"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "模型优化"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-17",
+  "type": "single",
+  "qnum": 17,
+  "stem": "如下哪个选项不属于语音交互面临的挑战？",
+  "options": [
+   "光照变化",
+   "输入不统一",
+   "噪声影响",
+   "模型有效性"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "光照变化"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-18",
+  "type": "single",
+  "qnum": 18,
+  "stem": "图像分析属于中层计算机视觉，以下哪种元素不属于图像分析？",
+  "options": [
+   "边缘",
+   "场景",
+   "朝向",
+   "纹理"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "场景"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh",
+   "duplicate_of:csdn_damodev_hccda_bank_2026-5"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-19",
+  "type": "single",
+  "qnum": 19,
+  "stem": "智能音箱属于哪一个阶段的人工智能技术？",
+  "options": [
+   "计算智能",
+   "感知智能",
+   "认知智能",
+   "运算智能"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "感知智能"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-20",
+  "type": "single",
+  "qnum": 20,
+  "stem": "以图搜图主要运用了以下哪种人工智能技术？",
+  "options": [
+   "计算机视觉",
+   "自然语言处理",
+   "语音处理",
+   "推荐系统"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "计算机视觉"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-21",
+  "type": "single",
+  "qnum": 21,
+  "stem": "在保证数据隐私安全的前提下，可以利用不同数据源合作训练模型，进一步突破数据的瓶颈，这种学习方法称为？",
+  "options": [
+   "私密学习",
+   "联邦学习",
+   "强化学习",
+   "主动学习"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "联邦学习"
+  ],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-22",
+  "type": "multi",
+  "qnum": 22,
+  "stem": "以下哪些选项，属于人工智能的重要要素？",
+  "options": [
+   "数据",
+   "算法",
+   "算力",
+   "场景"
+  ],
+  "answer_letters": null,
+  "answer_texts": [],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh",
+   "no_answer"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-23",
+  "type": "multi",
+  "qnum": 23,
+  "stem": "以下哪些技术属于自然语言处理的语言理解？",
+  "options": [
+   "情感识别",
+   "主题分析",
+   "人机交互",
+   "以图搜图"
+  ],
+  "answer_letters": null,
+  "answer_texts": [],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh",
+   "no_answer"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-24",
+  "type": "multi",
+  "qnum": 24,
+  "stem": "智能会议记录采用了以下哪些AI技术？",
+  "options": [
+   "计算机视觉",
+   "自然语言处理",
+   "语音识别",
+   "推荐系统"
+  ],
+  "answer_letters": null,
+  "answer_texts": [],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh",
+   "no_answer"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-25",
+  "type": "multi",
+  "qnum": 25,
+  "stem": "以下指标中常用在图像分类领域的有？",
+  "options": [
+   "混淆矩阵",
+   "ROC曲线",
+   "P-R曲线",
+   "F1值"
+  ],
+  "answer_letters": null,
+  "answer_texts": [],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh",
+   "no_answer"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-26",
+  "type": "multi",
+  "qnum": 26,
+  "stem": "Modelarts自动学习的功能主要包含哪些步骤？",
+  "options": [
+   "上传标注数据",
+   "训练模型",
+   "验证模型",
+   "发布模型"
+  ],
+  "answer_letters": null,
+  "answer_texts": [],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh",
+   "no_answer"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-27",
+  "type": "multi",
+  "qnum": 27,
+  "stem": "Modelarts的模型部署方式主要有哪些？",
+  "options": [
+   "在线服务",
+   "批量服务",
+   "边缘服务",
+   "定制服务"
+  ],
+  "answer_letters": null,
+  "answer_texts": [],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh",
+   "no_answer"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-28",
+  "type": "multi",
+  "qnum": 28,
+  "stem": "华为云ModelBox具有如下哪些优势？",
+  "options": [
+   "端边云联合开发",
+   "云上训练",
+   "云下推理",
+   "模型实时更新"
+  ],
+  "answer_letters": null,
+  "answer_texts": [],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh",
+   "no_answer"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-29",
+  "type": "multi",
+  "qnum": 29,
+  "stem": "华为云Hilens使能零售业，打造智能商超，具有哪些功能？",
+  "options": [
+   "客流量统计",
+   "人流热力图",
+   "新老客户统计",
+   "入侵检测"
+  ],
+  "answer_letters": null,
+  "answer_texts": [],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh",
+   "no_answer"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_2023-30",
+  "type": "multi",
+  "qnum": 30,
+  "stem": "华为云Modelarts使能企业核心生产系统，主要包含以下哪些场景？",
+  "options": [
+   "智慧城市",
+   "智慧园区",
+   "工业互联网",
+   "智慧金融"
+  ],
+  "answer_letters": null,
+  "answer_texts": [],
+  "explanation": "",
+  "ref": "https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": [
+   "lang_zh",
+   "no_answer"
+  ]
+ }
+]

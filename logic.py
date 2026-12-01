@@ -38,17 +38,26 @@ def q_points(q: dict) -> int:
     return int(q.get("points") or POINTS[q["type"]])
 
 
+def in_sources(q: dict, sources: list[str]) -> bool:
+    """A question belongs to its own source and to every source listed in also_in."""
+    return q["source"] in sources or any(k in sources for k in q.get("also_in", []))
+
+
 def select_ids(sources: list[str] | None = None, types: list[str] | None = None) -> list[str]:
     """Every question matching the filters (None = no filter)."""
     return [qid for qid, q in BANK.items()
-            if (sources is None or q["source"] in sources) and (types is None or q["type"] in types)]
+            if (sources is None or in_sources(q, sources)) and (types is None or q["type"] in types)]
 
 
 def build_exam(ids: list[str]) -> list[dict]:
-    """Shuffle question order and, where allowed, option order."""
+    """Order like the real exam (single, then multi, then true/false), shuffling questions
+    within each group and, where allowed, the options of each question."""
     rng = random.SystemRandom()
-    chosen = list(ids)
-    rng.shuffle(chosen)
+    chosen = []
+    for qtype in TYPES:
+        group = [qid for qid in ids if BANK[qid]["type"] == qtype]
+        rng.shuffle(group)
+        chosen += group
     exam = []
     for qid in chosen:
         q = BANK[qid]

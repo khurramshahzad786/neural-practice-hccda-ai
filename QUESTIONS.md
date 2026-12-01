@@ -1,6 +1,6 @@
 # HCCDA-AI Practice Portal: Question Bank
 
-208 unique questions from 3 sources. Each section names where its questions come from and how the answers were obtained.
+251 unique questions from 4 sources. Each section names where its questions come from and how the answers were obtained.
 
 ## Huawei Practice Exam (30 questions)
 
@@ -191,7 +191,7 @@
 
 **Answer:** ABC
 
-**H021.** Which of the following technologies can be used for edge model optimization?  _(also in: Teacher Practice Set)_
+**H021.** Which of the following technologies can be used for edge model optimization?  _(also in: CSDN Community Question Bank, Teacher Practice Set)_
 
 - A. Selection of a more appropriate optimizer
 - B. Network distillation ✅
@@ -2113,3 +2113,404 @@
 **Answer:** False
 
 > requests is an HTTP client library, not primarily a machine-learning library.
+
+## CSDN Community Question Bank (43 questions)
+
+*Two public HCCDA-AI question banks posted on CSDN (damodev.csdn.net, 2023 and 2026), translated from Chinese by Neural ThinkPad. Questions the posts did not answer are left out. Each question links to its original post.*  
+**Answers:** Unofficial answers from the CSDN posts; one clear error corrected and flagged
+
+### Single answer
+
+**C001.** AI adoption faces many challenges. Which of the following descriptions of data challenges is INCORRECT?
+
+- A. Poor data quality
+- B. Low labeling cost ✅
+- C. Multi-source heterogeneous data
+- D. High data compliance requirements
+
+**Answer:** B
+
+> Large-scale, high-quality labeling usually takes a lot of people and time, so labeling cost is high, not low. Poor quality, heterogeneous sources and compliance requirements are all real data challenges.
+
+**C002.** An application deployment scenario has high data throughput and requires the lowest possible inference latency. Which service type is most suitable?
+
+- A. Batch inference
+- B. Edge service
+- C. Online (real-time) service ✅
+- D. On-device inference
+
+**Answer:** C
+
+> An online (real-time) service runs in the cloud behind an API, handles many concurrent requests and returns results quickly, so it suits high-throughput, low-latency inference. Batch inference does not focus on latency, and edge or on-device inference cannot match the cloud's throughput at scale.
+
+**C003.** Background noise and poor microphone quality affect which AI application?
+
+- A. Computer vision
+- B. Natural language processing
+- C. Speech interaction ✅
+- D. Recommendation system
+
+**Answer:** C
+
+> Noise and poor microphones directly degrade audio capture, which speech interaction (speech recognition, wake-up and so on) depends on. Computer vision, NLP and recommendation systems do not rely on audio capture quality.
+
+**C004.** Different data sources can cooperate to train a model while keeping data private and secure, further breaking through the data bottleneck. What is this learning method called?
+
+- A. Private learning
+- B. Federated learning ✅
+- C. Reinforcement learning
+- D. Active learning
+
+**Answer:** B
+
+**C005.** Entity-level sentiment analysis belongs to which subtask category of natural language processing services?
+
+- A. Language understanding ✅
+- B. Language generation
+- C. Machine translation
+- D. Image search
+
+**Answer:** A
+
+**C006.** Huawei Cloud Natural Language Processing can apply syntactic analysis to massive amounts of text to quickly find the hot topics users care about. What is this application scenario called?
+
+- A. Semantic matching
+- B. Information extraction
+- C. Fine-grained sentiment analysis
+- D. Hot-word mining ✅
+
+**Answer:** D
+
+> Finding frequent, new or key terms in large volumes of text to reveal what users care about is hot-word mining. Semantic matching compares text similarity, information extraction pulls out structured data, and fine-grained sentiment analysis rates opinions on specific aspects.
+
+**C007.** If a model also gives correct outputs for unseen data that follows the same pattern, it generalizes well. Evaluating generalization requires a test dataset. Which of the following methods must NOT be used to build the test data?
+
+- A. Take part of the training data that has already been used as the test dataset ✅
+- B. Split the training set and test set before training starts, and use that test set for evaluation
+- C. Collect an additional dataset close to the application scenario as the test dataset
+- D. After the AI application goes live, legally and compliantly collect real scenario data through the business back end as the test dataset
+
+**Answer:** A
+
+> Test data must be fully independent of the training data. Re-using data the model has already seen during training leaks information and cannot show how well the model generalizes. Splitting beforehand, or collecting new scenario data, both give independent test data.
+
+**C008.** Image analysis belongs to mid-level computer vision. Which of the following elements does NOT belong to image analysis?
+
+- A. Edge
+- B. Scene ✅
+- C. Orientation
+- D. Texture
+
+**Answer:** B
+
+> Image analysis extracts and describes features and structure from raw pixels; edges, orientation and texture are local image features. A 'scene' is a higher-level, holistic understanding of the image content, which is a high-level vision task.
+
+**C009.** In 2018, Huawei launched its full-stack, all-scenario AI solution. Which product in this solution provides AI framework capabilities?
+
+- A. Application enablement
+- B. MindSpore ✅
+- C. CANN
+- D. Ascend
+
+**Answer:** B
+
+> MindSpore is Huawei's all-scenario AI computing framework for developing, training and deploying models. CANN is the chip operator library and compute engine, Ascend is the AI processor, and application enablement is the upper-layer platform for industries.
+
+**C010.** In a customer-service quality inspection scenario, which capability of the Speech Interaction Service is used?
+
+- A. Real-time speech transcription
+- B. Recorded audio file recognition ✅
+- C. Speech synthesis
+- D. Short sentence recognition
+
+**Answer:** B
+
+**C011.** Language understanding and language generation belong to which stage of AI?
+
+- A. Cognitive intelligence ✅
+- B. Perceptual intelligence
+- C. Arithmetic intelligence
+- D. Computational intelligence
+
+**Answer:** A
+
+> Understanding and generating language involve deep comprehension, reasoning and creative expression, which is cognitive intelligence. Perceptual intelligence recognizes sensory input such as images and speech; computational intelligence is about computing and storage.
+
+**C012.** ModelArts can label image data online. Which of the following is NOT a labeling feature?
+
+- A. Number of bounding boxes
+- B. Bounding box size
+- C. Bounding box aspect ratio
+- D. Bounding box color ✅
+
+**Answer:** D
+
+> The number, size and aspect ratio of bounding boxes describe the labeled objects and help analyse a dataset. Box color is only a display setting of the labeling tool.
+
+**C013.** Natural language processing can be divided into basic algorithms, language understanding and language generation. Which of the following does NOT belong to language generation?
+
+- A. Text summarization
+- B. Machine translation
+- C. Text sentiment classification ✅
+- D. Text generation
+
+**Answer:** C
+
+> Language generation produces natural-language text (summaries, translations, generated text). Sentiment classification analyses the attitude of existing text, which is language understanding.
+
+**C014.** Recognizing logistics electronic waybills belongs to which application scenario of the Huawei Cloud text recognition (OCR) service?
+
+- A. General OCR
+- B. Receipt OCR
+- C. ID document OCR
+- D. Industry OCR ✅
+
+**Answer:** D
+
+> Logistics waybills have a fixed, industry-specific layout, so Huawei Cloud OCR classifies this kind of document recognition as industry OCR.
+
+**C015.** Search-by-image mainly uses which AI technology?
+
+- A. Computer vision ✅
+- B. Natural language processing
+- C. Speech processing
+- D. Recommendation system
+
+**Answer:** A
+
+**C016.** Smart speakers belong to which stage of AI technology?
+
+- A. Computational intelligence
+- B. Perceptual intelligence ✅
+- C. Cognitive intelligence
+- D. Arithmetic intelligence
+
+**Answer:** B
+
+**C017.** When a machine can understand and think, and make decisions like a human, which stage has AI entered?
+
+- A. Computational intelligence
+- B. Perceptual intelligence
+- C. Cognitive intelligence ✅
+- D. Autonomous intelligence
+
+**Answer:** C
+
+**C018.** Which AI technology is used in medical image analysis?
+
+- A. Computer vision ✅
+- B. Natural language processing
+- C. Speech recognition
+- D. Recommendation system
+
+**Answer:** A
+
+**C019.** Which Huawei Cloud EI API provides an object detection service?
+
+- A. Image Recognition ✅
+- B. Image Search
+- C. Content Moderation
+- D. Speech Interaction
+
+**Answer:** A
+
+**C020.** Which of the following is NOT a challenge facing speech interaction?
+
+- A. Lighting changes ✅
+- B. Non-uniform input
+- C. Noise
+- D. Model effectiveness
+
+**Answer:** A
+
+**C021.** Which of the following is NOT a computer vision task?
+
+- A. Semantic understanding ✅
+- B. Visual tracking
+- C. Action recognition
+- D. Image retrieval
+
+**Answer:** A
+
+> Semantic understanding usually belongs to natural language processing and deals with the meaning of text, not visual information. Visual tracking, action recognition and image retrieval are typical computer vision tasks.
+
+**C022.** Which of the following is NOT a function of the ModelArts model repository?
+
+- A. Importing trained models
+- B. Importing custom images
+- C. Importing customized templates ✅
+- D. Importing model templates
+
+**Answer:** C
+
+**C023.** Which of the following is NOT a Huawei Ascend chip series?  _(answer keys disagree)_
+
+- A. Ascend-Tiny
+- B. Ascend-Mini
+- C. Ascend-Middle ✅
+- D. Ascend-Max
+
+**Answer:** C
+
+> When Huawei announced its full-stack AI solution in 2018, it named five Ascend series: Ascend-Max, Ascend-Mini, Ascend-Lite, Ascend-Tiny and Ascend-Nano. 'Ascend-Middle' is not one of them. (Answer keys disagree. Other view, CSDN post: "Ascend-Tiny".)
+
+**C024.** Which of the following is NOT a ModelArts AI model compression technique?
+
+- A. Model pruning
+- B. Model quantization
+- C. Model optimization ✅
+- D. Network distillation
+
+**Answer:** C
+
+**C025.** Which of the following modes is NOT supported by the ModelArts training platform?
+
+- A. Quick mode ✅
+- B. Turbo mode
+- C. Economic mode
+- D. Regular mode
+
+**Answer:** A
+
+> According to the ModelArts documentation, training jobs support Turbo (high performance), Regular (general) and Economic modes. There is no 'Quick' mode.
+
+**C026.** Which of the following practical scenarios can be implemented with the Huawei Cloud text recognition (OCR) service?
+
+- A. Finding stolen images
+- B. Unmanned checkout
+- C. Financial reimbursement ✅
+- D. Sentiment analysis of car reviews
+
+**Answer:** C
+
+> OCR turns text in images, scans or PDFs into editable text, so it can read key fields such as amount, date and tax number from invoices for reimbursement. Finding stolen images uses image similarity, unmanned checkout uses computer vision product recognition, and review sentiment analysis is NLP.
+
+**C027.** Which of the following statements about ModelArts ExeML (automatic learning) is INCORRECT?
+
+- A. ExeML automatically designs, tunes, trains, compresses and deploys models based on labeled data
+- B. Developers need professional development skills and coding ability ✅
+- C. ExeML automatically searches for the best neural network architecture and hyperparameters, and performs data augmentation automatically
+- D. ExeML requires no coding or parameter tuning by the user
+
+**Answer:** B
+
+> ExeML lowers the barrier to AI development: you can train and deploy a model by labeling data and configuring a task, without deep algorithm or coding skills. So saying it requires professional coding ability is wrong; the other statements describe ExeML correctly.
+
+**C028.** Which of the following statements about the challenges of putting AI into practice is INCORRECT?
+
+- A. Results are predictably stable and reliable ✅
+- B. Algorithms can be biased
+- C. Complex business scenarios are hard to understand
+- D. Data privacy and model privacy must be protected
+
+**Answer:** A
+
+> Model decisions, especially in deep learning, are often a 'black box', and outputs can become unstable because of data distribution changes or adversarial attacks. So 'results are predictably stable and reliable' is the opposite of reality; bias, complex scenarios and privacy are all recognized challenges.
+
+**C029.** Which of the following statements about the ModelArts model repository is INCORRECT?
+
+- A. It supports publishing AI algorithms as inference services in Docker image form, protecting third-party model assets
+- B. It supports publishing algorithms directly as inference services from model files, making model launch more flexible and efficient
+- C. It does not support importing external models into ModelArts ✅
+- D. It supports independent maintenance and upgrades of different AI models
+
+**Answer:** C
+
+> The ModelArts model repository manages the full model lifecycle and supports importing external models trained with frameworks such as TensorFlow, PyTorch and MindSpore. So 'does not support importing external models' is wrong.
+
+**C030.** With AI, a camera can perform face recognition. Which stage of AI does this belong to?
+
+- A. Computational intelligence
+- B. Arithmetic intelligence
+- C. Perceptual intelligence ✅
+- D. Cognitive intelligence
+
+**Answer:** C
+
+> Face recognition is perceptual intelligence: machines use sensors such as cameras and microphones to obtain and recognize information from the outside world. Computational intelligence focuses on fast computing and storage; cognitive intelligence involves deeper understanding, reasoning and decision-making.
+
+### Multiple answer
+
+**C031.** Which application scenarios does the Huawei Cloud Image Recognition API service include?  _(answer keys disagree)_
+
+- A. Scene analysis ✅
+- B. Image tagging
+- C. Object detection ✅
+- D. Smart album ✅
+
+**Answer:** ACD
+
+> According to the CSDN post, Image Recognition covers scene analysis, object detection and smart albums. (Answer keys disagree. Other view: the post's own explanation also lists image tagging as an Image Recognition feature.)
+
+**C032.** Which of the following are typical computer vision application scenarios?
+
+- A. Semantic segmentation ✅
+- B. Image search ✅
+- C. Vehicle detection ✅
+- D. Chat conversation
+
+**Answer:** ABC
+
+> Semantic segmentation, image search and vehicle detection analyse images or video. Chat conversation belongs to natural language processing.
+
+**C033.** Which of the following functions belong to language understanding in natural language processing?
+
+- A. Text classification ✅
+- B. Word segmentation
+- C. Sentiment analysis ✅
+- D. Intent recognition ✅
+
+**Answer:** ACD
+
+> Language understanding analyses meaning, intent and sentiment: text classification, sentiment analysis and intent recognition. Word segmentation is a basic text-processing step rather than language understanding.
+
+**C034.** Which of the following steps are included in the text recognition (OCR) service process?
+
+- A. Image input ✅
+- B. Structured information review ✅
+- C. Structured information extraction ✅
+- D. Text localization ✅
+
+**Answer:** ABCD
+
+> The OCR process covers image input, text localization (finding where text is), structured information extraction, and structured information review (checking the extracted data).
+
+### True or False
+
+**C035.** A lack of computing power is a current challenge facing computer vision technology.
+
+**Answer:** False
+
+**C036.** Challenges facing speech interaction include non-uniform input, background noise and poor model effectiveness.
+
+**Answer:** True
+
+**C037.** Huawei's self-developed Ascend chips are designed specifically for AI computing.
+
+**Answer:** True
+
+**C038.** Medical insurance claim processing can be simplified by using the Huawei Cloud EI text recognition (OCR) API.
+
+**Answer:** True
+
+**C039.** ModelArts ExeML (automatic learning) is intended for algorithm engineers doing engineering project development.
+
+**Answer:** False
+
+**C040.** ModelArts resource scheduling can be divided into two modes: Turbo and Economic.
+
+**Answer:** True
+
+> Note: the other CSDN post lists three ModelArts training modes (Turbo, Regular and Economic).
+
+**C041.** The BLEU metric is commonly used in the field of machine translation.
+
+**Answer:** True
+
+**C042.** The ModelArts intelligent labeling feature labels samples automatically based on reinforcement learning.
+
+**Answer:** False
+
+**C043.** Visual tracking is a mid-level computer vision task.
+
+**Answer:** False

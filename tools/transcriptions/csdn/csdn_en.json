@@ -1,0 +1,854 @@
+[
+ {
+  "file": "csdn2023-Q1",
+  "type": "tf",
+  "qnum": 1,
+  "stem": "Visual tracking is a mid-level computer vision task.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q1: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q2",
+  "type": "tf",
+  "qnum": 2,
+  "stem": "Medical insurance claim processing can be simplified by using the Huawei Cloud EI text recognition (OCR) API.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q2: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q3",
+  "type": "tf",
+  "qnum": 3,
+  "stem": "ModelArts resource scheduling can be divided into two modes: Turbo and Economic.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "Note: the other CSDN post lists three ModelArts training modes (Turbo, Regular and Economic).",
+  "ref": "CSDN 2023 post, Q3: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q4",
+  "type": "tf",
+  "qnum": 4,
+  "stem": "A lack of computing power is a current challenge facing computer vision technology.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q4: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q5",
+  "type": "tf",
+  "qnum": 5,
+  "stem": "The BLEU metric is commonly used in the field of machine translation.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q5: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q6",
+  "type": "tf",
+  "qnum": 6,
+  "stem": "ModelArts ExeML (automatic learning) is intended for algorithm engineers doing engineering project development.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q6: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q7",
+  "type": "tf",
+  "qnum": 7,
+  "stem": "Huawei's self-developed Ascend chips are designed specifically for AI computing.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q7: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q8",
+  "type": "tf",
+  "qnum": 8,
+  "stem": "The ModelArts intelligent labeling feature labels samples automatically based on reinforcement learning.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q8: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q9",
+  "type": "tf",
+  "qnum": 9,
+  "stem": "Challenges facing speech interaction include non-uniform input, background noise and poor model effectiveness.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q9: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q10",
+  "type": "single",
+  "qnum": 10,
+  "stem": "When a machine can understand and think, and make decisions like a human, which stage has AI entered?",
+  "options": [
+   "Computational intelligence",
+   "Perceptual intelligence",
+   "Cognitive intelligence",
+   "Autonomous intelligence"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Cognitive intelligence"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q10: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q11",
+  "type": "single",
+  "qnum": 11,
+  "stem": "Which AI technology is used in medical image analysis?",
+  "options": [
+   "Computer vision",
+   "Natural language processing",
+   "Speech recognition",
+   "Recommendation system"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Computer vision"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q11: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q12",
+  "type": "single",
+  "qnum": 12,
+  "stem": "Which Huawei Cloud EI API provides an object detection service?",
+  "options": [
+   "Image Recognition",
+   "Image Search",
+   "Content Moderation",
+   "Speech Interaction"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Image Recognition"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q12: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q13",
+  "type": "single",
+  "qnum": 13,
+  "stem": "Entity-level sentiment analysis belongs to which subtask category of natural language processing services?",
+  "options": [
+   "Language understanding",
+   "Language generation",
+   "Machine translation",
+   "Image search"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Language understanding"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q13: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q14",
+  "type": "single",
+  "qnum": 14,
+  "stem": "In a customer-service quality inspection scenario, which capability of the Speech Interaction Service is used?",
+  "options": [
+   "Real-time speech transcription",
+   "Recorded audio file recognition",
+   "Speech synthesis",
+   "Short sentence recognition"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Recorded audio file recognition"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q14: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q15",
+  "type": "single",
+  "qnum": 15,
+  "stem": "Which of the following is NOT a function of the ModelArts model repository?",
+  "options": [
+   "Importing trained models",
+   "Importing custom images",
+   "Importing customized templates",
+   "Importing model templates"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Importing customized templates"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q15: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q16",
+  "type": "single",
+  "qnum": 16,
+  "stem": "Which of the following is NOT a ModelArts AI model compression technique?",
+  "options": [
+   "Model pruning",
+   "Model quantization",
+   "Model optimization",
+   "Network distillation"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Model optimization"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q16: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q17",
+  "type": "single",
+  "qnum": 17,
+  "stem": "Which of the following is NOT a challenge facing speech interaction?",
+  "options": [
+   "Lighting changes",
+   "Non-uniform input",
+   "Noise",
+   "Model effectiveness"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Lighting changes"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q17: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q18",
+  "type": "single",
+  "qnum": 18,
+  "stem": "Image analysis belongs to mid-level computer vision. Which of the following elements does NOT belong to image analysis?",
+  "options": [
+   "Edge",
+   "Scene",
+   "Orientation",
+   "Texture"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Scene"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q18: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q19",
+  "type": "single",
+  "qnum": 19,
+  "stem": "Smart speakers belong to which stage of AI technology?",
+  "options": [
+   "Computational intelligence",
+   "Perceptual intelligence",
+   "Cognitive intelligence",
+   "Arithmetic intelligence"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Perceptual intelligence"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q19: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q20",
+  "type": "single",
+  "qnum": 20,
+  "stem": "Search-by-image mainly uses which AI technology?",
+  "options": [
+   "Computer vision",
+   "Natural language processing",
+   "Speech processing",
+   "Recommendation system"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Computer vision"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q20: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2023-Q21",
+  "type": "single",
+  "qnum": 21,
+  "stem": "Different data sources can cooperate to train a model while keeping data private and secure, further breaking through the data bottleneck. What is this learning method called?",
+  "options": [
+   "Private learning",
+   "Federated learning",
+   "Reinforcement learning",
+   "Active learning"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Federated learning"
+  ],
+  "explanation": "",
+  "ref": "CSDN 2023 post, Q21: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q1",
+  "type": "single",
+  "qnum": 1,
+  "stem": "Which of the following is NOT a computer vision task?",
+  "options": [
+   "Semantic understanding",
+   "Visual tracking",
+   "Action recognition",
+   "Image retrieval"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Semantic understanding"
+  ],
+  "explanation": "Semantic understanding usually belongs to natural language processing and deals with the meaning of text, not visual information. Visual tracking, action recognition and image retrieval are typical computer vision tasks.",
+  "ref": "CSDN 2026 post, Q1: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q2",
+  "type": "single",
+  "qnum": 2,
+  "stem": "Which of the following modes is NOT supported by the ModelArts training platform?",
+  "options": [
+   "Quick mode",
+   "Turbo mode",
+   "Economic mode",
+   "Regular mode"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Quick mode"
+  ],
+  "explanation": "According to the ModelArts documentation, training jobs support Turbo (high performance), Regular (general) and Economic modes. There is no 'Quick' mode.",
+  "ref": "CSDN 2026 post, Q2: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q3",
+  "type": "single",
+  "qnum": 3,
+  "stem": "Recognizing logistics electronic waybills belongs to which application scenario of the Huawei Cloud text recognition (OCR) service?",
+  "options": [
+   "General OCR",
+   "Receipt OCR",
+   "ID document OCR",
+   "Industry OCR"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Industry OCR"
+  ],
+  "explanation": "Logistics waybills have a fixed, industry-specific layout, so Huawei Cloud OCR classifies this kind of document recognition as industry OCR.",
+  "ref": "CSDN 2026 post, Q3: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q4",
+  "type": "single",
+  "qnum": 4,
+  "stem": "With AI, a camera can perform face recognition. Which stage of AI does this belong to?",
+  "options": [
+   "Computational intelligence",
+   "Arithmetic intelligence",
+   "Perceptual intelligence",
+   "Cognitive intelligence"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Perceptual intelligence"
+  ],
+  "explanation": "Face recognition is perceptual intelligence: machines use sensors such as cameras and microphones to obtain and recognize information from the outside world. Computational intelligence focuses on fast computing and storage; cognitive intelligence involves deeper understanding, reasoning and decision-making.",
+  "ref": "CSDN 2026 post, Q4: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q5",
+  "type": "single",
+  "qnum": 5,
+  "stem": "Image analysis belongs to mid-level computer vision. Which of the following elements does NOT belong to image analysis?",
+  "options": [
+   "Edge",
+   "Scene",
+   "Orientation",
+   "Texture"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Scene"
+  ],
+  "explanation": "Image analysis extracts and describes features and structure from raw pixels; edges, orientation and texture are local image features. A 'scene' is a higher-level, holistic understanding of the image content, which is a high-level vision task.",
+  "ref": "CSDN 2026 post, Q5: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q6",
+  "type": "single",
+  "qnum": 6,
+  "stem": "Which of the following is NOT a Huawei Ascend chip series?",
+  "options": [
+   "Ascend-Tiny",
+   "Ascend-Mini",
+   "Ascend-Middle",
+   "Ascend-Max"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Ascend-Middle"
+  ],
+  "explanation": "When Huawei announced its full-stack AI solution in 2018, it named five Ascend series: Ascend-Max, Ascend-Mini, Ascend-Lite, Ascend-Tiny and Ascend-Nano. 'Ascend-Middle' is not one of them. (Answer keys disagree. Other view, CSDN post: \"Ascend-Tiny\".)",
+  "ref": "CSDN 2026 post, Q6: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "disputed"
+  ]
+ },
+ {
+  "file": "csdn2026-Q7",
+  "type": "single",
+  "qnum": 7,
+  "stem": "Which of the following practical scenarios can be implemented with the Huawei Cloud text recognition (OCR) service?",
+  "options": [
+   "Finding stolen images",
+   "Unmanned checkout",
+   "Financial reimbursement",
+   "Sentiment analysis of car reviews"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Financial reimbursement"
+  ],
+  "explanation": "OCR turns text in images, scans or PDFs into editable text, so it can read key fields such as amount, date and tax number from invoices for reimbursement. Finding stolen images uses image similarity, unmanned checkout uses computer vision product recognition, and review sentiment analysis is NLP.",
+  "ref": "CSDN 2026 post, Q7: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q8",
+  "type": "single",
+  "qnum": 8,
+  "stem": "In 2018, Huawei launched its full-stack, all-scenario AI solution. Which product in this solution provides AI framework capabilities?",
+  "options": [
+   "Application enablement",
+   "MindSpore",
+   "CANN",
+   "Ascend"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "MindSpore"
+  ],
+  "explanation": "MindSpore is Huawei's all-scenario AI computing framework for developing, training and deploying models. CANN is the chip operator library and compute engine, Ascend is the AI processor, and application enablement is the upper-layer platform for industries.",
+  "ref": "CSDN 2026 post, Q8: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q9",
+  "type": "single",
+  "qnum": 9,
+  "stem": "Natural language processing can be divided into basic algorithms, language understanding and language generation. Which of the following does NOT belong to language generation?",
+  "options": [
+   "Text summarization",
+   "Machine translation",
+   "Text sentiment classification",
+   "Text generation"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Text sentiment classification"
+  ],
+  "explanation": "Language generation produces natural-language text (summaries, translations, generated text). Sentiment classification analyses the attitude of existing text, which is language understanding.",
+  "ref": "CSDN 2026 post, Q9: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q10",
+  "type": "single",
+  "qnum": 10,
+  "stem": "Which of the following statements about the challenges of putting AI into practice is INCORRECT?",
+  "options": [
+   "Results are predictably stable and reliable",
+   "Algorithms can be biased",
+   "Complex business scenarios are hard to understand",
+   "Data privacy and model privacy must be protected"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Results are predictably stable and reliable"
+  ],
+  "explanation": "Model decisions, especially in deep learning, are often a 'black box', and outputs can become unstable because of data distribution changes or adversarial attacks. So 'results are predictably stable and reliable' is the opposite of reality; bias, complex scenarios and privacy are all recognized challenges.",
+  "ref": "CSDN 2026 post, Q10: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q11",
+  "type": "single",
+  "qnum": 11,
+  "stem": "Background noise and poor microphone quality affect which AI application?",
+  "options": [
+   "Computer vision",
+   "Natural language processing",
+   "Speech interaction",
+   "Recommendation system"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Speech interaction"
+  ],
+  "explanation": "Noise and poor microphones directly degrade audio capture, which speech interaction (speech recognition, wake-up and so on) depends on. Computer vision, NLP and recommendation systems do not rely on audio capture quality.",
+  "ref": "CSDN 2026 post, Q11: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q12",
+  "type": "single",
+  "qnum": 12,
+  "stem": "Which of the following statements about ModelArts ExeML (automatic learning) is INCORRECT?",
+  "options": [
+   "ExeML automatically designs, tunes, trains, compresses and deploys models based on labeled data",
+   "Developers need professional development skills and coding ability",
+   "ExeML automatically searches for the best neural network architecture and hyperparameters, and performs data augmentation automatically",
+   "ExeML requires no coding or parameter tuning by the user"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Developers need professional development skills and coding ability"
+  ],
+  "explanation": "ExeML lowers the barrier to AI development: you can train and deploy a model by labeling data and configuring a task, without deep algorithm or coding skills. So saying it requires professional coding ability is wrong; the other statements describe ExeML correctly.",
+  "ref": "CSDN 2026 post, Q12: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q13",
+  "type": "single",
+  "qnum": 13,
+  "stem": "ModelArts can label image data online. Which of the following is NOT a labeling feature?",
+  "options": [
+   "Number of bounding boxes",
+   "Bounding box size",
+   "Bounding box aspect ratio",
+   "Bounding box color"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Bounding box color"
+  ],
+  "explanation": "The number, size and aspect ratio of bounding boxes describe the labeled objects and help analyse a dataset. Box color is only a display setting of the labeling tool.",
+  "ref": "CSDN 2026 post, Q13: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q14",
+  "type": "single",
+  "qnum": 14,
+  "stem": "Language understanding and language generation belong to which stage of AI?",
+  "options": [
+   "Cognitive intelligence",
+   "Perceptual intelligence",
+   "Arithmetic intelligence",
+   "Computational intelligence"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Cognitive intelligence"
+  ],
+  "explanation": "Understanding and generating language involve deep comprehension, reasoning and creative expression, which is cognitive intelligence. Perceptual intelligence recognizes sensory input such as images and speech; computational intelligence is about computing and storage.",
+  "ref": "CSDN 2026 post, Q14: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q15",
+  "type": "single",
+  "qnum": 15,
+  "stem": "If a model also gives correct outputs for unseen data that follows the same pattern, it generalizes well. Evaluating generalization requires a test dataset. Which of the following methods must NOT be used to build the test data?",
+  "options": [
+   "Take part of the training data that has already been used as the test dataset",
+   "Split the training set and test set before training starts, and use that test set for evaluation",
+   "Collect an additional dataset close to the application scenario as the test dataset",
+   "After the AI application goes live, legally and compliantly collect real scenario data through the business back end as the test dataset"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Take part of the training data that has already been used as the test dataset"
+  ],
+  "explanation": "Test data must be fully independent of the training data. Re-using data the model has already seen during training leaks information and cannot show how well the model generalizes. Splitting beforehand, or collecting new scenario data, both give independent test data.",
+  "ref": "CSDN 2026 post, Q15: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q16",
+  "type": "single",
+  "qnum": 16,
+  "stem": "An application deployment scenario has high data throughput and requires the lowest possible inference latency. Which service type is most suitable?",
+  "options": [
+   "Batch inference",
+   "Edge service",
+   "Online (real-time) service",
+   "On-device inference"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Online (real-time) service"
+  ],
+  "explanation": "An online (real-time) service runs in the cloud behind an API, handles many concurrent requests and returns results quickly, so it suits high-throughput, low-latency inference. Batch inference does not focus on latency, and edge or on-device inference cannot match the cloud's throughput at scale.",
+  "ref": "CSDN 2026 post, Q16: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q17",
+  "type": "single",
+  "qnum": 17,
+  "stem": "Which of the following statements about the ModelArts model repository is INCORRECT?",
+  "options": [
+   "It supports publishing AI algorithms as inference services in Docker image form, protecting third-party model assets",
+   "It supports publishing algorithms directly as inference services from model files, making model launch more flexible and efficient",
+   "It does not support importing external models into ModelArts",
+   "It supports independent maintenance and upgrades of different AI models"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "It does not support importing external models into ModelArts"
+  ],
+  "explanation": "The ModelArts model repository manages the full model lifecycle and supports importing external models trained with frameworks such as TensorFlow, PyTorch and MindSpore. So 'does not support importing external models' is wrong.",
+  "ref": "CSDN 2026 post, Q17: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q18",
+  "type": "single",
+  "qnum": 18,
+  "stem": "Huawei Cloud Natural Language Processing can apply syntactic analysis to massive amounts of text to quickly find the hot topics users care about. What is this application scenario called?",
+  "options": [
+   "Semantic matching",
+   "Information extraction",
+   "Fine-grained sentiment analysis",
+   "Hot-word mining"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Hot-word mining"
+  ],
+  "explanation": "Finding frequent, new or key terms in large volumes of text to reveal what users care about is hot-word mining. Semantic matching compares text similarity, information extraction pulls out structured data, and fine-grained sentiment analysis rates opinions on specific aspects.",
+  "ref": "CSDN 2026 post, Q18: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q19",
+  "type": "single",
+  "qnum": 19,
+  "stem": "AI adoption faces many challenges. Which of the following descriptions of data challenges is INCORRECT?",
+  "options": [
+   "Poor data quality",
+   "Low labeling cost",
+   "Multi-source heterogeneous data",
+   "High data compliance requirements"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Low labeling cost"
+  ],
+  "explanation": "Large-scale, high-quality labeling usually takes a lot of people and time, so labeling cost is high, not low. Poor quality, heterogeneous sources and compliance requirements are all real data challenges.",
+  "ref": "CSDN 2026 post, Q19: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q20",
+  "type": "multi",
+  "qnum": 20,
+  "stem": "Which of the following functions belong to language understanding in natural language processing?",
+  "options": [
+   "Text classification",
+   "Word segmentation",
+   "Sentiment analysis",
+   "Intent recognition"
+  ],
+  "answer_letters": "ACD",
+  "answer_texts": [
+   "Text classification",
+   "Sentiment analysis",
+   "Intent recognition"
+  ],
+  "explanation": "Language understanding analyses meaning, intent and sentiment: text classification, sentiment analysis and intent recognition. Word segmentation is a basic text-processing step rather than language understanding.",
+  "ref": "CSDN 2026 post, Q20: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q21",
+  "type": "multi",
+  "qnum": 21,
+  "stem": "Which of the following technologies can be used for edge model optimization?",
+  "options": [
+   "Selection of a more appropriate optimizer",
+   "Network distillation",
+   "Model pruning",
+   "Model quantization"
+  ],
+  "answer_letters": "BCD",
+  "answer_texts": [
+   "Network distillation",
+   "Model pruning",
+   "Model quantization"
+  ],
+  "explanation": "Edge optimization shrinks models for resource-limited devices: distillation moves knowledge into a smaller model, pruning removes unimportant parameters, and quantization lowers numeric precision. Choosing an optimizer is a training-stage decision.",
+  "ref": "CSDN 2026 post, Q21: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q22",
+  "type": "multi",
+  "qnum": 22,
+  "stem": "Which of the following steps are included in the text recognition (OCR) service process?",
+  "options": [
+   "Image input",
+   "Structured information review",
+   "Structured information extraction",
+   "Text localization"
+  ],
+  "answer_letters": "ABCD",
+  "answer_texts": [
+   "Image input",
+   "Structured information review",
+   "Structured information extraction",
+   "Text localization"
+  ],
+  "explanation": "The OCR process covers image input, text localization (finding where text is), structured information extraction, and structured information review (checking the extracted data).",
+  "ref": "CSDN 2026 post, Q22: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q23",
+  "type": "multi",
+  "qnum": 23,
+  "stem": "Which of the following are typical computer vision application scenarios?",
+  "options": [
+   "Semantic segmentation",
+   "Image search",
+   "Vehicle detection",
+   "Chat conversation"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Semantic segmentation",
+   "Image search",
+   "Vehicle detection"
+  ],
+  "explanation": "Semantic segmentation, image search and vehicle detection analyse images or video. Chat conversation belongs to natural language processing.",
+  "ref": "CSDN 2026 post, Q23: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": []
+ },
+ {
+  "file": "csdn2026-Q24",
+  "type": "multi",
+  "qnum": 24,
+  "stem": "Which application scenarios does the Huawei Cloud Image Recognition API service include?",
+  "options": [
+   "Scene analysis",
+   "Image tagging",
+   "Object detection",
+   "Smart album"
+  ],
+  "answer_letters": "ACD",
+  "answer_texts": [
+   "Scene analysis",
+   "Object detection",
+   "Smart album"
+  ],
+  "explanation": "According to the CSDN post, Image Recognition covers scene analysis, object detection and smart albums. (Answer keys disagree. Other view: the post's own explanation also lists image tagging as an Image Recognition feature.)",
+  "ref": "CSDN 2026 post, Q24: https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "disputed"
+  ]
+ }
+]

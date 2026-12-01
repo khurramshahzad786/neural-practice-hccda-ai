@@ -10,8 +10,9 @@
   --np-hero:radial-gradient(120% 140% at 100% 0%,#0b3b9e 0%,#071330 45%,#04070f 100%);
 }
 .stApp{background:linear-gradient(180deg,var(--np-bg-top) 0%,var(--np-bg) 260px,var(--np-bg) 100%);}
-.block-container{padding-top:1rem;padding-bottom:3rem;max-width:780px;}
-#MainMenu, footer, header [data-testid="stToolbar"]{visibility:hidden;}
+/* Streamlit's fixed top header (and its toolbar) would cover the top of the page; this app doesn't use it. */
+header[data-testid="stHeader"], #MainMenu, footer{display:none !important;}
+.block-container, [data-testid="stMainBlockContainer"]{padding-top:1.25rem !important;padding-bottom:3rem;max-width:780px;}
 
 /* brand */
 .np-logo{width:64px;height:64px;border-radius:14px;object-fit:cover;flex:0 0 auto}
@@ -61,17 +62,17 @@
 .np-q .hint{margin-top:8px;font-size:.8rem;color:var(--np-muted)}
 
 /* answer buttons (unanswered state) */
-div[data-testid="stButton"] > button{border-radius:14px;min-height:3rem;text-align:left;justify-content:flex-start;
+div[data-testid="stButton"] button{border-radius:14px;min-height:3rem;text-align:left;justify-content:flex-start;
   padding:.7rem 1rem;border:1.5px solid var(--np-line);background:var(--np-card);color:var(--np-ink);
   transition:all .12s ease;white-space:normal;line-height:1.4}
 @media (hover:hover){ /* no sticky hover after a tap on touch screens */
-  div[data-testid="stButton"] > button:hover{border-color:var(--np-brand);color:var(--np-brand);background:var(--np-hover-bg)}
+  div[data-testid="stButton"] button:hover{border-color:var(--np-brand);color:var(--np-brand);background:var(--np-hover-bg)}
 }
-div[data-testid="stButton"] > button:disabled{opacity:.5}
-div[data-testid="stButton"] > button[kind="primary"]{background:linear-gradient(90deg,var(--np-brand),var(--np-brand2));
+div[data-testid="stButton"] button:disabled{opacity:.5}
+div[data-testid="stButton"] button[kind="primary"]{background:linear-gradient(90deg,var(--np-brand),var(--np-brand2));
   color:#fff;border:none;justify-content:center;text-align:center;font-weight:700}
-div[data-testid="stButton"] > button[kind="primary"]:hover{filter:brightness(1.06);color:#fff}
-div[data-testid="stButton"] > button p{font-size:1rem}
+div[data-testid="stButton"] button[kind="primary"]:hover{filter:brightness(1.06);color:#fff}
+div[data-testid="stButton"] button p{font-size:1rem}
 
 /* answer-option buttons: left aligned like an exam sheet; m1_ = selected multi-answer option */
 [class*="st-key-s_"] button,[class*="st-key-m0_"] button,[class*="st-key-m1_"] button{justify-content:flex-start;text-align:left}
@@ -116,6 +117,24 @@ div[data-testid="stButton"] > button p{font-size:1rem}
 .np-kv{color:var(--np-ink2);margin:.35rem 0 0;font-size:.95rem}
 .np-foot{text-align:center;color:var(--np-muted);font-size:.78rem;margin-top:28px}
 
+/* theme switch: round moon / sun button, top right */
+.st-key-theme_btn{display:flex !important;justify-content:flex-end;width:100% !important}
+.st-key-theme_btn > div{margin-left:auto}
+.st-key-theme_btn button{width:46px !important;min-width:46px;height:46px;min-height:46px !important;border-radius:50% !important;
+  padding:0 !important;justify-content:center !important;font-size:1.35rem;box-shadow:0 4px 14px -6px rgba(15,23,42,.35)}
+.st-key-theme_btn button p{font-size:1.35rem !important}
+
+/* always-open panels under the question: question map and exam options */
+.st-key-map_panel, .st-key-options_panel{background:var(--np-card);border-radius:16px !important;border-color:var(--np-line) !important}
+.np-panel-title{font-weight:700;color:var(--np-ink);font-size:.95rem;margin-bottom:2px}
+.st-key-map_panel [data-testid="stButtonGroup"] button{min-width:44px;justify-content:center}
+.np-legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 6px;font-size:.78rem;color:var(--np-muted);margin-top:4px}
+.np-legend span{display:inline-block;width:12px;height:12px;border-radius:4px;border:1.5px solid var(--np-line);margin-left:8px}
+.np-legend span:first-child{margin-left:0}
+.np-legend span.ok{background:var(--np-ok);border-color:var(--np-ok)}
+.np-legend span.bad{background:var(--np-bad);border-color:var(--np-bad)}
+.np-legend span.cur{border-color:var(--np-brand);box-shadow:0 0 0 1px var(--np-brand)}
+
 @media (max-width:640px){
   /* keep button rows / metrics side by side on phones instead of stacking */
   [data-testid="stHorizontalBlock"]{flex-wrap:nowrap !important;gap:.5rem !important}
@@ -128,3 +147,6 @@ div[data-testid="stButton"] > button p{font-size:1rem}
   .np-q{padding:14px 14px 10px}.np-q .text{font-size:1rem}
   .np-score{justify-content:center;text-align:center}
 }
+/* top bar: the theme button column shrinks to the button, so it sits at the right edge on every screen */
+.st-key-topbar [data-testid="stColumn"]:last-child{flex:0 0 auto !important;width:auto !important;min-width:0 !important}
+.st-key-topbar [data-testid="stColumn"]:first-child{flex:1 1 auto !important}

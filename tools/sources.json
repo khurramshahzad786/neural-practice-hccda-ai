@@ -23,11 +23,18 @@
       "trust": 3
     },
     {
+      "key": "csdn",
+      "name": "CSDN Community Question Bank",
+      "description": "Two public HCCDA-AI question banks posted on CSDN (damodev.csdn.net, 2023 and 2026), translated from Chinese by Neural ThinkPad. Questions the posts did not answer are left out. Each question links to its original post.",
+      "answers": "Unofficial answers from the CSDN posts; one clear error corrected and flagged",
+      "trust": 4
+    },
+    {
       "key": "teacher",
       "name": "Teacher Practice Set",
-      "description": "Teacher-provided practice questions with an unofficial answer key.",
-      "answers": "Unofficial teacher answer key",
-      "trust": 4
+      "description": "The teacher's 30-question practice set (9 true/false, 12 single, 9 multiple choice). These are the same questions as the Huawei Practice Exam. The teacher's answer key matched the official answers on 29 of 30; the one difference (the 'cat node' knowledge-representation question) uses the official answer, Symbolism.",
+      "answers": "Official Huawei answers (teacher key checked against them)",
+      "trust": 5
     }
   ]
 }

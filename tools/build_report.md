@@ -1,8 +1,8 @@
 # Build report
 
-- Records per source: Huawei Practice Exam 905, Online Practice Portal 108, Scribd Practice Set 80, Teacher Practice Set 30
-- Question groups after de-duplication: 208
-- Unique questions in bank: 208
+- Records per source: Huawei Practice Exam 905, Online Practice Portal 108, Scribd Practice Set 80, CSDN Community Question Bank 45, Teacher Practice Set 30
+- Question groups after de-duplication: 251
+- Unique questions in bank: 251
 - Answer conflicts inside a source (majority vote used): 0
 - Cross-source disagreements (most trusted source used): 1
 - Unresolved (excluded): 0
@@ -28,6 +28,8 @@
 - S058: Which of the following are types of access keys used for API authentication on Huawei Cloud?
 - S067: All Huawei Cloud APIs can be accessed using a RESTful API call.
 - S073: ModelArts provides a managed CI/CD pipeline for automating the AI model lifecycle.
+- C023: Which of the following is NOT a Huawei Ascend chip series?
+- C031: Which application scenarios does the Huawei Cloud Image Recognition API service include?
 
 ## Non-question screenshots
 

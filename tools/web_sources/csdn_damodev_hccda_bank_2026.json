@@ -1,0 +1,520 @@
+[
+ {
+  "file": "csdn_damodev_hccda_bank_2026-1",
+  "type": "single",
+  "qnum": 1,
+  "stem": "以下哪个任务不属于计算机视觉任务？",
+  "options": [
+   "语义理解",
+   "视觉追踪",
+   "动作识别",
+   "图像检索"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "语义理解"
+  ],
+  "explanation": "语义理解通常属于自然语言处理（NLP）领域，主要处理文本的意义，而不直接处理视觉信息。视觉追踪、动作识别和图像检索都是典型的计算机视觉任务，涉及对图像或视频的分析和处理。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-2",
+  "type": "single",
+  "qnum": 2,
+  "stem": "ModelArts训练平台不支持以下哪种模式？",
+  "options": [
+   "Quick模式",
+   "Turbo模式",
+   "Economic模式",
+   "Regular模式"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Quick模式"
+  ],
+  "explanation": "ModelArts是华为云提供的AI开发平台，根据其官方文档介绍，其训练任务支持的主要模式包括Turbo（高性能）、Regular（通用）和Economic（经济）模式，并没有所谓的“Quick模式”。因此“Quick模式”不属于其支持的模式。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh",
+   "conflicts_with_other_source:csdn_damodev_hccda_2023-3"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-3",
+  "type": "single",
+  "qnum": 3,
+  "stem": "物流电子面单识别，属于华为云文字识别服务的哪种应用场景？",
+  "options": [
+   "通用类OCR",
+   "票据类OCR",
+   "证件类OCR",
+   "行业类OCR"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "行业类OCR"
+  ],
+  "explanation": "物流电子面单具有特定的格式和字段，是物流行业特有的单据类型。华为云文字识别服务将此类针对特定行业、具有固定版式的单据识别归类为“行业类OCR”应用场景。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-4",
+  "type": "single",
+  "qnum": 4,
+  "stem": "摄像头有了AI技术的加持，可以实现人脸识别，这属于哪一阶段的人工智能？",
+  "options": [
+   "计算智能",
+   "运算智能",
+   "感知智能",
+   "认知智能"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "感知智能"
+  ],
+  "explanation": "人脸识别技术属于“感知智能”阶段。感知智能指机器通过传感器（如摄像头、麦克风）获取外界信息，并能够进行识别和理解，例如识别图像中的人脸、物体，或听懂语音内容。计算/运算智能侧重于快速计算和存储，认知智能则涉及更深层次的理解、推理和决策。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-5",
+  "type": "single",
+  "qnum": 5,
+  "stem": "图像分析属于中层计算机视觉，以下哪种元素不属于图像分析？",
+  "options": [
+   "边缘",
+   "场景",
+   "朝向",
+   "纹理"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "场景"
+  ],
+  "explanation": "图像分析属于计算机视觉的中层处理，主要关注从原始像素中提取和描述图像的特征、结构等中间表示。边缘、朝向和纹理都是图像本身的内在属性或局部特征，属于图像分析的范畴。而“场景”通常指的是对图像内容的更高层次、整体性的理解和语义解释，这属于高层计算机视觉（如场景理解、图像分类）的任务，因此不属于图像分析的基本元素。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh",
+   "duplicate_of:csdn_damodev_hccda_2023-18"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-6",
+  "type": "single",
+  "qnum": 6,
+  "stem": "以下哪一款芯片不属于华为Ascend芯片？",
+  "options": [
+   "Ascend-Tiny",
+   "Ascend-Mini",
+   "Ascend-Middle",
+   "Ascend-Max"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Ascend-Tiny"
+  ],
+  "explanation": "根据华为昇腾（Ascend）AI处理器系列的公开信息，其产品命名主要包括：Ascend 310（面向边缘推理的Mini系列）、Ascend 610、Ascend 710（面向数据中心推理和训练的Middle/Max系列）以及Ascend 910（面向数据中心的Max系列）。并没有官方命名的“Ascend-Tiny”型号。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-7",
+  "type": "single",
+  "qnum": 7,
+  "stem": "以下哪个实践场景可以用华为云文字识别服务实现？",
+  "options": [
+   "盗图查询",
+   "无人收银台",
+   "财务报销",
+   "汽车评论情感分析"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "财务报销"
+  ],
+  "explanation": "华为云文字识别（OCR）服务主要用于将图片、扫描件或PDF文档中的文字内容识别并转换为可编辑的文本。财务报销场景中，通常需要将各类发票、票据上的关键信息（如金额、日期、税号等）自动识别录入系统，这正是OCR服务的典型应用。盗图查询涉及图像相似度匹配，无人收银台主要涉及计算机视觉中的商品识别，汽车评论情感分析属于自然语言处理范畴，三者均不主要依赖文字识别技术。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-8",
+  "type": "single",
+  "qnum": 8,
+  "stem": "2018年，华为推出全栈全场景AI解决方案。该解决方案中，哪一款产品提供了AI框架的能力？",
+  "options": [
+   "应用使能",
+   "MindSpore",
+   "CANN",
+   "Ascend"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "MindSpore"
+  ],
+  "explanation": "在华为全栈全场景AI解决方案中，MindSpore是华为自研的全场景AI计算框架，为开发者提供了模型开发、训练和部署的框架能力。CANN（Compute Architecture for Neural Networks）是芯片算子库和计算引擎，Ascend是AI处理器芯片，应用使能则是面向行业的上层解决方案或平台。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-9",
+  "type": "single",
+  "qnum": 9,
+  "stem": "自然语言处理技术可分为基础算法、语言理解、语言生成三大领域，以下哪一项不属于语言生成领域？",
+  "options": [
+   "文本摘要",
+   "机器翻译",
+   "文本情感分类",
+   "文本生成"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "文本情感分类"
+  ],
+  "explanation": "语言生成领域的任务是让机器根据输入的信息（如关键词、摘要、另一语言文本等）生成符合语法和语义的自然语言文本。文本摘要（生成摘要文本）、机器翻译（生成目标语言文本）和文本生成都属于此领域。而文本情感分类是分析给定文本所表达的情感倾向（如正面、负面），属于语言理解领域的任务。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-10",
+  "type": "single",
+  "qnum": 10,
+  "stem": "以下关于人工智能技术落地挑战的描述，错误的是哪一项？",
+  "options": [
+   "预见结果稳定可靠",
+   "算法存在偏见",
+   "复杂业务场景理解难度大",
+   "数据隐私及模型隐私需要得到保障"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "预见结果稳定可靠"
+  ],
+  "explanation": "人工智能技术在实际落地中面临诸多挑战。算法模型（尤其是深度学习）的决策过程常被视为“黑盒”，其输出结果可能因数据分布变化、对抗样本攻击等因素而变得不稳定或不可靠，这是重要的挑战之一。因此，“预见结果稳定可靠”这一描述与实际情况相反。而算法偏见（B）、复杂场景理解难（C）以及数据与模型隐私问题（D）都是公认的AI落地挑战。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-11",
+  "type": "single",
+  "qnum": 11,
+  "stem": "背景噪音，麦克风收音质量低下，会影响以下哪个人工智能应用？",
+  "options": [
+   "计算机视觉",
+   "自然语言处理",
+   "语音交互",
+   "推荐系统"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "语音交互"
+  ],
+  "explanation": "背景噪音和麦克风质量低下直接影响音频信号的采集和前端处理，而这些是语音交互（包括语音识别、语音唤醒等）应用的基础。这类问题会导致音频信号不清晰，进而严重影响语音识别和处理的准确性。计算机视觉处理图像，自然语言处理主要处理文本，推荐系统基于用户行为和内容数据，均不直接受音频采集质量影响。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-12",
+  "type": "single",
+  "qnum": 12,
+  "stem": "以下关于ModelArts自动学习的描述，错误的是哪一项？",
+  "options": [
+   "自动学习功能根据标注数据自动设计模型 自动调参 自动训练，自动压缩和部署模型",
+   "开发者需要专业的开发基础和编码能力",
+   "自动学习会自动搜索最佳的神经网络架构，超参数，并自动做数据增强",
+   "自动学习无需用户编码和调参"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "开发者需要专业的开发基础和编码能力"
+  ],
+  "explanation": "ModelArts的自动学习功能旨在降低AI应用开发门槛，让开发者无需深厚的算法和编码基础即可通过标注数据、配置任务来完成模型训练和部署。因此，描述其“需要专业的开发基础和编码能力”是与该功能的定位相悖的。选项A、C、D均正确描述了自动学习的核心特点。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-13",
+  "type": "single",
+  "qnum": 13,
+  "stem": "可以使用ModelArts对图片数据进行在线标注，以下哪一项不属于标注特征？",
+  "options": [
+   "标注框数量",
+   "标注框尺寸",
+   "标注框纵横比",
+   "标注框颜色"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "标注框颜色"
+  ],
+  "explanation": "在图像数据标注中，标注框的数量、尺寸（如宽高）和纵横比（宽高比）都是描述标注对象位置、数量或形状的重要特征或统计信息，有助于分析数据集。而标注框的颜色通常是标注工具为了可视区分而设置的显示属性，不属于数据标注任务中描述目标对象本身的客观特征。因此标注框颜色不属于标注特征。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-14",
+  "type": "single",
+  "qnum": 14,
+  "stem": "语言理解和语言生成属于人工智能的哪个阶段？",
+  "options": [
+   "认知智能",
+   "感知智能",
+   "运算智能",
+   "计算智能"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "认知智能"
+  ],
+  "explanation": "语言理解（如阅读理解、情感分析）和语言生成（如对话、写作）涉及对语言符号的深层理解、逻辑推理和创造性表达，这属于人工智能的“认知智能”阶段。认知智能强调理解、思考、规划和决策等高级智能活动。感知智能主要处理视觉、听觉等感官信息的识别（如图像识别、语音识别），运算/计算智能则侧重基础的计算和存储能力。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-15",
+  "type": "single",
+  "qnum": 15,
+  "stem": "如果模型对具有同一规律、但从未见过的数据也能出正确的输出，则表示该模型有较好的泛化能力。评估模型的泛化能力需要一份测试数据集，我们不能采用以下哪种方式来构建测试数据？",
+  "options": [
+   "从已使用的训练数据集中取出一部分数据来作为测试数据集",
+   "在开始训练AI模型之前，就提前划分好训练集和测试集，这里的测试集用作评估模型的测试数据集",
+   "额外采集一批贴近应用场景的数据集作为测试数据集",
+   "AI应用上线后，在合法合规的前提下，通过业务后台搜集真实的应库场景数据作为测试数据集"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "从已使用的训练数据集中取出一部分数据来作为测试数据集"
+  ],
+  "explanation": "测试数据集必须与训练数据集完全独立，用于评估模型对未见过数据的泛化能力。从已使用的训练数据集中取出一部分作为测试集，会导致这部分数据在训练过程中已被模型“见过”或存在信息泄露，无法真实反映模型的泛化性能。B选项是标准的提前划分方式，C和D选项均能获得独立于原始训练集的新数据，适合作为测试数据。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-16",
+  "type": "single",
+  "qnum": 16,
+  "stem": "如果某应用部署场景征为数据吞吐量大，且要求推理时延要尽量低，那更适合部署为以下哪种服务？",
+  "options": [
+   "批量推理",
+   "边缘服务",
+   "在线服务",
+   "端侧推理"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "在线服务"
+  ],
+  "explanation": "在线服务（Online Service）通常指部署在云端或数据中心，能够通过API接口实时接收请求并快速返回推理结果的服务模式。其特点是可以处理大量并发请求（数据吞吐量大），并通过优化模型和计算资源来保证低延迟响应，适合高吞吐、低延迟的实时推理场景。批量推理主要用于处理大批量数据，不强调低延迟；边缘服务和端侧推理将模型部署在靠近数据源的设备上，主要优势是低延迟和隐私保护，但在处理大规模数据吞吐能力上通常不如云端在线服务。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-17",
+  "type": "single",
+  "qnum": 17,
+  "stem": "以下关于ModelArts模型仓库的描述中，错误的是哪一项？",
+  "options": [
+   "支持A算法以docker镜像的形式发布推理服务，有效保护三方模型资产",
+   "支持算法以模型文件的形式直接发布推理服务，模型上线更灵活更高效",
+   "不支持外部模型导入到ModelArts平台",
+   "支持不同A模型的独立维护和升级"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "不支持外部模型导入到ModelArts平台"
+  ],
+  "explanation": "ModelArts的模型仓库功能旨在管理AI模型的全生命周期。它支持导入多种格式的外部模型（如TensorFlow、PyTorch、MindSpore等框架训练出的模型），并在平台中进行管理、部署和推理。因此，“不支持外部模型导入到ModelArts平台”的描述是错误的。选项A、B、D的描述均符合ModelArts模型仓库的功能特点。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-18",
+  "type": "single",
+  "qnum": 18,
+  "stem": "华为云自然语言服务可以基于海量文本，运用语法分析技术，快速获取用户关注的热点，请问这个应用场景的名称是以下哪一项？",
+  "options": [
+   "语义匹配",
+   "信息抽取",
+   "细粒度情感分析",
+   "热词挖掘"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "热词挖掘"
+  ],
+  "explanation": "从海量文本中快速识别和提取出高频、新晋或关键词语，以发现用户关注热点和趋势，这正是“热词挖掘”（或称关键词提取）的典型应用场景。语义匹配用于判断文本相似度，信息抽取用于提取结构化信息，细粒度情感分析用于分析具体方面的情感倾向，均不直接符合“获取用户关注热点”这一核心描述。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-19",
+  "type": "single",
+  "qnum": 19,
+  "stem": "人工智能应用落地面临诸多挑战，其中关于数据挑战的描述，错误的是哪一项？",
+  "options": [
+   "数据质量差",
+   "标注成本低",
+   "多源异构数据",
+   "数据合规性要求高"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "标注成本低"
+  ],
+  "explanation": "在AI项目实践中，为训练模型而进行的大规模、高质量数据标注通常需要投入大量的人力和时间，标注成本高昂是数据方面的一个主要挑战。因此，“标注成本低”的描述与实际情况不符。数据质量差、多源异构数据整合难以及数据合规性要求高（如隐私保护、数据安全法规）都是公认的AI数据挑战。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-20",
+  "type": "multi",
+  "qnum": 20,
+  "stem": "以下哪些功能属于自然语言处理中语言理解的范畴",
+  "options": [
+   "文本分类",
+   "分词",
+   "情感分析",
+   "意图识别"
+  ],
+  "answer_letters": "ACD",
+  "answer_texts": [
+   "文本分类",
+   "情感分析",
+   "意图识别"
+  ],
+  "explanation": "语言理解侧重于对文本的语义、意图、情感等进行理解与分析。文本分类、情感分析、意图识别均属于理解层面的任务；分词属于语言处理的基础任务，通常归类于语言结构分析，不属于语言理解范畴。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-21",
+  "type": "multi",
+  "qnum": 21,
+  "stem": "以下哪几项是边缘模型优化可以采用的技术",
+  "options": [
+   "选择更合适的优化器",
+   "网络蒸馏",
+   "模型剪枝",
+   "模型量化"
+  ],
+  "answer_letters": "BCD",
+  "answer_texts": [
+   "网络蒸馏",
+   "模型剪枝",
+   "模型量化"
+  ],
+  "explanation": "边缘模型优化主要针对在资源受限的边缘设备上部署模型，常用技术包括网络蒸馏（将大模型知识迁移到小模型）、模型剪枝（移除不重要的参数或结构）和模型量化（降低数据精度以减少存储和计算开销）。选择更合适的优化器通常是训练阶段的优化方法，而非边缘部署阶段的特定优化技术。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-22",
+  "type": "multi",
+  "qnum": 22,
+  "stem": "文字识别服务流程包括包括以下哪几项",
+  "options": [
+   "图片输入",
+   "结构化信息审核",
+   "结构化信息提取",
+   "文字定位"
+  ],
+  "answer_letters": "ABCD",
+  "answer_texts": [
+   "图片输入",
+   "结构化信息审核",
+   "结构化信息提取",
+   "文字定位"
+  ],
+  "explanation": "文字识别服务流程通常包括：图片输入（图像获取）、文字定位（检测文字位置）、结构化信息提取（识别文字内容并提取关键信息）、结构化信息审核（验证提取信息的准确性或合规性）。因此所有选项均属于该流程。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-23",
+  "type": "multi",
+  "qnum": 23,
+  "stem": "以下哪几项是计算机视觉典型的应用场景",
+  "options": [
+   "语义分割",
+   "图像搜索",
+   "车辆检测",
+   "对话聊天"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "语义分割",
+   "图像搜索",
+   "车辆检测"
+  ],
+  "explanation": "计算机视觉主要处理图像和视频的识别、理解与分析。语义分割、图像搜索、车辆检测都是典型的计算机视觉应用场景；对话聊天属于自然语言处理领域，不属于计算机视觉。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh"
+  ]
+ },
+ {
+  "file": "csdn_damodev_hccda_bank_2026-24",
+  "type": "multi",
+  "qnum": 24,
+  "stem": "华为云图像识别API服务包含了以下哪些应用场景",
+  "options": [
+   "场景分析",
+   "图像标签",
+   "目标检测",
+   "智能相册"
+  ],
+  "answer_letters": "ACD",
+  "answer_texts": [
+   "场景分析",
+   "目标检测",
+   "智能相册"
+  ],
+  "explanation": "华为云图像识别服务提供的常见功能包括场景分析、目标检测、智能相册、图像标签等。",
+  "ref": "https://damodev.csdn.net/6a43687710ee7a33f284ae3c.html",
+  "flags": [
+   "lang_zh",
+   "explanation_contradicts_answer"
+  ]
+ }
+]

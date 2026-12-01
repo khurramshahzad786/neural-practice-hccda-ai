@@ -29,7 +29,8 @@ COMPANY = "Neural ThinkPad"
 LETTERS = "ABCDEFGHIJ"
 TYPE_LABEL = {"single": "Single Answer", "multi": "Multiple Answer", "tf": "True / False"}
 PROVENANCE = {"huawei": ("official", "✅ Official answers"), "portal": ("explained", "💡 With explanations"),
-              "scribd": ("unofficial", "⚠️ Unofficial answers"), "teacher": ("unofficial", "⚠️ Unofficial key")}
+              "scribd": ("unofficial", "⚠️ Unofficial answers"), "teacher": ("official", "✅ Checked vs official"),
+              "csdn": ("unofficial", "🌐 Translated · unofficial")}
 PASS_PERCENT = 60
 
 
@@ -62,11 +63,19 @@ def apply_theme() -> None:
 
 
 def top_bar() -> None:
-    left, right = st.columns([3, 1], vertical_alignment="center")
-    if L.ss().get("stage", "home") != "home":
-        left.markdown(f'<div class="np-mini">{brand_mark(small=True)}<span>{APP_NAME}</span></div>',
-                      unsafe_allow_html=True)
-    right.toggle("🌙 Dark", key="dark", help="Dark theme for night practice")
+    with st.container(key="topbar"):
+        left, right = st.columns([5, 1], vertical_alignment="center")
+        if L.ss().get("stage", "home") != "home":
+            left.markdown(f'<div class="np-mini">{brand_mark(small=True)}<span>{APP_NAME}</span></div>',
+                          unsafe_allow_html=True)
+        dark = L.ss().get("dark", False)
+        with right:
+            st.button("☀️" if dark else "🌙", key="theme_btn", on_click=toggle_theme,
+                      help="Switch to light theme" if dark else "Switch to dark theme for night practice")
+
+
+def toggle_theme() -> None:
+    L.ss().dark = not L.ss().get("dark", False)
 
 
 def brand_mark(small: bool = False) -> str:
@@ -90,7 +99,8 @@ def footer() -> None:
 # --------------------------------------------------------------------------- home
 def view_home() -> None:
     by_type = {t: len(L.select_ids(types=[t])) for t in L.TYPES}
-    sections = [s for s in L.SOURCES if s["count"]]
+    section_ids = {s["key"]: L.select_ids([s["key"]]) for s in L.SOURCES}
+    sections = [s for s in L.SOURCES if section_ids[s["key"]]]
     html_block(f"""
         <div class="np-hero">
           <div class="np-hero-brand">{brand_mark()}<div><div class="brand">{COMPANY}</div>
@@ -108,19 +118,20 @@ def view_home() -> None:
 
     st.markdown("#### Choose a question source")
     for s in sections:
-        counts = {t: len(L.select_ids([s["key"]], [t])) for t in L.TYPES}
-        also = [o["name"] for o in L.SOURCES if o["also_count"] and any(
-            o["key"] in L.BANK[q]["also_in"] for q in L.select_ids([s["key"]]))]
-        also_html = f'<div class="np-also">Also covers: {esc(", ".join(also))}</div>' if also else ""
+        ids = section_ids[s["key"]]
+        counts = {t: sum(L.BANK[q]["type"] == t for q in ids) for t in L.TYPES}
+        shared = [(o["name"], len(set(ids) & set(section_ids[o["key"]]))) for o in L.SOURCES if o["key"] != s["key"]]
+        shared_txt = "; ".join(f"{n} with {name}" for name, n in shared if n)
+        also_html = f'<div class="np-also">Shared questions: {esc(shared_txt)}</div>' if shared_txt else ""
         html_block(f"""
             <div class="np-src">
               <div class="np-src-head"><b>{esc(s['name'])}</b>{source_badge(s['key'])}</div>
               <p>{esc(s['description'])}</p>
-              <div class="np-src-meta">{s['count']} questions · {counts['single']} single ·
+              <div class="np-src-meta">{len(ids)} questions · {counts['single']} single ·
                 {counts['multi']} multiple · {counts['tf']} true/false · Answers: {esc(s['answers'])}</div>
               {also_html}
             </div>""")
-        st.button(f"Start {s['name']} ({s['count']} questions)", key=f"start_{s['key']}", type="primary",
+        st.button(f"Start {s['name']} ({len(ids)} questions)", key=f"start_{s['key']}", type="primary",
                   width="stretch", on_click=L.start_exam, args=(s["name"], [s["key"]]))
 
     with st.expander("🎯 Mix all sources or build a custom drill"):
@@ -218,6 +229,19 @@ def question_card(num: int, q: dict, hint: str = "") -> str:
             f'<div class="text"><span class="num">{num}.</span>{esc(q["question"])}</div>{extra}</div>')
 
 
+def map_colors(widget_key: str, current: int) -> str:
+    """Per-question CSS for the map: green = correct, red = wrong, blue ring = current question."""
+    base = f'.st-key-{widget_key} [role="radiogroup"] > button'
+    rules = []
+    for p in L.ss().answers:
+        kind = "ok" if L.is_correct(p) else "bad"
+        rules.append(f"{base}:nth-of-type({p + 1}){{background:var(--np-{kind}) !important;"
+                     f"border-color:var(--np-{kind}) !important}}"
+                     f"{base}:nth-of-type({p + 1}) p{{color:#fff !important;font-weight:700}}")
+    rules.append(f"{base}:nth-of-type({current + 1}){{box-shadow:0 0 0 2px var(--np-brand) !important}}")
+    return f"<style>{''.join(rules)}</style>"
+
+
 def view_exam() -> None:
     s = L.ss()
     total, pos = len(s.exam), s.idx
@@ -248,15 +272,20 @@ def view_exam() -> None:
         st.button("All questions answered! See final score 🏁", key=f"fin2_{s.run}", type="primary",
                   width="stretch", on_click=L.finish)
 
-    with st.expander(f"Question map · {answered}/{total} answered"):
+    with st.container(border=True, key="map_panel"):
+        html_block(f'<div class="np-panel-title">🗺️ Question map · {answered}/{total} answered</div>')
+
         def fmt(n: int) -> str:
             return f"{n} {'✓' if L.is_correct(n - 1) else '✗'}" if n - 1 in s.answers else str(n)
 
         st.pills("Jump to question", options=list(range(1, total + 1)), format_func=fmt,
                  key=f"jump_{s.run}", on_change=L.on_jump, label_visibility="collapsed")
-        st.caption("✓ correct · ✗ wrong · plain = not answered yet")
+        html_block(map_colors(f"jump_{s.run}", pos) +
+                   '<div class="np-legend"><span class="ok"></span>Correct<span class="bad"></span>Wrong'
+                   '<span class="cur"></span>Current<span></span>Not answered</div>')
 
-    with st.expander(f"Exam options · {s.exam_title}"):
+    with st.container(border=True, key="options_panel"):
+        html_block(f'<div class="np-panel-title">⚙️ Exam options · {esc(s.exam_title)}</div>')
         a, b, c = st.columns(3)
         a.button("🔀 Restart", key=f"rs_{s.run}", width="stretch", on_click=L.restart,
                  help="New question order and new option order")

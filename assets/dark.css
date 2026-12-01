@@ -30,4 +30,3 @@
 [data-testid="stProgressBarTrack"]{background:var(--np-line) !important}
 [data-testid="stAlert"]{background:var(--np-ok-bg)}
 [data-testid="stToast"]{background:var(--np-card);color:var(--np-ink)}
-header[data-testid="stHeader"]{background:transparent}
