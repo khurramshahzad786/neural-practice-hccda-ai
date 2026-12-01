@@ -29,6 +29,10 @@ def new_app() -> AppTest:
 
 
 def start(at: AppTest, key: str = "start_huawei") -> AppTest:
+    section = key.removeprefix("start_")
+    if section != "huawei":  # open that tab in the section bar first
+        at.session_state["section_pick"] = section
+        at.run()
     at.button(key=key).click().run()
     assert not at.exception
     assert at.session_state.stage == "exam"
@@ -84,11 +88,15 @@ def test_official_huawei_section_totals_100_points():
     assert sum(q["points"] for q in BANK.values() if q["source"] == "huawei") == 100
 
 
-def test_home_shows_one_start_button_per_section():
+def test_home_section_bar_opens_each_section_below_it():
     at = new_app()
-    keys = {b.key for b in at.button}
-    assert {f"start_{k}" for k in SECTIONS} <= keys
     assert "HCCDA-AI Practice Portal" in page_html(at)
+    assert at.session_state["section_pick"] == SECTIONS[0]
+    for key in SECTIONS + ["custom"]:
+        at.session_state["section_pick"] = key
+        at.run()
+        assert not at.exception
+        assert {b.key for b in at.button if b.key and b.key.startswith("start_")} == {f"start_{key}"}
 
 
 @pytest.mark.parametrize("section", SECTIONS)
@@ -180,19 +188,26 @@ def test_sessions_are_independent():
 
 def test_custom_drill_filters_by_type():
     at = new_app()
+    at.session_state["section_pick"] = "custom"
+    at.run()
     at.multiselect[1].set_value(["multi"]).run()
     at = start(at, "start_custom")
     assert {BANK[i["qid"]]["type"] for i in at.session_state.exam} == {"multi"}
 
 
-def test_moon_sun_button_switches_theme():
+def test_sun_moon_switch_changes_theme():
     at = new_app()
-    assert at.button(key="theme_btn").label == "🌙"
-    at.button(key="theme_btn").click().run()
-    assert not at.exception
-    assert "--np-bg:#060a14" in page_html(at) and at.button(key="theme_btn").label == "☀️"
-    at.button(key="theme_btn").click().run()
-    assert "--np-bg:#060a14" not in page_html(at) and at.button(key="theme_btn").label == "🌙"
+    assert at.session_state["theme_mode"] == "light"
+    at.session_state["theme_mode"] = "dark"
+    at.run()
+    assert not at.exception and "--np-bg:#060a14" in page_html(at)
+    at.session_state["theme_mode"] = "light"
+    at.run()
+    assert "--np-bg:#060a14" not in page_html(at)
+
+
+def test_csdn_section_is_loaded():
+    assert SOURCES["csdn"]["count"] >= 40
 
 
 def test_question_map_colours_correct_green_and_wrong_red():

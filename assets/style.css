@@ -117,12 +117,34 @@ div[data-testid="stButton"] button p{font-size:1rem}
 .np-kv{color:var(--np-ink2);margin:.35rem 0 0;font-size:.95rem}
 .np-foot{text-align:center;color:var(--np-muted);font-size:.78rem;margin-top:28px}
 
-/* theme switch: round moon / sun button, top right */
-.st-key-theme_btn{display:flex !important;justify-content:flex-end;width:100% !important}
-.st-key-theme_btn > div{margin-left:auto}
-.st-key-theme_btn button{width:46px !important;min-width:46px;height:46px;min-height:46px !important;border-radius:50% !important;
-  padding:0 !important;justify-content:center !important;font-size:1.35rem;box-shadow:0 4px 14px -6px rgba(15,23,42,.35)}
-.st-key-theme_btn button p{font-size:1.35rem !important}
+/* theme switch: small ☀️ | 🌙 control pinned top-right (inside the hero on the home page) */
+[data-testid="stMainBlockContainer"]{position:relative}
+[class*="st-key-theme_switch"]{position:absolute !important;z-index:20;width:auto !important}
+.st-key-theme_switch_home{top:68px;right:32px}   /* inside the hero (hero starts at y=52, 16px container padding) */
+.st-key-theme_switch_page{top:54px;right:16px}   /* level with the brand row on exam/result pages */
+.st-key-options_panel [data-testid="stButton"] button{padding:.5rem .35rem;justify-content:center}
+[class*="st-key-theme_switch"] [data-testid="stButtonGroup"] button{min-height:30px;height:30px;padding:0 10px;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(148,197,255,.45);font-size:.9rem}
+[class*="st-key-theme_switch"] [data-testid="stButtonGroup"] button p{font-size:.9rem;line-height:1}
+[class*="st-key-theme_switch"] [data-testid="stButtonGroup"] button[aria-checked="true"]{background:var(--np-brand);border-color:var(--np-brand)}
+.np-mini{padding-right:110px;min-height:34px}
+
+/* hero quick stats */
+.np-hero-stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.np-hero-stats span{font-size:.8rem;color:#cfe3ff;background:rgba(255,255,255,.08);border:1px solid rgba(148,197,255,.25);
+  padding:4px 10px;border-radius:999px}
+.np-hero-stats b{color:#fff}
+
+/* section bar under the hero */
+.st-key-section_bar{margin-top:6px}
+.st-key-section_bar [data-testid="stButtonGroup"] [role="radiogroup"]{background:var(--np-card);border:1px solid var(--np-line);
+  border-radius:14px;padding:4px;gap:4px;flex-wrap:wrap}
+.st-key-section_bar [data-testid="stButtonGroup"] button{border:none !important;border-radius:10px !important;min-height:38px;
+  flex:1 1 auto;background:transparent;color:var(--np-ink2)}
+.st-key-section_bar [data-testid="stButtonGroup"] button[aria-checked="true"]{background:linear-gradient(90deg,var(--np-brand),var(--np-brand2)) !important}
+.st-key-section_bar [data-testid="stButtonGroup"] button[aria-checked="true"] p{color:#fff !important;font-weight:700}
+.st-key-section_bar [data-testid="stWidgetLabel"] p{font-weight:700;color:var(--np-ink);font-size:1rem}
+.np-src{margin-top:4px}
 
 /* always-open panels under the question: question map and exam options */
 .st-key-map_panel, .st-key-options_panel{background:var(--np-card);border-radius:16px !important;border-color:var(--np-line) !important}
@@ -143,10 +165,11 @@ div[data-testid="stButton"] button p{font-size:1rem}
   .block-container{padding-left:.8rem;padding-right:.8rem;padding-top:.6rem}
   .np-hero{padding:20px 16px;border-radius:18px}.np-hero h1{font-size:1.6rem}
   .np-logo{width:52px;height:52px}
+  .st-key-theme_switch_home{top:64px;right:25px}
+  .st-key-theme_switch_page{top:54px;right:13px}
+  .np-hero h1{padding-right:0}
+  .np-hero-brand{padding-right:96px}
   .np-stats{grid-template-columns:repeat(2,1fr)}
   .np-q{padding:14px 14px 10px}.np-q .text{font-size:1rem}
   .np-score{justify-content:center;text-align:center}
 }
-/* top bar: the theme button column shrinks to the button, so it sits at the right edge on every screen */
-.st-key-topbar [data-testid="stColumn"]:last-child{flex:0 0 auto !important;width:auto !important;min-width:0 !important}
-.st-key-topbar [data-testid="stColumn"]:first-child{flex:1 1 auto !important}

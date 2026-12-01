@@ -20,10 +20,16 @@ TYPES = list(POINTS)
 
 
 @st.cache_data(show_spinner=False)
-def load_data() -> tuple[dict[str, dict], list[dict]]:
-    """Read-only question bank + source list, shared safely across sessions (never mutated)."""
+def _load_data(file_version: tuple[int, int]) -> tuple[dict[str, dict], list[dict]]:
+    """Read-only question bank + source list, shared safely across sessions (never mutated).
+    file_version is part of the cache key, so an updated questions.json is picked up after a redeploy."""
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     return {q["id"]: q for q in data["questions"]}, data["sources"]
+
+
+def load_data() -> tuple[dict[str, dict], list[dict]]:
+    stat = DATA_FILE.stat()
+    return _load_data((stat.st_mtime_ns, stat.st_size))
 
 
 BANK, SOURCES = load_data()

@@ -57,25 +57,28 @@ def logo_data_uri() -> str:
 
 def apply_theme() -> None:
     css = (ASSETS / "style.css").read_text(encoding="utf-8")
-    if L.ss().get("dark"):
+    if L.ss().get("theme_mode") == "dark":
         css += (ASSETS / "dark.css").read_text(encoding="utf-8")
     html_block(f"<style>{css}</style>")
 
 
 def top_bar() -> None:
-    with st.container(key="topbar"):
-        left, right = st.columns([5, 1], vertical_alignment="center")
-        if L.ss().get("stage", "home") != "home":
-            left.markdown(f'<div class="np-mini">{brand_mark(small=True)}<span>{APP_NAME}</span></div>',
-                          unsafe_allow_html=True)
-        dark = L.ss().get("dark", False)
-        with right:
-            st.button("☀️" if dark else "🌙", key="theme_btn", on_click=toggle_theme,
-                      help="Switch to light theme" if dark else "Switch to dark theme for night practice")
+    """Small ☀️ | 🌙 switch pinned top-right (inside the hero on the home page); brand row on exam pages."""
+    if L.ss().get("theme_mode") is None:
+        L.ss().theme_mode = "light"
+    L.ss()._last_theme = L.ss().theme_mode
+    home = L.ss().get("stage", "home") == "home"
+    with st.container(key=f"theme_switch_{'home' if home else 'page'}"):  # sits inside the hero / beside the title
+        st.segmented_control("Theme", ["light", "dark"], format_func={"light": "☀️", "dark": "🌙"}.get,
+                             key="theme_mode", on_change=on_theme_change, label_visibility="collapsed")
+    if L.ss().get("stage", "home") != "home":
+        html_block(f'<div class="np-mini">{brand_mark(small=True)}<span>{APP_NAME}</span></div>')
 
 
-def toggle_theme() -> None:
-    L.ss().dark = not L.ss().get("dark", False)
+def on_theme_change() -> None:
+    s = L.ss()
+    if s.theme_mode is None:  # clicking the active icon again keeps the current theme
+        s.theme_mode = s.get("_last_theme", "light")
 
 
 def brand_mark(small: bool = False) -> str:
@@ -97,6 +100,46 @@ def footer() -> None:
 
 
 # --------------------------------------------------------------------------- home
+SHORT_NAME = {"huawei": "Huawei Exam", "portal": "Online Portal", "scribd": "Scribd Set",
+              "csdn": "CSDN Bank", "teacher": "Teacher Set"}
+
+
+def keep_section() -> None:
+    """Clicking the active tab again would clear the selection; keep the last section instead."""
+    s = L.ss()
+    if s.section_pick is None:
+        s.section_pick = s.get("_last_section")
+
+
+def render_section(s: dict, section_ids: dict[str, list[str]]) -> None:
+    ids = section_ids[s["key"]]
+    counts = {t: sum(L.BANK[q]["type"] == t for q in ids) for t in L.TYPES}
+    shared = [(o["name"], len(set(ids) & set(section_ids[o["key"]]))) for o in L.SOURCES if o["key"] != s["key"]]
+    shared_txt = "; ".join(f"{n} with {name}" for name, n in shared if n)
+    also_html = f'<div class="np-also">Shared questions: {esc(shared_txt)}</div>' if shared_txt else ""
+    html_block(f"""
+        <div class="np-src">
+          <div class="np-src-head"><b>{esc(s['name'])}</b>{source_badge(s['key'])}</div>
+          <p>{esc(s['description'])}</p>
+          <div class="np-src-meta">{len(ids)} questions · {counts['single']} single ·
+            {counts['multi']} multiple · {counts['tf']} true/false · Answers: {esc(s['answers'])}</div>
+          {also_html}
+        </div>""")
+    st.button(f"Start {s['name']} ({len(ids)} questions)", key=f"start_{s['key']}", type="primary",
+              width="stretch", on_click=L.start_exam, args=(s["name"], [s["key"]]))
+
+
+def render_custom(sections: list[dict]) -> None:
+    html_block('<div class="np-src"><div class="np-src-head"><b>🎯 Custom mix</b></div>'
+               "<p>Combine any sources and question types into one exam.</p></div>")
+    picked = st.multiselect("Sources", [s["key"] for s in sections], default=[s["key"] for s in sections],
+                            format_func=lambda k: L.SOURCE_BY_KEY[k]["name"])
+    types = st.multiselect("Question types", L.TYPES, default=L.TYPES, format_func=TYPE_LABEL.get)
+    n = len(L.select_ids(picked, types))
+    st.button(f"Start custom drill ({n} questions)", key="start_custom", type="primary", width="stretch",
+              disabled=n == 0, on_click=L.start_exam, args=("Custom drill", picked, types))
+
+
 def view_home() -> None:
     by_type = {t: len(L.select_ids(types=[t])) for t in L.TYPES}
     section_ids = {s["key"]: L.select_ids([s["key"]]) for s in L.SOURCES}
@@ -108,39 +151,25 @@ def view_home() -> None:
           <h1>{APP_NAME}</h1>
           <p>Free practice for the Huawei <b>HCCDA-AI</b> certification. Instant feedback, explanations,
           a fresh shuffle on every attempt, and a final score at the end.</p>
-        </div>
-        <div class="np-stats">
-          <div class="np-stat"><b>{len(L.BANK)}</b><span>Unique questions</span></div>
-          <div class="np-stat"><b>{by_type['single']}</b><span>Single answer</span></div>
-          <div class="np-stat"><b>{by_type['multi']}</b><span>Multiple answer</span></div>
-          <div class="np-stat"><b>{by_type['tf']}</b><span>True / False</span></div>
+          <div class="np-hero-stats"><span><b>{len(L.BANK)}</b> questions</span><span><b>{len(sections)}</b> sources</span>
+            <span><b>{by_type['single']}</b> single</span><span><b>{by_type['multi']}</b> multiple</span>
+            <span><b>{by_type['tf']}</b> true/false</span></div>
         </div>""")
 
-    st.markdown("#### Choose a question source")
-    for s in sections:
-        ids = section_ids[s["key"]]
-        counts = {t: sum(L.BANK[q]["type"] == t for q in ids) for t in L.TYPES}
-        shared = [(o["name"], len(set(ids) & set(section_ids[o["key"]]))) for o in L.SOURCES if o["key"] != s["key"]]
-        shared_txt = "; ".join(f"{n} with {name}" for name, n in shared if n)
-        also_html = f'<div class="np-also">Shared questions: {esc(shared_txt)}</div>' if shared_txt else ""
-        html_block(f"""
-            <div class="np-src">
-              <div class="np-src-head"><b>{esc(s['name'])}</b>{source_badge(s['key'])}</div>
-              <p>{esc(s['description'])}</p>
-              <div class="np-src-meta">{len(ids)} questions · {counts['single']} single ·
-                {counts['multi']} multiple · {counts['tf']} true/false · Answers: {esc(s['answers'])}</div>
-              {also_html}
-            </div>""")
-        st.button(f"Start {s['name']} ({len(ids)} questions)", key=f"start_{s['key']}", type="primary",
-                  width="stretch", on_click=L.start_exam, args=(s["name"], [s["key"]]))
-
-    with st.expander("🎯 Mix all sources or build a custom drill"):
-        picked = st.multiselect("Sources", [s["key"] for s in sections], default=[s["key"] for s in sections],
-                                format_func=lambda k: L.SOURCE_BY_KEY[k]["name"])
-        types = st.multiselect("Question types", L.TYPES, default=L.TYPES, format_func=TYPE_LABEL.get)
-        n = len(L.select_ids(picked, types))
-        st.button(f"Start custom drill ({n} questions)", key="start_custom", type="primary", width="stretch",
-                  disabled=n == 0, on_click=L.start_exam, args=("Custom drill", picked, types))
+    # Section bar: one tab per source (+ custom mix); the chosen one opens right below, no scrolling.
+    options = [s["key"] for s in sections] + ["custom"]
+    if L.ss().get("section_pick") not in options:
+        L.ss().section_pick = options[0]
+    with st.container(key="section_bar"):
+        st.segmented_control("Choose a question source", options, key="section_pick", on_change=keep_section,
+                             format_func=lambda k: "🎯 Custom mix" if k == "custom" else SHORT_NAME.get(k, k),
+                             width="stretch")
+    pick = L.ss().section_pick
+    L.ss()._last_section = pick
+    if pick == "custom":
+        render_custom(sections)
+    else:
+        render_section(L.SOURCE_BY_KEY[pick], section_ids)
 
     with st.expander("How it works"):
         st.markdown(
@@ -152,7 +181,7 @@ def view_home() -> None:
             "topics that are not in the official HCCDA-AI outline.\n"
             "- **Restart** gives a new order of questions *and* of options (A/B/C/D move around).\n"
             "- Your progress is private to your browser tab. Refreshing the page starts over.\n"
-            "- Tap **🌙 Dark** at the top for a dark theme."
+            "- Use the **☀️ | 🌙** switch at the top right for light or dark theme."
         )
     footer()
 
