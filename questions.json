@@ -1,6 +1,6 @@
 {
  "exam": "HCCDA-AI",
- "count": 251,
+ "count": 291,
  "sources": [
   {
    "key": "huawei",
@@ -24,6 +24,14 @@
    "description": "Two 60-question practice sets shared on Scribd (fill-in-the-blank and matching items not included). The original has no answer key.",
    "answers": "Unofficial answers: three answer keys compared (one written blind and checked against Huawei Cloud docs); disputed items flagged",
    "count": 80,
+   "also_count": 0
+  },
+  {
+   "key": "guide",
+   "name": "HCCDA-AI Preparation Guide",
+   "description": "Exam-style practice questions from the 'HCCDA-AI Preparation Guide and Practice Bank' (1 Dec 2026), written for learning across the six course domains: AI basics, requirement analysis, EI APIs, ModelArts, HiLens/edge AI and product testing. Not taken from a live exam. One question already in the bank is not repeated.",
+   "answers": "Answers and explanations from the guide (unofficial; reviewed by Neural ThinkPad)",
+   "count": 40,
    "also_count": 0
   },
   {
@@ -4908,6 +4916,932 @@
    "ref": "Scribd set 1, Q57",
    "note": "",
    "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "G001",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A bank wants to predict the amount of a customer's next loan repayment. Which task type is most appropriate?",
+   "options": [
+    "Regression",
+    "Clustering",
+    "Object detection",
+    "Speech recognition"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "The target is a continuous numeric value, so regression is the natural framing.",
+   "ref": "Preparation Guide Q02 · D1 – AI fundamentals",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G002",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A company needs to extract printed text from scanned invoices. Which capability is the closest fit?",
+   "options": [
+    "OCR",
+    "Speech synthesis",
+    "Face recognition",
+    "Time-series forecasting"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Optical character recognition extracts text from images or scanned documents; field extraction may require additional processing.",
+   "ref": "Preparation Guide Q09 · D2 – Requirement analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G003",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A computer-vision application works on clean lab images but fails with dim lighting and camera noise. Which testing is most relevant?",
+   "options": [
+    "Robustness testing with realistic environmental variations",
+    "Only UI color testing",
+    "Only checking whether the server starts",
+    "Removing all difficult images from evaluation"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Testing should represent expected real-world conditions, including lighting, noise, blur and camera variation.",
+   "ref": "Preparation Guide Q37 · D6 – Product testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G004",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A dataset contains customer records but no labels. The goal is to group customers by similar behavior. Which approach fits best?",
+   "options": [
+    "Supervised classification",
+    "Unsupervised clustering",
+    "Speech synthesis",
+    "Regression"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Clustering discovers groups in unlabelled data; no predefined class label is required.",
+   "ref": "Preparation Guide Q03 · D1 – AI fundamentals",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G005",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A factory camera must detect defects even when its WAN link is unstable. Which approach is most suitable to evaluate?",
+   "options": [
+    "Local edge inference with an appropriate device and model",
+    "Cloud-only inference with no offline strategy",
+    "Manual upload of every frame",
+    "Disable the camera"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Edge inference can continue locally during network interruptions, provided the device and deployment are designed for it.",
+   "ref": "Preparation Guide Q30 · D5 – HiLens",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G006",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A hospital requires sensitive video to remain on-site and decisions to be made with very low latency. Which architecture should be evaluated first?",
+   "options": [
+    "Edge inference on an approved local device",
+    "Send all raw video to a distant cloud by default",
+    "Email video files to an analyst",
+    "Disable access controls"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Local inference can reduce network dependence and raw-data transfer. Security, device capability and regulatory requirements still need validation.",
+   "ref": "Preparation Guide Q12 · D2 – Requirement analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G007",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A model scores 99% on training data but performs poorly on unseen data. What is the most likely issue?",
+   "options": [
+    "Underfitting",
+    "Overfitting",
+    "Perfect generalization",
+    "API throttling"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "The large train/test performance gap is a classic sign of overfitting.",
+   "ref": "Preparation Guide Q06 · D1 – AI fundamentals",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G008",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A model's performance drops after real-world input patterns change. What is this commonly called?",
+   "options": [
+    "Data drift or distribution shift",
+    "Compilation success",
+    "API authentication",
+    "Pooling"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Changes in input distributions can degrade model performance and should trigger investigation and possible retraining or adaptation.",
+   "ref": "Preparation Guide Q27 · D4 – ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G009",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A ready-made cloud API meets the use case, quality target and language requirements. What is usually the most efficient starting point?",
+   "options": [
+    "Build a custom model regardless",
+    "Use and validate the managed API",
+    "Build a new programming language",
+    "Move all processing to edge devices"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "A managed API can reduce development and maintenance effort when its supported capability satisfies requirements.",
+   "ref": "Preparation Guide Q10 · D2 – Requirement analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G010",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A release candidate meets accuracy requirements but has unacceptable response latency. What should happen?",
+   "options": [
+    "Release immediately because accuracy is enough",
+    "Treat latency as a failed non-functional acceptance criterion and optimize/retest",
+    "Hide latency from stakeholders",
+    "Remove authentication"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "A production system must meet both model-quality and operational requirements. Latency is part of acceptance.",
+   "ref": "Preparation Guide Q39 · D6 – Product testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G011",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A service is unavailable in the application's chosen region. What should the team do?",
+   "options": [
+    "Assume every region has identical services",
+    "Check the current regional service matrix and approved deployment alternatives",
+    "Hard-code a random endpoint",
+    "Disable TLS verification"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Cloud service availability and endpoints can differ by region. Verify the official current documentation before designing around a service.",
+   "ref": "Preparation Guide Q19 · D3 – EI APIs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G012",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A team proposes AI for invoice processing. What should it do FIRST?",
+   "options": [
+    "Buy the largest GPU instance",
+    "Define the workflow, users, business outcome and success measures",
+    "Train a deep neural network immediately",
+    "Deploy to every branch"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Requirement analysis begins with the problem, users, constraints and measurable outcomes before selecting technology.",
+   "ref": "Preparation Guide Q08 · D2 – Requirement analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G013",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A team wants to deploy a trained model for application requests. What is the deployment stage intended to provide?",
+   "options": [
+    "A way for an application to submit inputs and receive model inference results",
+    "A replacement for data governance",
+    "A guarantee of zero prediction errors",
+    "A way to avoid authentication"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Deployment exposes model inference through a supported serving mechanism. Security and performance still need testing.",
+   "ref": "Preparation Guide Q25 · D4 – ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G014",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "An API call times out intermittently. Which is a sound integration practice?",
+   "options": [
+    "Retry every request infinitely with no delay",
+    "Add bounded timeouts, controlled retries/backoff and useful monitoring",
+    "Ignore all failures",
+    "Log secret keys to diagnose"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Bounded retries with backoff help manage transient faults without causing retry storms. Logs must exclude secrets.",
+   "ref": "Preparation Guide Q17 · D3 – EI APIs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G015",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "An API request returns an authentication error. What is the most useful first diagnostic?",
+   "options": [
+    "Increase the image resolution",
+    "Check credential validity, permissions, signing/token method and endpoint/region",
+    "Retrain the AI model",
+    "Delete the response parser"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Authentication failures are usually related to credentials, authorization, token/signature construction or endpoint mismatch.",
+   "ref": "Preparation Guide Q16 · D3 – EI APIs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G016",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Before calling a Huawei Cloud AI API, what should a developer verify?",
+   "options": [
+    "Service capability, region/endpoint, authentication and request schema",
+    "Only the color of the console",
+    "That TLS is disabled",
+    "That credentials are written in public source code"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Correct service, endpoint, credentials and request format are essential for a valid API integration.",
+   "ref": "Preparation Guide Q14 · D3 – EI APIs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G017",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "For a highly imbalanced fraud-detection dataset, why might accuracy be misleading?",
+   "options": [
+    "Accuracy is always invalid",
+    "A model can predict the majority class and still achieve high accuracy while missing fraud",
+    "Precision and recall cannot be calculated",
+    "Imbalance changes the API endpoint"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Precision, recall, F1, PR-AUC and business-weighted costs can be more informative when positive cases are rare.",
+   "ref": "Preparation Guide Q24 · D4 – ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G018",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In a CNN, what is a common purpose of a pooling layer?",
+   "options": [
+    "Increase every feature map's spatial size",
+    "Reduce spatial dimensions and summarize local features",
+    "Convert labels into audio",
+    "Perform API authentication"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Pooling commonly downsamples feature maps, reducing computation and providing some tolerance to small spatial changes.",
+   "ref": "Preparation Guide Q05 · D1 – AI fundamentals",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G019",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is a primary benefit of edge AI?",
+   "options": [
+    "It always provides unlimited compute",
+    "It can process data near its source, reducing latency and network dependence",
+    "It removes the need for device security",
+    "It guarantees higher accuracy than cloud AI"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Edge inference can improve responsiveness and reduce data transfer, but it is constrained by device resources and still needs security.",
+   "ref": "Preparation Guide Q29 · D5 – HiLens",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G020",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the best use of a confusion matrix in classification evaluation?",
+   "options": [
+    "Display the count of correct and incorrect predictions by class",
+    "Measure API key strength",
+    "Determine GPU temperature only",
+    "Replace all test data"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "A confusion matrix exposes true/false positives and negatives, helping diagnose class-specific errors.",
+   "ref": "Preparation Guide Q38 · D6 – Product testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G021",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the best way to define an AI project's success?",
+   "options": [
+    "Count the number of model layers",
+    "Use measurable business and model-quality criteria tied to the workflow",
+    "Use only training accuracy",
+    "Select a metric after deployment"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Success should connect business outcomes with appropriate technical measures and agreed acceptance thresholds.",
+   "ref": "Preparation Guide Q13 · D2 – Requirement analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G022",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the difference between training and inference?",
+   "options": [
+    "Training learns model parameters; inference uses a trained model to make predictions",
+    "They are identical",
+    "Inference always changes model weights",
+    "Training only means API authentication"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Training fits parameters from data; inference applies the trained model to new inputs.",
+   "ref": "Preparation Guide Q22 · D4 – ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G023",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What should an integration do with an unexpected response schema?",
+   "options": [
+    "Parse it as if nothing changed",
+    "Fail safely, record a sanitized diagnostic and alert/handle the integration error",
+    "Expose credentials in the UI",
+    "Silently treat it as a correct prediction"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Schema validation and safe error handling prevent malformed or changed responses from being treated as valid results.",
+   "ref": "Preparation Guide Q20 · D3 – EI APIs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G024",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Where should API credentials be stored in a production application?",
+   "options": [
+    "Public Git repository",
+    "Client-side source code",
+    "A protected secret/configuration mechanism with restricted access",
+    "Application error messages"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Credentials must be protected, rotated and access-controlled; they should not be embedded in public code or logs.",
+   "ref": "Preparation Guide Q15 · D3 – EI APIs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G025",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which is a key edge deployment constraint?",
+   "options": [
+    "Device memory and compute capacity",
+    "The number of slides in the project proposal",
+    "The developer's desk location",
+    "Font choice in the report"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Edge devices have finite CPU/GPU/NPU, memory, storage, power and thermal budgets.",
+   "ref": "Preparation Guide Q31 · D5 – HiLens",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G026",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which is a sound model iteration process?",
+   "options": [
+    "Change many things and compare only training accuracy",
+    "Analyze errors, identify likely causes, make controlled changes and evaluate on consistent held-out data",
+    "Delete all misclassified examples",
+    "Skip regression testing"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Controlled iteration makes it possible to attribute improvements and avoid regressions. Evaluation data must remain representative.",
+   "ref": "Preparation Guide Q40 · D6 – Product testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G027",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which metric is the proportion of predicted positive cases that are actually positive?",
+   "options": [
+    "Recall",
+    "Precision",
+    "Mean squared error",
+    "Throughput"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Precision = true positives / (true positives + false positives). It measures how reliable positive predictions are.",
+   "ref": "Preparation Guide Q35 · D6 – Product testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G028",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which metric measures the proportion of actual positive cases correctly identified?",
+   "options": [
+    "Recall",
+    "Precision",
+    "Latency",
+    "Availability"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Recall = true positives / (true positives + false negatives). It measures how many actual positives are found.",
+   "ref": "Preparation Guide Q36 · D6 – Product testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G029",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which practice is appropriate when using a foundation model for business answers based on internal policies?",
+   "options": [
+    "Assume the model knows private company documents",
+    "Provide authorized relevant context (for example retrieval/grounding) and evaluate the responses",
+    "Publish all internal documents openly",
+    "Never test outputs"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "A foundation model does not automatically know private or current company information. Grounding and evaluation help improve relevance and reliability.",
+   "ref": "Preparation Guide Q26 · D4 – ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G030",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which scenario is a strong candidate for edge inference?",
+   "options": [
+    "A camera-based safety alert requiring very low latency on a site with limited connectivity",
+    "A one-time offline spreadsheet calculation",
+    "A batch job that can wait several days",
+    "A task requiring no input data"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Low latency and unreliable connectivity are common reasons to evaluate edge processing.",
+   "ref": "Preparation Guide Q33 · D5 – HiLens",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G031",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which sequence best represents a typical model lifecycle?",
+   "options": [
+    "Deploy → collect data → define problem → train",
+    "Data preparation → training → evaluation → deployment → monitoring/iteration",
+    "Monitoring → delete data → deploy",
+    "API authentication → labeling → ignore evaluation"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "The standard lifecycle moves from prepared data through training and evaluation to deployment and ongoing monitoring.",
+   "ref": "Preparation Guide Q21 · D4 – ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G032",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which statement about a validation set is most accurate?",
+   "options": [
+    "It is used only to store production logs",
+    "It helps tune/select a model without using the final test set for every decision",
+    "It must contain only training examples",
+    "It replaces the need for representative data"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Validation data supports model selection and hyperparameter tuning. A separate test set provides a less biased final evaluation.",
+   "ref": "Preparation Guide Q07 · D1 – AI fundamentals",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G033",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which statement about edge AI is correct?",
+   "options": [
+    "Edge AI removes all privacy and security risks",
+    "Edge AI may reduce raw-data transmission but devices still require secure access, updates and protection",
+    "Edge devices cannot run inference",
+    "Edge AI always costs less"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Local processing can reduce data movement, but physical exposure, device compromise and software-update risks remain.",
+   "ref": "Preparation Guide Q34 · D5 – HiLens",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G034",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which statement best describes the relationship between AI, machine learning and deep learning?",
+   "options": [
+    "AI is a subset of deep learning",
+    "Deep learning is a subset of machine learning, which is a subset of AI",
+    "Machine learning and AI are unrelated",
+    "All three terms mean exactly the same thing"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Deep learning is a specialized family of ML methods using multi-layer neural networks. ML sits within the broader AI field.",
+   "ref": "Preparation Guide Q01 · D1 – AI fundamentals",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G035",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Why is fleet/device management important in edge AI?",
+   "options": [
+    "Devices never need updates",
+    "It supports controlled deployment, monitoring, configuration and model/software updates across devices",
+    "It removes the need for identity management",
+    "It guarantees every camera has the same workload"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Operational management is essential for maintaining many distributed edge devices securely and consistently.",
+   "ref": "Preparation Guide Q32 · D5 – HiLens",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G036",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Why should a developer validate API input files before submission?",
+   "options": [
+    "To bypass authentication",
+    "To check supported format, size, encoding and required fields",
+    "To guarantee the model is always correct",
+    "To remove the need for error handling"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Input validation prevents avoidable request errors and improves reliability. It cannot guarantee prediction quality.",
+   "ref": "Preparation Guide Q18 · D3 – EI APIs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G037",
+   "source": "guide",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Why should the final test dataset be kept separate from model tuning?",
+   "options": [
+    "To make the dataset larger artificially",
+    "To estimate generalization on data not repeatedly used for decisions",
+    "To improve training accuracy directly",
+    "To remove the need for validation"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Repeatedly tuning against the test set leaks information and makes the final score optimistic.",
+   "ref": "Preparation Guide Q23 · D4 – ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G038",
+   "source": "guide",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which are important non-functional requirements for an AI application? Select THREE.",
+   "options": [
+    "Latency",
+    "Availability",
+    "Throughput",
+    "The developer's favorite editor"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Latency, availability and throughput are operational requirements. Tool preference is not a system quality requirement.",
+   "ref": "Preparation Guide Q11 · D2 – Requirement analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G039",
+   "source": "guide",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which items should be considered before selecting a model deployment configuration? Select THREE.",
+   "options": [
+    "Expected latency",
+    "Traffic/concurrency",
+    "Cost and resource requirements",
+    "The logo on the dashboard"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Deployment sizing should balance response time, load, compute resources, availability and cost.",
+   "ref": "Preparation Guide Q28 · D4 – ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "G040",
+   "source": "guide",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which production signals are useful to monitor? Select THREE.",
+   "options": [
+    "Inference latency and error rate",
+    "Input/data drift indicators",
+    "Usage/resource cost",
+    "The color of the developer's keyboard"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Operational, data and cost signals help detect service degradation and changing input patterns.",
+   "ref": "Preparation Guide Q41 · D6 – Product testing",
+   "note": "",
+   "outside_outline": false,
    "disputed": false
   },
   {

@@ -30,7 +30,8 @@ LETTERS = "ABCDEFGHIJ"
 TYPE_LABEL = {"single": "Single Answer", "multi": "Multiple Answer", "tf": "True / False"}
 PROVENANCE = {"huawei": ("official", "✅ Official answers"), "portal": ("explained", "💡 With explanations"),
               "scribd": ("unofficial", "⚠️ Unofficial answers"), "teacher": ("official", "✅ Checked vs official"),
-              "csdn": ("unofficial", "🌐 Translated · unofficial")}
+              "csdn": ("unofficial", "🌐 Translated · unofficial"),
+              "guide": ("explained", "📘 Study guide · explained")}
 PASS_PERCENT = 60
 
 
@@ -101,7 +102,7 @@ def footer() -> None:
 
 # --------------------------------------------------------------------------- home
 SHORT_NAME = {"huawei": "Huawei Exam", "portal": "Online Portal", "scribd": "Scribd Set",
-              "csdn": "CSDN Bank", "teacher": "Teacher Set"}
+              "csdn": "CSDN Bank", "teacher": "Teacher Set", "guide": "Prep Guide"}
 
 
 def keep_section() -> None:

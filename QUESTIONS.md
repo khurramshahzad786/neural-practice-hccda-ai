@@ -1,6 +1,6 @@
 # HCCDA-AI Practice Portal: Question Bank
 
-251 unique questions from 4 sources. Each section names where its questions come from and how the answers were obtained.
+291 unique questions from 5 sources. Each section names where its questions come from and how the answers were obtained.
 
 ## Huawei Practice Exam (30 questions)
 
@@ -2113,6 +2113,455 @@
 **Answer:** False
 
 > requests is an HTTP client library, not primarily a machine-learning library.
+
+## HCCDA-AI Preparation Guide (40 questions)
+
+*Exam-style practice questions from the 'HCCDA-AI Preparation Guide and Practice Bank' (1 Dec 2026), written for learning across the six course domains: AI basics, requirement analysis, EI APIs, ModelArts, HiLens/edge AI and product testing. Not taken from a live exam. One question already in the bank is not repeated.*  
+**Answers:** Answers and explanations from the guide (unofficial; reviewed by Neural ThinkPad)
+
+### Single answer
+
+**G001.** A bank wants to predict the amount of a customer's next loan repayment. Which task type is most appropriate?
+
+- A. Regression ✅
+- B. Clustering
+- C. Object detection
+- D. Speech recognition
+
+**Answer:** A
+
+> The target is a continuous numeric value, so regression is the natural framing.
+
+**G002.** A company needs to extract printed text from scanned invoices. Which capability is the closest fit?
+
+- A. OCR ✅
+- B. Speech synthesis
+- C. Face recognition
+- D. Time-series forecasting
+
+**Answer:** A
+
+> Optical character recognition extracts text from images or scanned documents; field extraction may require additional processing.
+
+**G003.** A computer-vision application works on clean lab images but fails with dim lighting and camera noise. Which testing is most relevant?
+
+- A. Robustness testing with realistic environmental variations ✅
+- B. Only UI color testing
+- C. Only checking whether the server starts
+- D. Removing all difficult images from evaluation
+
+**Answer:** A
+
+> Testing should represent expected real-world conditions, including lighting, noise, blur and camera variation.
+
+**G004.** A dataset contains customer records but no labels. The goal is to group customers by similar behavior. Which approach fits best?
+
+- A. Supervised classification
+- B. Unsupervised clustering ✅
+- C. Speech synthesis
+- D. Regression
+
+**Answer:** B
+
+> Clustering discovers groups in unlabelled data; no predefined class label is required.
+
+**G005.** A factory camera must detect defects even when its WAN link is unstable. Which approach is most suitable to evaluate?
+
+- A. Local edge inference with an appropriate device and model ✅
+- B. Cloud-only inference with no offline strategy
+- C. Manual upload of every frame
+- D. Disable the camera
+
+**Answer:** A
+
+> Edge inference can continue locally during network interruptions, provided the device and deployment are designed for it.
+
+**G006.** A hospital requires sensitive video to remain on-site and decisions to be made with very low latency. Which architecture should be evaluated first?
+
+- A. Edge inference on an approved local device ✅
+- B. Send all raw video to a distant cloud by default
+- C. Email video files to an analyst
+- D. Disable access controls
+
+**Answer:** A
+
+> Local inference can reduce network dependence and raw-data transfer. Security, device capability and regulatory requirements still need validation.
+
+**G007.** A model scores 99% on training data but performs poorly on unseen data. What is the most likely issue?
+
+- A. Underfitting
+- B. Overfitting ✅
+- C. Perfect generalization
+- D. API throttling
+
+**Answer:** B
+
+> The large train/test performance gap is a classic sign of overfitting.
+
+**G008.** A model's performance drops after real-world input patterns change. What is this commonly called?
+
+- A. Data drift or distribution shift ✅
+- B. Compilation success
+- C. API authentication
+- D. Pooling
+
+**Answer:** A
+
+> Changes in input distributions can degrade model performance and should trigger investigation and possible retraining or adaptation.
+
+**G009.** A ready-made cloud API meets the use case, quality target and language requirements. What is usually the most efficient starting point?
+
+- A. Build a custom model regardless
+- B. Use and validate the managed API ✅
+- C. Build a new programming language
+- D. Move all processing to edge devices
+
+**Answer:** B
+
+> A managed API can reduce development and maintenance effort when its supported capability satisfies requirements.
+
+**G010.** A release candidate meets accuracy requirements but has unacceptable response latency. What should happen?
+
+- A. Release immediately because accuracy is enough
+- B. Treat latency as a failed non-functional acceptance criterion and optimize/retest ✅
+- C. Hide latency from stakeholders
+- D. Remove authentication
+
+**Answer:** B
+
+> A production system must meet both model-quality and operational requirements. Latency is part of acceptance.
+
+**G011.** A service is unavailable in the application's chosen region. What should the team do?
+
+- A. Assume every region has identical services
+- B. Check the current regional service matrix and approved deployment alternatives ✅
+- C. Hard-code a random endpoint
+- D. Disable TLS verification
+
+**Answer:** B
+
+> Cloud service availability and endpoints can differ by region. Verify the official current documentation before designing around a service.
+
+**G012.** A team proposes AI for invoice processing. What should it do FIRST?
+
+- A. Buy the largest GPU instance
+- B. Define the workflow, users, business outcome and success measures ✅
+- C. Train a deep neural network immediately
+- D. Deploy to every branch
+
+**Answer:** B
+
+> Requirement analysis begins with the problem, users, constraints and measurable outcomes before selecting technology.
+
+**G013.** A team wants to deploy a trained model for application requests. What is the deployment stage intended to provide?
+
+- A. A way for an application to submit inputs and receive model inference results ✅
+- B. A replacement for data governance
+- C. A guarantee of zero prediction errors
+- D. A way to avoid authentication
+
+**Answer:** A
+
+> Deployment exposes model inference through a supported serving mechanism. Security and performance still need testing.
+
+**G014.** An API call times out intermittently. Which is a sound integration practice?
+
+- A. Retry every request infinitely with no delay
+- B. Add bounded timeouts, controlled retries/backoff and useful monitoring ✅
+- C. Ignore all failures
+- D. Log secret keys to diagnose
+
+**Answer:** B
+
+> Bounded retries with backoff help manage transient faults without causing retry storms. Logs must exclude secrets.
+
+**G015.** An API request returns an authentication error. What is the most useful first diagnostic?
+
+- A. Increase the image resolution
+- B. Check credential validity, permissions, signing/token method and endpoint/region ✅
+- C. Retrain the AI model
+- D. Delete the response parser
+
+**Answer:** B
+
+> Authentication failures are usually related to credentials, authorization, token/signature construction or endpoint mismatch.
+
+**G016.** Before calling a Huawei Cloud AI API, what should a developer verify?
+
+- A. Service capability, region/endpoint, authentication and request schema ✅
+- B. Only the color of the console
+- C. That TLS is disabled
+- D. That credentials are written in public source code
+
+**Answer:** A
+
+> Correct service, endpoint, credentials and request format are essential for a valid API integration.
+
+**G017.** For a highly imbalanced fraud-detection dataset, why might accuracy be misleading?
+
+- A. Accuracy is always invalid
+- B. A model can predict the majority class and still achieve high accuracy while missing fraud ✅
+- C. Precision and recall cannot be calculated
+- D. Imbalance changes the API endpoint
+
+**Answer:** B
+
+> Precision, recall, F1, PR-AUC and business-weighted costs can be more informative when positive cases are rare.
+
+**G018.** In a CNN, what is a common purpose of a pooling layer?
+
+- A. Increase every feature map's spatial size
+- B. Reduce spatial dimensions and summarize local features ✅
+- C. Convert labels into audio
+- D. Perform API authentication
+
+**Answer:** B
+
+> Pooling commonly downsamples feature maps, reducing computation and providing some tolerance to small spatial changes.
+
+**G019.** What is a primary benefit of edge AI?
+
+- A. It always provides unlimited compute
+- B. It can process data near its source, reducing latency and network dependence ✅
+- C. It removes the need for device security
+- D. It guarantees higher accuracy than cloud AI
+
+**Answer:** B
+
+> Edge inference can improve responsiveness and reduce data transfer, but it is constrained by device resources and still needs security.
+
+**G020.** What is the best use of a confusion matrix in classification evaluation?
+
+- A. Display the count of correct and incorrect predictions by class ✅
+- B. Measure API key strength
+- C. Determine GPU temperature only
+- D. Replace all test data
+
+**Answer:** A
+
+> A confusion matrix exposes true/false positives and negatives, helping diagnose class-specific errors.
+
+**G021.** What is the best way to define an AI project's success?
+
+- A. Count the number of model layers
+- B. Use measurable business and model-quality criteria tied to the workflow ✅
+- C. Use only training accuracy
+- D. Select a metric after deployment
+
+**Answer:** B
+
+> Success should connect business outcomes with appropriate technical measures and agreed acceptance thresholds.
+
+**G022.** What is the difference between training and inference?
+
+- A. Training learns model parameters; inference uses a trained model to make predictions ✅
+- B. They are identical
+- C. Inference always changes model weights
+- D. Training only means API authentication
+
+**Answer:** A
+
+> Training fits parameters from data; inference applies the trained model to new inputs.
+
+**G023.** What should an integration do with an unexpected response schema?
+
+- A. Parse it as if nothing changed
+- B. Fail safely, record a sanitized diagnostic and alert/handle the integration error ✅
+- C. Expose credentials in the UI
+- D. Silently treat it as a correct prediction
+
+**Answer:** B
+
+> Schema validation and safe error handling prevent malformed or changed responses from being treated as valid results.
+
+**G024.** Where should API credentials be stored in a production application?
+
+- A. Public Git repository
+- B. Client-side source code
+- C. A protected secret/configuration mechanism with restricted access ✅
+- D. Application error messages
+
+**Answer:** C
+
+> Credentials must be protected, rotated and access-controlled; they should not be embedded in public code or logs.
+
+**G025.** Which is a key edge deployment constraint?
+
+- A. Device memory and compute capacity ✅
+- B. The number of slides in the project proposal
+- C. The developer's desk location
+- D. Font choice in the report
+
+**Answer:** A
+
+> Edge devices have finite CPU/GPU/NPU, memory, storage, power and thermal budgets.
+
+**G026.** Which is a sound model iteration process?
+
+- A. Change many things and compare only training accuracy
+- B. Analyze errors, identify likely causes, make controlled changes and evaluate on consistent held-out data ✅
+- C. Delete all misclassified examples
+- D. Skip regression testing
+
+**Answer:** B
+
+> Controlled iteration makes it possible to attribute improvements and avoid regressions. Evaluation data must remain representative.
+
+**G027.** Which metric is the proportion of predicted positive cases that are actually positive?
+
+- A. Recall
+- B. Precision ✅
+- C. Mean squared error
+- D. Throughput
+
+**Answer:** B
+
+> Precision = true positives / (true positives + false positives). It measures how reliable positive predictions are.
+
+**G028.** Which metric measures the proportion of actual positive cases correctly identified?
+
+- A. Recall ✅
+- B. Precision
+- C. Latency
+- D. Availability
+
+**Answer:** A
+
+> Recall = true positives / (true positives + false negatives). It measures how many actual positives are found.
+
+**G029.** Which practice is appropriate when using a foundation model for business answers based on internal policies?
+
+- A. Assume the model knows private company documents
+- B. Provide authorized relevant context (for example retrieval/grounding) and evaluate the responses ✅
+- C. Publish all internal documents openly
+- D. Never test outputs
+
+**Answer:** B
+
+> A foundation model does not automatically know private or current company information. Grounding and evaluation help improve relevance and reliability.
+
+**G030.** Which scenario is a strong candidate for edge inference?
+
+- A. A camera-based safety alert requiring very low latency on a site with limited connectivity ✅
+- B. A one-time offline spreadsheet calculation
+- C. A batch job that can wait several days
+- D. A task requiring no input data
+
+**Answer:** A
+
+> Low latency and unreliable connectivity are common reasons to evaluate edge processing.
+
+**G031.** Which sequence best represents a typical model lifecycle?
+
+- A. Deploy → collect data → define problem → train
+- B. Data preparation → training → evaluation → deployment → monitoring/iteration ✅
+- C. Monitoring → delete data → deploy
+- D. API authentication → labeling → ignore evaluation
+
+**Answer:** B
+
+> The standard lifecycle moves from prepared data through training and evaluation to deployment and ongoing monitoring.
+
+**G032.** Which statement about a validation set is most accurate?
+
+- A. It is used only to store production logs
+- B. It helps tune/select a model without using the final test set for every decision ✅
+- C. It must contain only training examples
+- D. It replaces the need for representative data
+
+**Answer:** B
+
+> Validation data supports model selection and hyperparameter tuning. A separate test set provides a less biased final evaluation.
+
+**G033.** Which statement about edge AI is correct?
+
+- A. Edge AI removes all privacy and security risks
+- B. Edge AI may reduce raw-data transmission but devices still require secure access, updates and protection ✅
+- C. Edge devices cannot run inference
+- D. Edge AI always costs less
+
+**Answer:** B
+
+> Local processing can reduce data movement, but physical exposure, device compromise and software-update risks remain.
+
+**G034.** Which statement best describes the relationship between AI, machine learning and deep learning?
+
+- A. AI is a subset of deep learning
+- B. Deep learning is a subset of machine learning, which is a subset of AI ✅
+- C. Machine learning and AI are unrelated
+- D. All three terms mean exactly the same thing
+
+**Answer:** B
+
+> Deep learning is a specialized family of ML methods using multi-layer neural networks. ML sits within the broader AI field.
+
+**G035.** Why is fleet/device management important in edge AI?
+
+- A. Devices never need updates
+- B. It supports controlled deployment, monitoring, configuration and model/software updates across devices ✅
+- C. It removes the need for identity management
+- D. It guarantees every camera has the same workload
+
+**Answer:** B
+
+> Operational management is essential for maintaining many distributed edge devices securely and consistently.
+
+**G036.** Why should a developer validate API input files before submission?
+
+- A. To bypass authentication
+- B. To check supported format, size, encoding and required fields ✅
+- C. To guarantee the model is always correct
+- D. To remove the need for error handling
+
+**Answer:** B
+
+> Input validation prevents avoidable request errors and improves reliability. It cannot guarantee prediction quality.
+
+**G037.** Why should the final test dataset be kept separate from model tuning?
+
+- A. To make the dataset larger artificially
+- B. To estimate generalization on data not repeatedly used for decisions ✅
+- C. To improve training accuracy directly
+- D. To remove the need for validation
+
+**Answer:** B
+
+> Repeatedly tuning against the test set leaks information and makes the final score optimistic.
+
+### Multiple answer
+
+**G038.** Which are important non-functional requirements for an AI application? Select THREE.
+
+- A. Latency ✅
+- B. Availability ✅
+- C. Throughput ✅
+- D. The developer's favorite editor
+
+**Answer:** ABC
+
+> Latency, availability and throughput are operational requirements. Tool preference is not a system quality requirement.
+
+**G039.** Which items should be considered before selecting a model deployment configuration? Select THREE.
+
+- A. Expected latency ✅
+- B. Traffic/concurrency ✅
+- C. Cost and resource requirements ✅
+- D. The logo on the dashboard
+
+**Answer:** ABC
+
+> Deployment sizing should balance response time, load, compute resources, availability and cost.
+
+**G040.** Which production signals are useful to monitor? Select THREE.
+
+- A. Inference latency and error rate ✅
+- B. Input/data drift indicators ✅
+- C. Usage/resource cost ✅
+- D. The color of the developer's keyboard
+
+**Answer:** ABC
+
+> Operational, data and cost signals help detect service degradation and changing input patterns.
 
 ## CSDN Community Question Bank (43 questions)
 

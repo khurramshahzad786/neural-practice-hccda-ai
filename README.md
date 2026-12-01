@@ -2,13 +2,14 @@
 
 A free practice app for the Huawei **HCCDA-AI** certification, by **Neural ThinkPad**. Built with Streamlit.
 
-- **251 unique questions in labelled sections.** Every question shows where it comes from:
+- **291 unique questions in labelled sections.** Every question shows where it comes from:
 
   | Section | Questions | Answers |
   |---|---|---|
   | Huawei Practice Exam | 30 (100 points) | Official Huawei answers |
   | Online Practice Portal | 98 | Portal answers, each with an explanation and a course-day reference |
   | Scribd Practice Set | 80 | Unofficial: three answer keys compared (one written blind and checked against Huawei Cloud docs); disputed items are flagged |
+  | HCCDA-AI Preparation Guide | 40 | Unofficial: the guide's own answers and explanations, reviewed by Neural ThinkPad |
   | CSDN Community Question Bank | 43 (+1 shared with Huawei) | Unofficial: from two public CSDN posts, translated from Chinese; one clear error corrected and flagged |
   | Teacher Practice Set | 30 (its own section; the same questions as the Huawei exam) | Official Huawei answers. The teacher key matched on 29 of 30 |
 
@@ -34,6 +35,7 @@ A free practice app for the Huawei **HCCDA-AI** certification, by **Neural Think
 | `tools/transcriptions/<source>/` | Per-source question records (screenshots transcribed, PDFs parsed) |
 | `tools/build_questions.py` | Merges all sources, removes duplicates and resolves answers |
 | `tools/parse_scribd.py`, `tools/parse_teacher.py`, `tools/resolve_scribd.py` | PDF parsers and the 3-way answer vote for the Scribd set |
+| `tools/parse_guide.py` | Parser for the Preparation Guide practice bank (.docx) |
 | `tools/translate_csdn.py`, `tools/web_sources/` | English translations of the CSDN question banks, plus the original Chinese transcriptions |
 | `tools/build_report.md` | Latest build report: duplicates, disagreements and disputed answers |
 | `tests/test_app.py` | Behaviour tests (Streamlit `AppTest`) |
