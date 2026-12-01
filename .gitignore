@@ -12,3 +12,6 @@ New source data/
 
 # Streamlit secrets (none are used today; never commit them)
 .streamlit/secrets.toml
+
+# Design reference (large, not part of the app)
+assets/Ui&feature_reference.png

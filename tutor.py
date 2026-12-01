@@ -117,8 +117,23 @@ def list_models(provider: str, api_key: str) -> list[str]:
         raise TutorError("This AI provider's library is not installed on the server.") from exc
     except Exception as exc:  # noqa: BLE001 - mapped to a key-free message
         raise _friendly(provider, exc) from None
-    default = DEFAULT_MODEL[provider]
-    return sorted(set(ids), key=lambda m: (m != default, m)) or [default]
+    ids = sorted(set(ids))
+    if not ids:
+        return [DEFAULT_MODEL[provider]]
+    return sorted(ids, key=lambda m: (m != _best_model(provider, ids), m))
+
+
+PREFERRED = {"gemini": "flash", "openai": "mini", "anthropic": "opus"}
+UNSTABLE = ("preview", "exp", "lite", "nano", "latest", "audio", "image", "live", "thinking", "tts", "search")
+
+
+def _best_model(provider: str, ids: list[str]) -> str:
+    """The known default if this key has it, else the newest stable model of the preferred family."""
+    if DEFAULT_MODEL[provider] in ids:
+        return DEFAULT_MODEL[provider]
+    stable = [m for m in ids if not any(u in m for u in UNSTABLE)] or ids
+    family = [m for m in stable if PREFERRED[provider] in m] or stable
+    return max(family)
 
 
 # --------------------------------------------------------------------------- chat

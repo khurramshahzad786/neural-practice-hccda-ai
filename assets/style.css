@@ -13,7 +13,8 @@ html, body, .stApp, .stApp *{font-family:"Inter",system-ui,-apple-system,"Segoe 
 .stApp [data-testid="stIconMaterial"], .stApp .material-symbols-rounded{font-family:"Material Symbols Rounded" !important}
 .stApp{background:var(--np-bg)}
 /* keep Streamlit's header (it holds the mobile menu button) but make it invisible and harmless */
-header[data-testid="stHeader"]{background:transparent !important;height:3rem}
+header[data-testid="stHeader"]{background:transparent !important;height:3rem;pointer-events:none}
+header[data-testid="stHeader"] button, header[data-testid="stHeader"] a{pointer-events:auto}
 [data-testid="stToolbar"] [data-testid="stToolbarActions"], [data-testid="stDecoration"], #MainMenu, footer{display:none !important}
 [data-testid="stMainBlockContainer"], .block-container{max-width:1240px;padding:3.2rem 2rem 3rem !important}
 

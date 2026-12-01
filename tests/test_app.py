@@ -20,6 +20,20 @@ SOURCES = {s["key"]: s for s in DATA["sources"]}
 SECTIONS = [k for k, s in SOURCES.items() if s["count"] or s["also_count"]]
 MENU = ["dashboard", "practice", "mock", "bank", "progress", "bookmarks", "mistakes", "tutor", "plan", "settings"]
 SECRET = "AIza-test-DO-NOT-SHOW-7f3a9c"  # Gemini-shaped fake key
+REAL_LIST_MODELS = T.list_models
+
+
+@pytest.fixture(autouse=True)
+def offline_models(monkeypatch):
+    """Saving a key loads the model list; keep every test offline."""
+    calls = []
+
+    def fake(provider, api_key):
+        calls.append((provider, api_key))
+        return ["model-a", "model-b"]
+
+    monkeypatch.setattr(T, "list_models", fake)
+    return calls
 
 
 def section_ids(key: str) -> list[str]:
@@ -418,7 +432,19 @@ def test_key_owner_detection():
 
 def test_list_models_requires_a_key():
     with pytest.raises(T.TutorError):
-        T.list_models("openai", "")
+        REAL_LIST_MODELS("openai", "")
+
+
+def test_best_model_prefers_stable_family():
+    assert T._best_model("gemini", ["gemini-3-flash", "gemini-3-flash-preview", "gemini-3-pro"]) == "gemini-3-flash"
+    assert T._best_model("openai", ["gpt-6", "gpt-6-mini", "gpt-6-nano"]) == "gpt-6-mini"
+    assert T._best_model("anthropic", ["claude-opus-5-5", "claude-haiku-5-5"]) == "claude-opus-5-5"
+
+
+def test_saving_a_key_loads_models_for_that_provider_only(offline_models):
+    at = app("settings")
+    save_key(at)
+    assert offline_models == [("gemini", SECRET)] and at.session_state.tutor_models == ["model-a", "model-b"]
 
 
 # --------------------------------------------------------------------------- tutor module

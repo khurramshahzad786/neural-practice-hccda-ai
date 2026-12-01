@@ -39,7 +39,9 @@ def _save_key() -> None:
     elif key:
         s.tutor_key = key
         s.pop("tutor_models", None)
-        s.tutor_notice = "Key saved for this session."
+        _load_models()  # checks the key right away and picks a model this key can use
+        if s.get("tutor_models"):
+            s.tutor_notice = f"Key saved for this session · {len(s.tutor_models)} model(s) available."
 
 
 def remove_key() -> None:
