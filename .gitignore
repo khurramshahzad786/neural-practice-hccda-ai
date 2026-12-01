@@ -9,3 +9,6 @@ venv/
 
 # Raw source material (PDFs, screenshots, internal outline) - never publish
 New source data/
+
+# Streamlit secrets (none are used today; never commit them)
+.streamlit/secrets.toml

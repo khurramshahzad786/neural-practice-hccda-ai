@@ -8,6 +8,8 @@ font = "sans serif"
 
 [client]
 toolbarMode = "minimal"
+# never show tracebacks (or anything in them) to students
+showErrorDetails = "none"
 
 [browser]
 gatherUsageStats = false

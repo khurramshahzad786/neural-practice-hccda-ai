@@ -1,1 +1,5 @@
 streamlit==1.65.0
+# AI Tutor providers (imported only when a student uses the tutor)
+anthropic==2.15.0
+openai==3.61.0
+google-genai==3.6.1

@@ -1,0 +1,206 @@
+"""AI Tutor chat, plus the API-key setup form (also used on the Settings page).
+
+The key lives only in st.session_state["tutor_key"] for this browser session. It is never displayed, logged,
+cached across users or written to disk, and it is deleted when the provider changes or the student removes it.
+"""
+
+from __future__ import annotations
+
+import streamlit as st
+
+import logic as L
+import tutor as T
+import ui
+
+PRIVACY = ("Your key is held in this app's server memory for your browser session only. It is never saved to disk "
+           "or GitHub, never shown on screen, and only sent to the provider you chose. It is deleted when you close "
+           "or refresh this tab, or when you press Remove key.")
+
+
+# --------------------------------------------------------------------------- key setup
+def _on_provider_change() -> None:
+    s = L.ss()
+    s.tutor_provider = s.tutor_provider_sel
+    for k in ("tutor_key", "tutor_models", "tutor_model_pick"):  # a key belongs to one provider: never reuse it
+        s.pop(k, None)
+    s.tutor_key_input = ""  # also forget a key typed but not yet saved
+    s.tutor_model = T.DEFAULT_MODEL[s.tutor_provider]
+    s.tutor_model_custom = ""
+
+
+def _save_key() -> None:
+    s = L.ss()
+    key = (s.get("tutor_key_input") or "").strip()
+    s.tutor_key_input = ""  # clear the field right away
+    wrong = T.key_belongs_elsewhere(s.tutor_provider, key)
+    if wrong:
+        s.tutor_notice = (f"That looks like a {T.PROVIDERS[wrong]} key, not a {T.PROVIDERS[s.tutor_provider]} key. "
+                          "It was not saved. Choose the matching provider first.")
+    elif key:
+        s.tutor_key = key
+        s.pop("tutor_models", None)
+        s.tutor_notice = "Key saved for this session."
+
+
+def remove_key() -> None:
+    s = L.ss()
+    for k in ("tutor_key", "tutor_models", "tutor_key_input"):
+        s.pop(k, None)
+    s.tutor_notice = "Key removed."
+
+
+def _load_models() -> None:
+    s = L.ss()
+    try:
+        s.tutor_models = T.list_models(s.tutor_provider, s.tutor_key)
+        if s.get("tutor_model") not in s.tutor_models:
+            s.tutor_model = s.tutor_models[0]
+        s.tutor_model_pick = s.tutor_model
+        s.tutor_notice = f"Found {len(s.tutor_models)} model(s) for this key."
+    except T.TutorError as err:
+        s.tutor_notice = str(err)
+
+
+def init_tutor_state() -> None:
+    s = L.ss()
+    s.setdefault("tutor_provider", "gemini")
+    s.setdefault("tutor_model", T.DEFAULT_MODEL[s.tutor_provider])
+    s.setdefault("tutor_msgs", [])
+
+
+def ai_setup() -> None:
+    """Provider, API key and model controls."""
+    init_tutor_state()
+    s = L.ss()
+    providers = list(T.PROVIDERS)
+    s.tutor_provider_sel = s.tutor_provider
+    st.selectbox("AI provider", providers, key="tutor_provider_sel", format_func=T.PROVIDERS.get,
+                 on_change=_on_provider_change)
+    st.caption(T.KEY_HELP[s.tutor_provider])
+    if s.get("tutor_key"):
+        with st.container(key="row_key_saved"):
+            c1, c2, c3 = st.columns([2, 1, 1], vertical_alignment="center")
+            c1.success("API key saved ✓ (hidden)")
+            c2.button("🔄 Load models", key="tutor_load_models", width="stretch", on_click=_load_models)
+            c3.button("🗑 Remove key", key="tutor_remove_key", width="stretch", on_click=remove_key)
+        models = list(s.get("tutor_models") or [T.DEFAULT_MODEL[s.tutor_provider]])
+        current = s.get("tutor_model_pick", s.tutor_model)
+        if current not in models:
+            models = [current] + models
+        pick = st.selectbox("Model", models, index=models.index(current), key=f"tutor_sel_{len(models)}")
+        s.tutor_model_pick = pick
+        custom = st.text_input("…or type a model id", key="tutor_model_custom", placeholder="e.g. a newer model name")
+        s.tutor_model = custom.strip() or pick
+    else:
+        with st.container(key="row_key_form"):
+            c1, c2 = st.columns([3, 1], vertical_alignment="bottom")
+            c1.text_input("API key", key="tutor_key_input", type="password", placeholder="Paste your API key",
+                          autocomplete="off")
+            c2.button("Save key", key="tutor_save_key", type="primary", width="stretch", on_click=_save_key)
+    if s.get("tutor_notice"):
+        st.caption(s.pop("tutor_notice"))
+    ui.html_block(f'<div class="np-privacy">🔒 {ui.esc(PRIVACY)}</div>')
+
+
+# --------------------------------------------------------------------------- chat
+def _mock_running() -> bool:
+    s = L.ss()
+    return s.get("stage") == "exam" and s.get("exam_mode") == "mock"
+
+
+def _queue(display: str, content: str) -> None:
+    L.ss().tutor_pending = (display, content)
+
+
+def _clear_chat() -> None:
+    L.ss().tutor_msgs = []
+    L.ss().pop("tutor_ask", None)
+
+
+def _context_card() -> str | None:
+    """Context for the question the student asked about (never during a running mock exam)."""
+    s = L.ss()
+    ask = s.get("tutor_ask")
+    if not ask or ask["qid"] not in L.BANK or _mock_running():
+        return None
+    q = L.BANK[ask["qid"]]
+    src = L.SOURCE_BY_KEY[q["source"]]
+    ctx = T.question_context(q, src["name"], q["source"] in L.OFFICIAL_SOURCES, ask.get("order"))
+    with st.container(border=True, key="tutor_ctx"):
+        c1, c2 = st.columns([5, 1], vertical_alignment="center")
+        c1.markdown(f"**Asking about:** {ui.esc(q['question'][:160])}{'…' if len(q['question']) > 160 else ''}")
+        c2.button("✕ Clear", key="tutor_ctx_clear", width="stretch", on_click=lambda: s.pop("tutor_ask", None))
+        with st.container(key="row_tutor_quick"):
+            b1, b2, b3 = st.columns(3)
+            for col, (label, prompt) in zip((b1, b2, b3), (
+                    ("💡 Explain this question", "Explain this question and why the correct answer is right."),
+                    ("❓ Why are the others wrong?", "Why is each of the other options wrong?"),
+                    ("🧪 Give me a similar question", "Give me one similar practice question (with its answer "
+                                                     "hidden until I reply)."))):
+                col.button(label, key=f"tq_{label[:6]}", width="stretch", on_click=_queue,
+                           args=(prompt, f"{ctx}\n\nStudent request: {prompt}"))
+    return ctx
+
+
+def _system() -> str:
+    return T.SYSTEM_PROMPT + ("\n\n" + T.MOCK_LOCK_NOTE if _mock_running() else "")
+
+
+def _respond(display: str, content: str) -> None:
+    s = L.ss()
+    s.tutor_msgs.append({"role": "user", "display": display, "content": content})
+    with st.chat_message("user", avatar="🧑‍🎓"):
+        st.markdown(display)
+    history = [T.Message(m["role"], m["content"]) for m in s.tutor_msgs]
+    with st.chat_message("assistant", avatar="🤖"):
+        try:
+            reply = st.write_stream(T.stream_reply(s.tutor_provider, s.tutor_key, s.tutor_model, _system(), history))
+            s.tutor_msgs.append({"role": "assistant", "display": reply, "content": reply})
+        except T.TutorError as err:
+            st.error(str(err))
+            s.tutor_msgs.pop()  # keep history valid (no unanswered user turn)
+
+
+def render() -> None:
+    init_tutor_state()
+    s = L.ss()
+    ui.page_header("AI Tutor", "Your study companion for HCCDA-AI: ask questions, clarify concepts and review "
+                   "practice questions.", crumb="AI Tutor")
+    if _mock_running():
+        st.info("⏱ A mock exam is in progress. The tutor will explain general concepts but will not discuss your "
+                "exam questions until you submit.")
+    if not s.get("tutor_key"):
+        with st.container(border=True, key="tutor_setup"):
+            st.markdown("**Connect an AI provider to start chatting.** Choose Google Gemini (free keys), OpenAI or "
+                        "Anthropic Claude, and paste your own API key.")
+            ai_setup()
+        ui.footer()
+        return
+
+    with st.container(key="row_tutor_status"):
+        c1, c2 = st.columns([4, 1], vertical_alignment="center")
+        c1.markdown(f'<div class="np-status"><span class="dot"></span>{ui.esc(T.PROVIDERS[s.tutor_provider])} · '
+                    f'<code>{ui.esc(s.tutor_model)}</code></div>', unsafe_allow_html=True)
+        c2.button("🧹 New chat", key="tutor_clear", width="stretch", on_click=_clear_chat)
+
+    _context_card()
+    if s.get("tutor_prefill"):
+        prefill = s.tutor_prefill
+        st.button(f"📨 Send: “{prefill[:90]}…”", key="tutor_prefill_btn", on_click=_queue, args=(prefill, prefill))
+        s.pop("tutor_prefill")
+
+    if not s.tutor_msgs:
+        ui.empty_state("🤖", "Ask me anything about HCCDA-AI",
+                       "For example: “Explain ModelArts and its key features” or “What does ControlNet's zero "
+                       "convolution do?”")
+    for m in s.tutor_msgs:
+        with st.chat_message(m["role"], avatar="🧑‍🎓" if m["role"] == "user" else "🤖"):
+            st.markdown(m["display"])
+
+    typed = st.chat_input("Ask anything about HCCDA-AI…", key="tutor_input")
+    pending = s.pop("tutor_pending", None)
+    if typed:
+        _respond(typed, typed)
+    elif pending:
+        _respond(*pending)
+    ui.footer()
