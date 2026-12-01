@@ -1,0 +1,1034 @@
+[
+ {
+  "file": "Screenshot_20261201_112453_712.png",
+  "type": "single",
+  "qnum": 2,
+  "stem": "What is a confidence threshold used for?",
+  "options": [
+   "Choosing the video codec",
+   "Naming skills",
+   "Setting the minimum certainty to accept a detection",
+   "Selecting a region"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Setting the minimum certainty to accept a detection"
+  ],
+  "explanation": "Detections below the threshold are rejected.",
+  "ref": "Day 30: Practical: Event-triggered Inference Application",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112501_589.png",
+  "type": "single",
+  "qnum": 3,
+  "stem": "Which rule lets arrays of different shapes combine by virtually expanding size-1 dimensions?",
+  "options": [
+   "Vectorization",
+   "Slicing",
+   "Masking",
+   "Broadcasting"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Broadcasting"
+  ],
+  "explanation": "Broadcasting expands size-1 dimensions so differently shaped arrays can be combined.",
+  "ref": "Day 7: NumPy Arrays: Creation, Operations, Broadcasting",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112520_426.png",
+  "type": "single",
+  "qnum": 4,
+  "stem": "Which service converts spoken audio to text?",
+  "options": [
+   "Text-to-Speech (TTS)",
+   "Image tagging",
+   "Speech-to-Text (ASR)",
+   "Content moderation"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Speech-to-Text (ASR)"
+  ],
+  "explanation": "ASR is Automatic Speech Recognition.",
+  "ref": "Day 11: EI Overview: Image, NLP, OCR and Speech Services",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112532_219.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does device linking do in HiLens?",
+  "options": [
+   "Converts the model format",
+   "Registers and connects the device to your cloud account",
+   "Packages the skill",
+   "Suppresses duplicate alerts"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Registers and connects the device to your cloud account"
+  ],
+  "explanation": "Linking is an early step before deploying skills.",
+  "ref": "Day 28: HiLens SDK and Deployment Pipeline Overview",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112537_256.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does a confusion matrix show?",
+  "options": [
+   "Network latency",
+   "Dataset licence",
+   "Predicted vs actual labels, revealing error patterns",
+   "GPU temperature"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Predicted vs actual labels, revealing error patterns"
+  ],
+  "explanation": "It counts TP, FP, TN and FN per class.",
+  "ref": "Day 23: Model Training Lifecycle: Datasets, Labeling, Evaluation",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112542_304.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is requirement traceability?",
+  "options": [
+   "Encrypting requirements",
+   "Deleting old requirements",
+   "Estimating cost",
+   "Linking each requirement to its source, design, tests and features"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Linking each requirement to its source, design, tests and features"
+  ],
+  "explanation": "Traceability connects each requirement to where it came from and how it is designed and tested.",
+  "ref": "Day 16: Requirement Analysis: Techniques and Templates",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112552_106.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "How does HiLens save bandwidth?",
+  "options": [
+   "By compressing the cloud",
+   "By sending only results or events instead of raw video",
+   "By disabling the network",
+   "By lowering camera power"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "By sending only results or events instead of raw video"
+  ],
+  "explanation": "Inference happens on the device, so only detections or events go to the cloud.",
+  "ref": "Day 26: HiLens Overview: Hardware and Architecture",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112557_474.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is a false positive in detection?",
+  "options": [
+   "A missed object",
+   "A correct detection",
+   "A slow response",
+   "A wrong detection of something that is not there"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "A wrong detection of something that is not there"
+  ],
+  "explanation": "A false negative is a missed object.",
+  "ref": "Day 29: Practical: Deploy a Pre-built Model to a HiLens Device",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112603_438.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is a video frame?",
+  "options": [
+   "A complete video file",
+   "An audio track",
+   "A single image from a video stream",
+   "A model weight"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "A single image from a video stream"
+  ],
+  "explanation": "Models infer per frame or per sampled frames.",
+  "ref": "Day 27: HiLens Features: Edge AI, Video Analytics, Event Handling",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112608_183.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "When should a custom model on ModelArts be chosen over a pre-trained API?",
+  "options": [
+   "When no data exists at all",
+   "When the fastest start with no training is required",
+   "When only OCR is needed",
+   "When domain-specific accuracy is needed and generic APIs fall short"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "When domain-specific accuracy is needed and generic APIs fall short"
+  ],
+  "explanation": "Custom models need your own data and training.",
+  "ref": "Day 19: Mapping Requirements to Huawei AI Tools",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112612_925.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which activation is used in the output layer for multi-class classification?",
+  "options": [
+   "ReLU",
+   "Sigmoid",
+   "Step",
+   "Softmax"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Softmax"
+  ],
+  "explanation": "Softmax converts scores into a probability distribution across classes.",
+  "ref": "Day 31: Neural Networks: Perceptrons, Activation Functions, Layers",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112617_370.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is edge computing?",
+  "options": [
+   "Processing only in a remote data centre",
+   "Storing backups offline",
+   "Compressing videos",
+   "Processing data close to where it is produced"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Processing data close to where it is produced"
+  ],
+  "explanation": "Edge processing cuts latency and bandwidth.",
+  "ref": "Day 26: HiLens Overview: Hardware and Architecture",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112622_747.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which ModelArts feature trains an image classification model without writing code?",
+  "options": [
+   "Notebook only",
+   "ExeML",
+   "OBS",
+   "IAM"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "ExeML"
+  ],
+  "explanation": "ExeML is the no-code workflow in ModelArts.",
+  "ref": "Day 35: Practical: Train and Test a Food Classification Model using ExeML",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112628_137.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is the purpose of skill versioning?",
+  "options": [
+   "To support updates and rollback",
+   "To raise camera resolution",
+   "To label data",
+   "To compress models"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "To support updates and rollback"
+  ],
+  "explanation": "Versions let you update or revert a deployed skill.",
+  "ref": "Day 28: HiLens SDK and Deployment Pipeline Overview",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112632_901.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Why should OBS buckets be in the same region as your notebook and services?",
+  "options": [
+   "To increase accuracy",
+   "To make notebooks free",
+   "To disable billing",
+   "To avoid access issues and reduce latency"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "To avoid access issues and reduce latency"
+  ],
+  "explanation": "Region mismatches cause access problems and extra latency.",
+  "ref": "Day 9: ModelArts Notebooks: Environment Setup, Code, Data Access",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112637_033.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which is the standard Scikit-learn estimator workflow?",
+  "options": [
+   "model.fit(X_train, y_train), then model.predict(X_test)",
+   "model.predict first, then fit",
+   "model.split then model.score only",
+   "model.import then model.run"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "model.fit(X_train, y_train), then model.predict(X_test)"
+  ],
+  "explanation": "Fit on training data, then predict on unseen data.",
+  "ref": "Day 8: Pandas for Data Manipulation and Scikit-learn Basics",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112641_742.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which formula gives Recall?",
+  "options": [
+   "TP / (TP + FN)",
+   "TP / (TP + FP)",
+   "2PR / (P + R)",
+   "(TP + TN) / Total"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "TP / (TP + FN)"
+  ],
+  "explanation": "Recall is the share of true items that were detected.",
+  "ref": "Day 15: Practical: Evaluate and Log API Results",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112645_840.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "A standard invoice-reading task is needed quickly with no custom data. What is the best choice?",
+  "options": [
+   "Train a model from scratch",
+   "Buy new GPUs",
+   "Collect millions of images",
+   "Use a pre-trained EI API"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Use a pre-trained EI API"
+  ],
+  "explanation": "When a ready API fits, it is the fastest path with no training.",
+  "ref": "Day 19: Mapping Requirements to Huawei AI Tools",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112650_255.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which ModelArts tool compares training runs side by side?",
+  "options": [
+   "OBS console",
+   "IAM",
+   "HiLens SDK",
+   "Experiment manager"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Experiment manager"
+  ],
+  "explanation": "An experiment is a recorded run with its data, parameters and results.",
+  "ref": "Day 24: AutoML and Experiment Management in ModelArts",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112654_697.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Spam filtering and face unlock are examples of which type of AI?",
+  "options": [
+   "Strong AI",
+   "Artificial General Intelligence",
+   "Weak (Narrow) AI",
+   "Symbolic AI only"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Weak (Narrow) AI"
+  ],
+  "explanation": "Each performs one specific task, so they are Weak (Narrow) AI. All deployed AI today is narrow.",
+  "ref": "Day 1: What is AI? History, Types and Scope",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112659_478.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is the validation set mainly used for?",
+  "options": [
+   "Final unbiased scoring",
+   "Replacing training data",
+   "Storing labels",
+   "Tuning the model during development"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Tuning the model during development"
+  ],
+  "explanation": "Validation data tunes the model; the test set gives the final unbiased score.",
+  "ref": "Day 23: Model Training Lifecycle: Datasets, Labeling, Evaluation",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112703_580.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is the purpose of train_test_split?",
+  "options": [
+   "To evaluate the model on unseen samples",
+   "To clean missing data",
+   "To scale features",
+   "To increase dataset size"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "To evaluate the model on unseen samples"
+  ],
+  "explanation": "Held-out test data gives an unbiased estimate of performance on new data.",
+  "ref": "Day 8: Pandas for Data Manipulation and Scikit-learn Basics",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112708_060.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does General Table OCR detect in addition to text?",
+  "options": [
+   "Speaker identity",
+   "Image style",
+   "Table structure (rows, columns and cells)",
+   "Video frames"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Table structure (rows, columns and cells)"
+  ],
+  "explanation": "It returns cell locations along with recognised content.",
+  "ref": "Day 13: Deep Dive: General Table OCR API",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112712_488.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which Pandas method fills in missing values?",
+  "options": [
+   "dropna()",
+   "fillna()",
+   "isna()",
+   "describe()"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "fillna()"
+  ],
+  "explanation": "fillna() imputes missing values; isna() detects them and dropna() removes them.",
+  "ref": "Day 8: Pandas for Data Manipulation and Scikit-learn Basics",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112716_314.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Why are images sent as Base64 in an OCR request body?",
+  "options": [
+   "To encrypt the image",
+   "To represent binary data as text inside JSON",
+   "To raise resolution",
+   "To shrink the file to zero size"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "To represent binary data as text inside JSON"
+  ],
+  "explanation": "Base64 turns binary image data into text that can travel in a JSON payload.",
+  "ref": "Day 13: Deep Dive: General Table OCR API",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112720_424.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is the most common obstacle to enterprise AI adoption?",
+  "options": [
+   "Insufficient, poor-quality or siloed data",
+   "Too many labelled datasets",
+   "Excess GPU supply",
+   "Overly simple regulation"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Insufficient, poor-quality or siloed data"
+  ],
+  "explanation": "Insufficient, poor-quality, siloed or unlabelled data is the most common barrier to AI projects.",
+  "ref": "Day 2: AI Industry Ecosystem, Trends and Adoption Challenges",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112724_295.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is the main advantage of edge inference over cloud inference?",
+  "options": [
+   "Unlimited compute",
+   "Low latency, offline use and privacy",
+   "Easier large-scale training",
+   "Cheaper storage"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Low latency, offline use and privacy"
+  ],
+  "explanation": "Edge processing is close to the data source; cloud offers more compute.",
+  "ref": "Day 26: HiLens Overview: Hardware and Architecture",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112728_412.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What may happen if the learning rate is set too high?",
+  "options": [
+   "Faster perfect convergence",
+   "A smaller dataset",
+   "Training may diverge",
+   "Fewer epochs needed"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Training may diverge"
+  ],
+  "explanation": "Steps that are too large can overshoot the minimum and diverge.",
+  "ref": "Day 24: AutoML and Experiment Management in ModelArts",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112732_528.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is the edge inference lifecycle?",
+  "options": [
+   "Infer → capture → act → preprocess → report",
+   "Report → capture → infer → act",
+   "Act → report → infer → capture",
+   "Capture → preprocess → infer → postprocess → act → report"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Capture → preprocess → infer → postprocess → act → report"
+  ],
+  "explanation": "Frames are captured, preprocessed, inferred, postprocessed, acted on and reported.",
+  "ref": "Day 30: Practical: Event-triggered Inference Application",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112736_666.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does Dropout do during training?",
+  "options": [
+   "Deletes the dataset",
+   "Doubles the learning rate",
+   "Converts images to text",
+   "Randomly disables neurons to reduce overfitting"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Randomly disables neurons to reduce overfitting"
+  ],
+  "explanation": "Dropout is a regularization technique.",
+  "ref": "Day 34: Building a CNN with TensorFlow for Image Classification",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112740_474.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Why is model conversion needed before edge deployment?",
+  "options": [
+   "To rename classes",
+   "To add labels",
+   "To change the dataset",
+   "To produce an edge-optimised format for Ascend"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "To produce an edge-optimised format for Ascend"
+  ],
+  "explanation": "Models are converted to a format optimised for the Ascend chip on the device.",
+  "ref": "Day 28: HiLens SDK and Deployment Pipeline Overview",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112744_582.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does the HCCDA-AI certification validate?",
+  "options": [
+   "AI fundamentals and Huawei AI services at associate level",
+   "Expert-level network design",
+   "Only Python syntax",
+   "Database administration"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "AI fundamentals and Huawei AI services at associate level"
+  ],
+  "explanation": "HCCDA-AI is the Huawei Certified ICT Associate in AI.",
+  "ref": "Day 4: AI Certification Exam Overview and Preparation",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112752_192.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "In token authentication, which HTTP header carries the IAM token?",
+  "options": [
+   "Content-Type",
+   "X-Auth-Token",
+   "Accept",
+   "Authorization-Key"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "X-Auth-Token"
+  ],
+  "explanation": "After obtaining a token from IAM, it is sent in the X-Auth-Token header.",
+  "ref": "Day 12: Authentication and API Calling Methods: REST and SDKs",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112755_784.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "'The system shall respond within 2 seconds' is which type of requirement?",
+  "options": [
+   "Functional",
+   "Non-functional",
+   "Acceptance test",
+   "Business rule"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Non-functional"
+  ],
+  "explanation": "It describes how well the system performs, so it is non-functional.",
+  "ref": "Day 17: Functional and Non-Functional Requirements",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112756_122.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "'The system shall respond within 2 seconds' is which type of requirement?",
+  "options": [
+   "Functional",
+   "Non-functional",
+   "Acceptance test",
+   "Business rule"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Non-functional"
+  ],
+  "explanation": "It describes how well the system performs, so it is non-functional.",
+  "ref": "Day 17: Functional and Non-Functional Requirements",
+  "flags": [
+   "duplicate_screenshot"
+  ]
+ },
+ {
+  "file": "Screenshot_20261201_112802_179.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does a use case describe?",
+  "options": [
+   "The hardware price list",
+   "The database schema",
+   "How an actor interacts with the system to reach a goal",
+   "The testing schedule"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "How an actor interacts with the system to reach a goal"
+  ],
+  "explanation": "A use case is a scenario of actor and system interaction.",
+  "ref": "Day 18: Drafting a Complete Requirement Specification",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112806_356.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is the safest way to handle AK/SK credentials?",
+  "options": [
+   "Store them in environment variables or protected config files",
+   "Hard-code them in scripts",
+   "Post them in a shared notebook",
+   "Embed them in images"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Store them in environment variables or protected config files"
+  ],
+  "explanation": "Never hard-code keys in source code.",
+  "ref": "Day 12: Authentication and API Calling Methods: REST and SDKs",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112810_558.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does a bounding box describe in an OCR response?",
+  "options": [
+   "The recognition confidence",
+   "The API version",
+   "Where the text or cell appears in the image",
+   "The image encoding"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Where the text or cell appears in the image"
+  ],
+  "explanation": "A bounding box gives the coordinates of where text or a cell is located.",
+  "ref": "Day 13: Deep Dive: General Table OCR API",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112818_657.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which authentication method uses a credential pair to sign requests?",
+  "options": [
+   "Cookies",
+   "AK/SK (Access Key / Secret Key)",
+   "CAPTCHA",
+   "Email OTP"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "AK/SK (Access Key / Secret Key)"
+  ],
+  "explanation": "AK/SK must be kept confidential.",
+  "ref": "Day 12: Authentication and API Calling Methods: REST and SDKs",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112822_494.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is Artificial Intelligence?",
+  "options": [
+   "A database management technique",
+   "The field of building machines that perform tasks normally requiring human intelligence",
+   "A type of network protocol",
+   "A programming language"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "The field of building machines that perform tasks normally requiring human intelligence"
+  ],
+  "explanation": "AI covers perceiving, reasoning, learning and decision making.",
+  "ref": "Day 1: What is AI? History, Types and Scope",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112826_874.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is Edge AI?",
+  "options": [
+   "Training models only in the cloud",
+   "Storing data on tape",
+   "Labelling data manually",
+   "Running inference locally on devices near the data source"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Running inference locally on devices near the data source"
+  ],
+  "explanation": "It reduces latency, bandwidth use and privacy exposure.",
+  "ref": "Day 2: AI Industry Ecosystem, Trends and Adoption Challenges",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112831_313.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which Huawei chip is designed mainly for AI training?",
+  "options": [
+   "Ascend 310",
+   "Kirin",
+   "Ascend 910",
+   "Kunpeng"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Ascend 910"
+  ],
+  "explanation": "Ascend 910 is for training; Ascend 310 is aimed at inference. Both use the Da Vinci architecture.",
+  "ref": "Day 3: Huawei's AI Strategy and Huawei Cloud EI",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112835_126.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is the purpose of pooling in a CNN?",
+  "options": [
+   "Downsample feature maps and add translation tolerance",
+   "Add labels",
+   "Enlarge images",
+   "Compute the loss"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Downsample feature maps and add translation tolerance"
+  ],
+  "explanation": "Pooling shrinks feature maps and makes features less sensitive to small shifts.",
+  "ref": "Day 32: CNNs and RNNs Explained",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112838_951.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does privacy by design mean in retail analytics?",
+  "options": [
+   "Storing all footage forever",
+   "Anonymising footage and limiting retention",
+   "Publishing camera feeds",
+   "Disabling authentication"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Anonymising footage and limiting retention"
+  ],
+  "explanation": "Privacy needs are built into the design from the start.",
+  "ref": "Day 20: Assignment: Requirement Document for a Retail Analytics System",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112846_362.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "In HiLens, what is a 'skill'?",
+  "options": [
+   "A user certificate",
+   "A billing plan",
+   "A packaged AI application (model plus logic) deployed to a device",
+   "A camera lens"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "A packaged AI application (model plus logic) deployed to a device"
+  ],
+  "explanation": "Skills bundle code, model and configuration into a deployable unit.",
+  "ref": "Day 26: HiLens Overview: Hardware and Architecture",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112846_696.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "In HiLens, what is a 'skill'?",
+  "options": [
+   "A user certificate",
+   "A billing plan",
+   "A packaged AI application (model plus logic) deployed to a device",
+   "A camera lens"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "A packaged AI application (model plus logic) deployed to a device"
+  ],
+  "explanation": "Skills bundle code, model and configuration into a deployable unit.",
+  "ref": "Day 26: HiLens Overview: Hardware and Architecture",
+  "flags": [
+   "duplicate_screenshot"
+  ]
+ },
+ {
+  "file": "Screenshot_20261201_112850_293.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which Huawei platform is a one-stop AI development platform covering data preparation, training and deployment?",
+  "options": [
+   "CANN",
+   "ModelArts",
+   "Kirin",
+   "OBS"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "ModelArts"
+  ],
+  "explanation": "ModelArts covers the full AI development lifecycle.",
+  "ref": "Day 3: Huawei's AI Strategy and Huawei Cloud EI",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112850_652.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which Huawei platform is a one-stop AI development platform covering data preparation, training and deployment?",
+  "options": [
+   "CANN",
+   "ModelArts",
+   "Kirin",
+   "OBS"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "ModelArts"
+  ],
+  "explanation": "ModelArts covers the full AI development lifecycle.",
+  "ref": "Day 3: Huawei's AI Strategy and Huawei Cloud EI",
+  "flags": [
+   "duplicate_screenshot"
+  ]
+ },
+ {
+  "file": "Screenshot_20261201_112854_432.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does the F1-score represent?",
+  "options": [
+   "The harmonic mean of precision and recall",
+   "The arithmetic mean of accuracy and loss",
+   "The number of true negatives",
+   "The response time in milliseconds"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "The harmonic mean of precision and recall"
+  ],
+  "explanation": "F1 = 2PR / (P + R).",
+  "ref": "Day 15: Practical: Evaluate and Log API Results",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112857_922.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which technique involves watching users in their real workflow?",
+  "options": [
+   "Observation",
+   "Survey",
+   "Interview",
+   "Peer review"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Observation"
+  ],
+  "explanation": "Observation reveals needs users cannot easily articulate.",
+  "ref": "Day 16: Requirement Analysis: Techniques and Templates",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112902_026.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is ExeML in ModelArts?",
+  "options": [
+   "A GPU chip",
+   "A no-code workflow to train and deploy models",
+   "A monitoring alarm",
+   "A storage bucket"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "A no-code workflow to train and deploy models"
+  ],
+  "explanation": "ExeML lets users train image, audio, text or tabular models without writing code.",
+  "ref": "Day 24: AutoML and Experiment Management in ModelArts",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112905_541.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does a NumPy slice return?",
+  "options": [
+   "Always a deep copy",
+   "A Python list",
+   "A view of the original array, not a copy",
+   "A DataFrame"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "A view of the original array, not a copy"
+  ],
+  "explanation": "Slices are views, so changing them can change the original array.",
+  "ref": "Day 7: NumPy Arrays: Creation, Operations, Broadcasting",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112909_965.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which Gartner Hype Cycle stage follows the peak of inflated expectations?",
+  "options": [
+   "Slope of enlightenment",
+   "Plateau of productivity",
+   "Innovation trigger",
+   "Trough of disillusionment"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Trough of disillusionment"
+  ],
+  "explanation": "After the peak comes the trough of disillusionment, then the slope of enlightenment and plateau of productivity.",
+  "ref": "Day 2: AI Industry Ecosystem, Trends and Adoption Challenges",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112913_233.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "A generative model gives a confident but incorrect answer. This is called:",
+  "options": [
+   "Hallucination",
+   "Drift",
+   "Overfitting",
+   "Augmentation"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Hallucination"
+  ],
+  "explanation": "Hallucination is confident but incorrect output from generative models.",
+  "ref": "Day 5: Quiz and Group Discussion: AI Trends and Huawei Strategy",
+  "flags": []
+ }
+]

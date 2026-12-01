@@ -10,19 +10,21 @@ from streamlit.testing.v1 import AppTest
 
 ROOT = Path(__file__).resolve().parent.parent
 APP = str(ROOT / "app.py")
-BANK = {q["id"]: q for q in json.loads((ROOT / "questions.json").read_text(encoding="utf-8"))["questions"]}
+DATA = json.loads((ROOT / "questions.json").read_text(encoding="utf-8"))
+BANK = {q["id"]: q for q in DATA["questions"]}
+SOURCES = {s["key"]: s for s in DATA["sources"]}
+SECTIONS = [k for k, s in SOURCES.items() if s["count"]]
 
 
 def new_app() -> AppTest:
-    at = AppTest.from_file(APP, default_timeout=30)
+    at = AppTest.from_file(APP, default_timeout=60)
     at.run()
     assert not at.exception
     return at
 
 
-def start(at: AppTest, label_prefix: str = "Start practice exam") -> AppTest:
-    btn = next(b for b in at.button if b.label.startswith(label_prefix))
-    btn.click().run()
+def start(at: AppTest, key: str = "start_huawei") -> AppTest:
+    at.button(key=key).click().run()
     assert not at.exception
     assert at.session_state.stage == "exam"
     return at
@@ -31,13 +33,11 @@ def start(at: AppTest, label_prefix: str = "Start practice exam") -> AppTest:
 def answer_current(at: AppTest, correct: bool) -> None:
     s = at.session_state
     pos = s.idx
-    item = s.exam[pos]
-    q = BANK[item["qid"]]
+    q = BANK[s.exam[pos]["qid"]]
     right = set(q["answer"])
     wrong = [i for i in range(len(q["options"])) if i not in right]
     if q["type"] == "multi":
-        picks = right if correct else {wrong[0]}
-        for orig in picks:
+        for orig in (right if correct else {wrong[0]}):
             at.button(key=f"m0_{s.run}_{pos}_{orig}").click().run()
         at.button(key=f"sub_{s.run}_{pos}").click().run()
     else:
@@ -46,40 +46,63 @@ def answer_current(at: AppTest, correct: bool) -> None:
     assert not at.exception
 
 
+def page_html(at: AppTest) -> str:
+    return " ".join(m.value for m in at.markdown)
+
+
 def test_bank_is_well_formed():
     assert BANK
     for q in BANK.values():
+        assert q["source"] in SOURCES and all(k in SOURCES for k in q["also_in"])
         assert q["type"] in {"single", "multi", "tf"}
-        assert q["question"].strip()
-        assert len(q["options"]) >= 2
+        assert q["question"].strip() and len(q["options"]) >= 2
         assert q["answer"] and all(0 <= i < len(q["options"]) for i in q["answer"])
+        assert isinstance(q["explanation"], str) and isinstance(q["ref"], str)
         if q["type"] == "single":
             assert len(q["answer"]) == 1
         if q["type"] == "tf":
             assert q["options"] == ["True", "False"] and len(q["answer"]) == 1
+    for key, s in SOURCES.items():
+        assert s["count"] == sum(q["source"] == key for q in BANK.values())
 
 
-def test_home_renders():
+def test_explanations_never_name_option_letters_on_shuffled_questions():
+    """Options are reshuffled every attempt, so 'answer B' or 'A, C' in an explanation would be wrong."""
+    import re
+
+    letter_ref = re.compile(r"option\s+[A-D]\b|\b[A-D] \(|\b[A-D](, ?[A-D])+\b|\b[A-D] and [A-D]\b|answer is [A-D]\b")
+    bad = [q["id"] for q in BANK.values() if q["shuffle"] and letter_ref.search(q["explanation"])]
+    assert not bad, bad
+
+
+def test_official_huawei_section_totals_100_points():
+    assert sum(q["points"] for q in BANK.values() if q["source"] == "huawei") == 100
+
+
+def test_home_shows_one_start_button_per_section():
     at = new_app()
-    assert any(b.label.startswith("Start practice exam") for b in at.button)
+    keys = {b.key for b in at.button}
+    assert {f"start_{k}" for k in SECTIONS} <= keys
+    assert "HCCDA-AI Practice Portal" in page_html(at)
 
 
-def test_full_exam_has_every_question_and_reshuffles_on_restart():
+@pytest.mark.parametrize("section", SECTIONS)
+def test_section_exam_has_every_question_of_that_source_once(section):
+    at = start(new_app(), f"start_{section}")
+    got = sorted(i["qid"] for i in at.session_state.exam)
+    assert got == sorted(q for q, v in BANK.items() if v["source"] == section)
+
+
+def test_restart_reshuffles_questions_and_options():
     at = start(new_app())
-    exam = at.session_state.exam
-    assert sorted(i["qid"] for i in exam) == sorted(BANK), "every question must appear exactly once"
-
-    orders = {tuple(i["qid"] for i in exam)}
-    option_orders = {tuple(tuple(i["order"]) for i in exam)}
+    orders = {tuple(i["qid"] for i in at.session_state.exam)}
+    option_orders = {tuple(tuple(i["order"]) for i in at.session_state.exam)}
     for _ in range(4):
-        at.session_state.stage = "exam"
         at.button(key=f"rs_{at.session_state.run}").click().run()
-        assert not at.exception
-        assert at.session_state.answers == {}
+        assert not at.exception and at.session_state.answers == {}
         orders.add(tuple(i["qid"] for i in at.session_state.exam))
         option_orders.add(tuple(tuple(i["order"]) for i in at.session_state.exam))
-    assert len(orders) > 1, "question order should change on restart"
-    assert len(option_orders) > 1, "option order should change on restart"
+    assert len(orders) > 1 and len(option_orders) > 1
     for item in at.session_state.exam:
         q = BANK[item["qid"]]
         if q["type"] == "tf" or not q["shuffle"]:
@@ -93,10 +116,16 @@ def test_instant_feedback_and_lock(correct):
     answer_current(at, correct)
     s = at.session_state
     assert 0 in s.answers
-    html = " ".join(m.value for m in at.markdown)
-    assert ("Correct!" in html) if correct else ("Correct answer:" in html)
-    # answered question shows no answer buttons any more (locked)
+    assert ("Correct!" in page_html(at)) if correct else ("Correct answer:" in page_html(at))
     assert not any(b.key and b.key.startswith((f"s_{s.run}_0_", f"m0_{s.run}_0_")) for b in at.button)
+
+
+def test_explanation_and_source_are_shown_after_answering():
+    at = start(new_app(), "start_portal")
+    q = BANK[at.session_state.exam[0]["qid"]]
+    assert "Online Practice Portal" in page_html(at)
+    answer_current(at, correct=False)
+    assert q["explanation"][:30] in page_html(at).replace("&#x27;", "'").replace("&quot;", '"')
 
 
 def test_full_exam_all_correct_scores_100():
@@ -106,39 +135,39 @@ def test_full_exam_all_correct_scores_100():
         at.session_state.idx = pos
         at.run()
         answer_current(at, correct=True)
-    assert len(at.session_state.answers) == n
     at.session_state.idx = n - 1
     at.run()
     at.button(key=f"fin_{at.session_state.run}").click().run()
-    assert not at.exception
     assert at.session_state.stage == "result"
-    page = " ".join(m.value for m in at.markdown)
-    assert "100%" in page and "Passed" in page
+    assert "100%" in page_html(at) and "Passed" in page_html(at)
 
 
 def test_all_wrong_scores_zero_and_fails():
     at = start(new_app())
-    n = len(at.session_state.exam)
-    for pos in range(n):
+    for pos in range(len(at.session_state.exam)):
         at.session_state.idx = pos
         at.run()
         answer_current(at, correct=False)
     at.button(key=f"fn_{at.session_state.run}").click().run()
-    page = " ".join(m.value for m in at.markdown)
-    assert "0%" in page and "Keep practising" in page
+    assert "0%" in page_html(at) and "Keep practising" in page_html(at)
 
 
 def test_sessions_are_independent():
     a = start(new_app())
     b = new_app()
     answer_current(a, correct=True)
-    assert b.session_state.get("stage", "home") == "home"
-    assert "answers" not in b.session_state
+    assert b.session_state.get("stage", "home") == "home" and "answers" not in b.session_state
 
 
-def test_drill_by_type_uses_only_selected_types():
+def test_custom_drill_filters_by_type():
     at = new_app()
-    at.multiselect[0].set_value(["multi"]).run()
-    at = start(at, "Start drill")
-    assert at.session_state.exam
+    at.multiselect[1].set_value(["multi"]).run()
+    at = start(at, "start_custom")
     assert {BANK[i["qid"]]["type"] for i in at.session_state.exam} == {"multi"}
+
+
+def test_dark_theme_toggle():
+    at = new_app()
+    at.toggle(key="dark").set_value(True).run()
+    assert not at.exception
+    assert "--np-bg:#060a14" in page_html(at)

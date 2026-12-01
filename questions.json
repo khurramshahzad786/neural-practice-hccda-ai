@@ -1,518 +1,4905 @@
 {
-  "exam": "HCCDA-AI",
-  "count": 30,
-  "by_type": {
-    "single": 12,
-    "multi": 9,
-    "tf": 9
+ "exam": "HCCDA-AI",
+ "count": 208,
+ "sources": [
+  {
+   "key": "huawei",
+   "name": "Huawei Practice Exam",
+   "description": "Questions from the HCCDA-AI exam on Huawei Talent, with the official answer shown on the exam review screen.",
+   "answers": "Official Huawei answers",
+   "count": 30,
+   "also_count": 0
   },
-  "questions": [
-    {
-      "id": "Q001",
-      "type": "single",
-      "points": 3,
-      "question": "Computer vision technologies can be used to fix blurry old photos. Which of the following computer vision technologies is used in this scenario?",
-      "options": [
-        "Super-resolution reconstruction",
-        "Image repair",
-        "Object detection",
-        "Image segmentation"
-      ],
-      "answer": [
-        0
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q002",
-      "type": "single",
-      "points": 3,
-      "question": "Dirty data refers to data in a dataset that does not comply with pre-defined formats or is misleading in some way. Examples of dirty data include incorrect, missing, or duplicate values, which may have a negative impact on the results of data analysis and modeling. For example, duplicate records in a subscriber database may lead to the incorrect interpretation of subscriber data. Which of the following methods can be used to handle dirty data?",
-      "options": [
-        "Model parameter tuning",
-        "Data cleaning",
-        "Feature extraction",
-        "Feature selection"
-      ],
-      "answer": [
-        1
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q003",
-      "type": "single",
-      "points": 3,
-      "question": "If constraints cannot be set during the inference phase, we need to try to cover as many feature factors and use cases as possible during the training phase, so that we can identify all factors that may impact model performance while still in the training phase. For this purpose, which of the following can be used to improve the robustness and generalization performance of a model?",
-      "options": [
-        "Scenario (use case) analysis",
-        "Evaluation metrics",
-        "Data/dataset construction",
-        "Solution development"
-      ],
-      "answer": [
-        2
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q004",
-      "type": "single",
-      "points": 3,
-      "question": "In the context of financial management in a company, employees often pay for business travel expenses such as airfare and hotel accommodation, and then seek reimbursement based on the invoices issued. However, filling out reimbursement forms and printing and pasting invoices can often consume employees' normal work hours. As a digitalization engineer for the company's financial processes, which Huawei Cloud AI service can be used to optimize the financial reimbursement process?",
-      "options": [
-        "Image Recognition",
-        "Image Search",
-        "Optical Character Recognition (OCR)",
-        "Speech Interaction Service (SIS)"
-      ],
-      "answer": [
-        2
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q005",
-      "type": "single",
-      "points": 3,
-      "question": "John believes that in terms of knowledge representation, the concept of a cat can be represented by a \"cat node\" or a group of nodes that represent the attributes of cats, for example, \"two eyes\", \"four legs\", and \"fluffy\". Which of the following AI schools does John most likely belong to?",
-      "options": [
-        "Symbolism",
-        "Connectionism",
-        "Behaviorism",
-        "Cognitivism"
-      ],
-      "answer": [
-        0
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q006",
-      "type": "single",
-      "points": 3,
-      "question": "ModelArts is a one-stop development platform for AI developers. It supports major open-source AI development frameworks such as TensorFlow, PyTorch, and MindSpore, and allows developers to use self-developed algorithm frameworks. Which of the following Huawei-developed AI frameworks is supported by ModelArts?",
-      "options": [
-        "PyTorch",
-        "TensorFlow",
-        "MindSpore",
-        "PaddlePaddle"
-      ],
-      "answer": [
-        2
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q007",
-      "type": "single",
-      "points": 3,
-      "question": "What is the main function of timestep guidance during denoising?",
-      "options": [
-        "Adding noise",
-        "Reducing noise",
-        "Adding and reducing noise at the same time",
-        "Providing timestep information to optimize denoising"
-      ],
-      "answer": [
-        3
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q008",
-      "type": "single",
-      "points": 3,
-      "question": "Which of the following architecture can unify multi-modal data such as images, texts, videos, and audios?",
-      "options": [
-        "CNN",
-        "RNN",
-        "Transformer",
-        "GAN"
-      ],
-      "answer": [
-        2
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q009",
-      "type": "single",
-      "points": 3,
-      "question": "Which of the following capabilities is beyond the scope of today's state-of-the-art AI foundation models?",
-      "options": [
-        "Text understanding",
-        "Text generation",
-        "Protein structure prediction",
-        "Replacing 90% of human work"
-      ],
-      "answer": [
-        3
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q010",
-      "type": "single",
-      "points": 3,
-      "question": "Which of the following is not a benefit of AI for creative industries?",
-      "options": [
-        "New job types",
-        "Less cross-domain cooperation opportunities",
-        "Faster content iteration",
-        "Reduced repetitive work"
-      ],
-      "answer": [
-        1
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q011",
-      "type": "single",
-      "points": 3,
-      "question": "Which of the following is the direct function of a trainable copy in ControlNet?",
-      "options": [
-        "Replacing the original model for inference",
-        "Dynamically adjusting the input data distribution",
-        "Learning the condition control signal and generating an adjustment vector",
-        "Reducing the number of model parameters"
-      ],
-      "answer": [
-        2
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q012",
-      "type": "single",
-      "points": 3,
-      "question": "Which of the following is the key component for the fusion of image and text features?",
-      "options": [
-        "Convolutional layer",
-        "Cross-attention layer",
-        "Pooling layer",
-        "Fully connected layer"
-      ],
-      "answer": [
-        1
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q013",
-      "type": "multi",
-      "points": 4,
-      "question": "A company intends to adopt the AI development framework MindSpore for its development needs. Consequently, the company requires suitable computing devices. Which of the following options would be appropriate for purchase?",
-      "options": [
-        "Ascend NPU",
-        "CPU",
-        "GPU",
-        "TPU"
-      ],
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q014",
-      "type": "multi",
-      "points": 4,
-      "question": "Huawei Pangu models have created a novel business model for industrial-scale AI development. They are both versatile and adaptable to a wide array of industries and scenarios. Which of the following layers are included in the hierarchical architecture of Pangu models?",
-      "options": [
-        "L0 foundation models",
-        "L1 industry-specific models",
-        "L2 scenario-specific models",
-        "L3 domain-specific models"
-      ],
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q015",
-      "type": "multi",
-      "points": 4,
-      "question": "In formal conferences and lectures, Natural Language Processing (NLP) and speech recognition technologies can be used to automatically convert speeches into text and generate an abstract containing key meeting information. Which of the following AI technologies are used in this scenario?",
-      "options": [
-        "Speech synthesis",
-        "Text abstract",
-        "Speech recognition",
-        "Public opinion analysis"
-      ],
-      "answer": [
-        1,
-        2
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q016",
-      "type": "multi",
-      "points": 4,
-      "question": "The self-attention mechanism is a core component of the Transformer architecture. Which of the following statements about this mechanism are true?",
-      "options": [
-        "It enables the model to capture dependencies between different positions in a sequence, regardless of distance.",
-        "It works by computing attention weights that determine how strongly each element in a sequence relates to every other element.",
-        "It can reduce model complexity.",
-        "It cannot capture long-range dependencies in the input."
-      ],
-      "answer": [
-        0,
-        1
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q017",
-      "type": "multi",
-      "points": 4,
-      "question": "Which of the following are advantages of diffusion models over generative adversarial networks (GANs)?",
-      "options": [
-        "Higher diversity of generated samples",
-        "More stable training processes",
-        "Faster generation",
-        "Lower video memory usage"
-      ],
-      "answer": [
-        0,
-        1
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q018",
-      "type": "multi",
-      "points": 4,
-      "question": "Which of the following are key factors that affect the quality of generated images?",
-      "options": [
-        "Resolution of sampling in the latent space",
-        "Step size of the denoising scheduler",
-        "UI design of the prompt text box",
-        "Prompt content"
-      ],
-      "answer": [
-        0,
-        1,
-        3
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q019",
-      "type": "multi",
-      "points": 4,
-      "question": "Which of the following can be used to manage training jobs in ModelArts?",
-      "options": [
-        "Console",
-        "Jupyter notebook",
-        "Command line tool",
-        "DevEco Studio"
-      ],
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q020",
-      "type": "multi",
-      "points": 4,
-      "question": "Which of the following components are part of Huawei's full-stack AI solution?",
-      "options": [
-        "ModelArts",
-        "MindSpore",
-        "CANN",
-        "Kunpeng"
-      ],
-      "answer": [
-        0,
-        1,
-        2
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q021",
-      "type": "multi",
-      "points": 5,
-      "question": "Which of the following technologies can be used for edge model optimization?",
-      "options": [
-        "Selection of a more appropriate optimizer",
-        "Network distillation",
-        "Model pruning",
-        "Model quantization"
-      ],
-      "answer": [
-        1,
-        2,
-        3
-      ],
-      "shuffle": true,
-      "note": ""
-    },
-    {
-      "id": "Q022",
-      "type": "tf",
-      "points": 3,
-      "question": "After data cleaning is complete, further analysis and understanding of the data are needed in order to select the appropriate data for model training and iteration. This is an important step in AI application development. Understanding data can be divided into two tasks: sample distribution analysis and negative sample analysis.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": [
-        0
-      ],
-      "shuffle": false,
-      "note": ""
-    },
-    {
-      "id": "Q023",
-      "type": "tf",
-      "points": 3,
-      "question": "AI will completely replace humans in creative industries.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": [
-        1
-      ],
-      "shuffle": false,
-      "note": ""
-    },
-    {
-      "id": "Q024",
-      "type": "tf",
-      "points": 3,
-      "question": "An L2 scenario-specific model is a fine-tuned version of a domain-specific model, adapted for a specific task using a curated, labeled dataset.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": [
-        0
-      ],
-      "shuffle": false,
-      "note": ""
-    },
-    {
-      "id": "Q025",
-      "type": "tf",
-      "points": 3,
-      "question": "Huawei Cloud Smart Document Analysis can extract key-value pairs, recognize tables, and analyze layouts from any document image containing structured information, and return analysis results in parallel. This function is mainly built on Huawei Cloud Optical Character Recognition (OCR).",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": [
-        0
-      ],
-      "shuffle": false,
-      "note": ""
-    },
-    {
-      "id": "Q026",
-      "type": "tf",
-      "points": 3,
-      "question": "Huawei's all-scenario AI solution can be deployed in all kinds of environments, including public cloud, private clouds, various forms of edge computing, industrial IoT devices, and consumer devices.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": [
-        0
-      ],
-      "shuffle": false,
-      "note": ""
-    },
-    {
-      "id": "Q027",
-      "type": "tf",
-      "points": 3,
-      "question": "Machine learning and deep learning are two independent branches of AI. They use different theories to implement AI.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": [
-        1
-      ],
-      "shuffle": false,
-      "note": ""
-    },
-    {
-      "id": "Q028",
-      "type": "tf",
-      "points": 3,
-      "question": "ModelArts is a one-stop AI development platform that supports AI lifecycle development, including data processing and model training, management, and deployment. ModelArts also provides AI Gallery, which allows developers to share their models with others, promoting cooperation and knowledge sharing.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": [
-        0
-      ],
-      "shuffle": false,
-      "note": ""
-    },
-    {
-      "id": "Q029",
-      "type": "tf",
-      "points": 3,
-      "question": "The core innovation of the zero convolution layer is the initialized random values for parameters.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": [
-        1
-      ],
-      "shuffle": false,
-      "note": ""
-    },
-    {
-      "id": "Q030",
-      "type": "tf",
-      "points": 3,
-      "question": "The problem abstraction in the requirement analysis prior to AI application development refers to abstracting, modeling, and converting real-world problems into problems that can be solved by AI.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": [
-        0
-      ],
-      "shuffle": false,
-      "note": ""
-    }
-  ]
+  {
+   "key": "portal",
+   "name": "Online Practice Portal",
+   "description": "Single-answer questions from an online HCCDA-AI practice portal, each with the portal's explanation and course-day reference.",
+   "answers": "Answers and explanations from the portal",
+   "count": 98,
+   "also_count": 0
+  },
+  {
+   "key": "scribd",
+   "name": "Scribd Practice Set",
+   "description": "Two 60-question practice sets shared on Scribd (fill-in-the-blank and matching items not included). The original has no answer key.",
+   "answers": "Unofficial answers: three answer keys compared (one written blind and checked against Huawei Cloud docs); disputed items flagged",
+   "count": 80,
+   "also_count": 0
+  },
+  {
+   "key": "teacher",
+   "name": "Teacher Practice Set",
+   "description": "Teacher-provided practice questions with an unofficial answer key.",
+   "answers": "Unofficial teacher answer key",
+   "count": 0,
+   "also_count": 30
+  }
+ ],
+ "questions": [
+  {
+   "id": "H001",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "single",
+   "points": 3,
+   "question": "Computer vision technologies can be used to fix blurry old photos. Which of the following computer vision technologies is used in this scenario?",
+   "options": [
+    "Super-resolution reconstruction",
+    "Image repair",
+    "Object detection",
+    "Image segmentation"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H002",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "single",
+   "points": 3,
+   "question": "Dirty data refers to data in a dataset that does not comply with pre-defined formats or is misleading in some way. Examples of dirty data include incorrect, missing, or duplicate values, which may have a negative impact on the results of data analysis and modeling. For example, duplicate records in a subscriber database may lead to the incorrect interpretation of subscriber data. Which of the following methods can be used to handle dirty data?",
+   "options": [
+    "Model parameter tuning",
+    "Data cleaning",
+    "Feature extraction",
+    "Feature selection"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H003",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "single",
+   "points": 3,
+   "question": "If constraints cannot be set during the inference phase, we need to try to cover as many feature factors and use cases as possible during the training phase, so that we can identify all factors that may impact model performance while still in the training phase. For this purpose, which of the following can be used to improve the robustness and generalization performance of a model?",
+   "options": [
+    "Scenario (use case) analysis",
+    "Evaluation metrics",
+    "Data/dataset construction",
+    "Solution development"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H004",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "single",
+   "points": 3,
+   "question": "In the context of financial management in a company, employees often pay for business travel expenses such as airfare and hotel accommodation, and then seek reimbursement based on the invoices issued. However, filling out reimbursement forms and printing and pasting invoices can often consume employees' normal work hours. As a digitalization engineer for the company's financial processes, which Huawei Cloud AI service can be used to optimize the financial reimbursement process?",
+   "options": [
+    "Image Recognition",
+    "Image Search",
+    "Optical Character Recognition (OCR)",
+    "Speech Interaction Service (SIS)"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H005",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "single",
+   "points": 3,
+   "question": "John believes that in terms of knowledge representation, the concept of a cat can be represented by a \"cat node\" or a group of nodes that represent the attributes of cats, for example, \"two eyes\", \"four legs\", and \"fluffy\". Which of the following AI schools does John most likely belong to?",
+   "options": [
+    "Symbolism",
+    "Connectionism",
+    "Behaviorism",
+    "Cognitivism"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H006",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "single",
+   "points": 3,
+   "question": "ModelArts is a one-stop development platform for AI developers. It supports major open-source AI development frameworks such as TensorFlow, PyTorch, and MindSpore, and allows developers to use self-developed algorithm frameworks. Which of the following Huawei-developed AI frameworks is supported by ModelArts?",
+   "options": [
+    "PyTorch",
+    "TensorFlow",
+    "MindSpore",
+    "PaddlePaddle"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H007",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "single",
+   "points": 3,
+   "question": "What is the main function of timestep guidance during denoising?",
+   "options": [
+    "Adding noise",
+    "Reducing noise",
+    "Adding and reducing noise at the same time",
+    "Providing timestep information to optimize denoising"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H008",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "single",
+   "points": 3,
+   "question": "Which of the following architecture can unify multi-modal data such as images, texts, videos, and audios?",
+   "options": [
+    "CNN",
+    "RNN",
+    "Transformer",
+    "GAN"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H009",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "single",
+   "points": 3,
+   "question": "Which of the following capabilities is beyond the scope of today's state-of-the-art AI foundation models?",
+   "options": [
+    "Text understanding",
+    "Text generation",
+    "Protein structure prediction",
+    "Replacing 90% of human work"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H010",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "single",
+   "points": 3,
+   "question": "Which of the following is not a benefit of AI for creative industries?",
+   "options": [
+    "New job types",
+    "Less cross-domain cooperation opportunities",
+    "Faster content iteration",
+    "Reduced repetitive work"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H011",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "single",
+   "points": 3,
+   "question": "Which of the following is the direct function of a trainable copy in ControlNet?",
+   "options": [
+    "Replacing the original model for inference",
+    "Dynamically adjusting the input data distribution",
+    "Learning the condition control signal and generating an adjustment vector",
+    "Reducing the number of model parameters"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H012",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "single",
+   "points": 3,
+   "question": "Which of the following is the key component for the fusion of image and text features?",
+   "options": [
+    "Convolutional layer",
+    "Cross-attention layer",
+    "Pooling layer",
+    "Fully connected layer"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H013",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "multi",
+   "points": 4,
+   "question": "A company intends to adopt the AI development framework MindSpore for its development needs. Consequently, the company requires suitable computing devices. Which of the following options would be appropriate for purchase?",
+   "options": [
+    "Ascend NPU",
+    "CPU",
+    "GPU",
+    "TPU"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H014",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "multi",
+   "points": 4,
+   "question": "Huawei Pangu models have created a novel business model for industrial-scale AI development. They are both versatile and adaptable to a wide array of industries and scenarios. Which of the following layers are included in the hierarchical architecture of Pangu models?",
+   "options": [
+    "L0 foundation models",
+    "L1 industry-specific models",
+    "L2 scenario-specific models",
+    "L3 domain-specific models"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H015",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "multi",
+   "points": 4,
+   "question": "In formal conferences and lectures, Natural Language Processing (NLP) and speech recognition technologies can be used to automatically convert speeches into text and generate an abstract containing key meeting information. Which of the following AI technologies are used in this scenario?",
+   "options": [
+    "Speech synthesis",
+    "Text abstract",
+    "Speech recognition",
+    "Public opinion analysis"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H016",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "multi",
+   "points": 4,
+   "question": "The self-attention mechanism is a core component of the Transformer architecture. Which of the following statements about this mechanism are true?",
+   "options": [
+    "It enables the model to capture dependencies between different positions in a sequence, regardless of distance.",
+    "It works by computing attention weights that determine how strongly each element in a sequence relates to every other element.",
+    "It can reduce model complexity.",
+    "It cannot capture long-range dependencies in the input."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H017",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are advantages of diffusion models over generative adversarial networks (GANs)?",
+   "options": [
+    "Higher diversity of generated samples",
+    "More stable training processes",
+    "Faster generation",
+    "Lower video memory usage"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H018",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are key factors that affect the quality of generated images?",
+   "options": [
+    "Resolution of sampling in the latent space",
+    "Step size of the denoising scheduler",
+    "UI design of the prompt text box",
+    "Prompt content"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H019",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following can be used to manage training jobs in ModelArts?",
+   "options": [
+    "Console",
+    "Jupyter notebook",
+    "Command line tool",
+    "DevEco Studio"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H020",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following components are part of Huawei's full-stack AI solution?",
+   "options": [
+    "ModelArts",
+    "MindSpore",
+    "CANN",
+    "Kunpeng"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H021",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "multi",
+   "points": 5,
+   "question": "Which of the following technologies can be used for edge model optimization?",
+   "options": [
+    "Selection of a more appropriate optimizer",
+    "Network distillation",
+    "Model pruning",
+    "Model quantization"
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H022",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "tf",
+   "points": 3,
+   "question": "After data cleaning is complete, further analysis and understanding of the data are needed in order to select the appropriate data for model training and iteration. This is an important step in AI application development. Understanding data can be divided into two tasks: sample distribution analysis and negative sample analysis.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H023",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "tf",
+   "points": 3,
+   "question": "AI will completely replace humans in creative industries.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H024",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "tf",
+   "points": 3,
+   "question": "An L2 scenario-specific model is a fine-tuned version of a domain-specific model, adapted for a specific task using a curated, labeled dataset.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H025",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "tf",
+   "points": 3,
+   "question": "Huawei Cloud Smart Document Analysis can extract key-value pairs, recognize tables, and analyze layouts from any document image containing structured information, and return analysis results in parallel. This function is mainly built on Huawei Cloud Optical Character Recognition (OCR).",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H026",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "tf",
+   "points": 3,
+   "question": "Huawei's all-scenario AI solution can be deployed in all kinds of environments, including public cloud, private clouds, various forms of edge computing, industrial IoT devices, and consumer devices.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H027",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "tf",
+   "points": 3,
+   "question": "Machine learning and deep learning are two independent branches of AI. They use different theories to implement AI.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H028",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "tf",
+   "points": 3,
+   "question": "ModelArts is a one-stop AI development platform that supports AI lifecycle development, including data processing and model training, management, and deployment. ModelArts also provides AI Gallery, which allows developers to share their models with others, promoting cooperation and knowledge sharing.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H029",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "tf",
+   "points": 3,
+   "question": "The core innovation of the zero convolution layer is the initialized random values for parameters.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "H030",
+   "source": "huawei",
+   "also_in": [
+    "teacher"
+   ],
+   "type": "tf",
+   "points": 3,
+   "question": "The problem abstraction in the requirement analysis prior to AI application development refers to abstracting, modeling, and converting real-world problems into problems that can be solved by AI.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "",
+   "ref": "",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P001",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "'The system shall respond within 2 seconds' is which type of requirement?",
+   "options": [
+    "Functional",
+    "Non-functional",
+    "Acceptance test",
+    "Business rule"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "It describes how well the system performs, so it is non-functional.",
+   "ref": "Day 17: Functional and Non-Functional Requirements",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P002",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A generative model gives a confident but incorrect answer. This is called:",
+   "options": [
+    "Hallucination",
+    "Drift",
+    "Overfitting",
+    "Augmentation"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Hallucination is confident but incorrect output from generative models.",
+   "ref": "Day 5: Quiz and Group Discussion: AI Trends and Huawei Strategy",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P003",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A model scores very high on training data but poorly on new data. This is:",
+   "options": [
+    "Overfitting",
+    "Underfitting",
+    "Normalization",
+    "Augmentation"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "The model memorised the training data instead of generalising.",
+   "ref": "Day 23: Model Training Lifecycle: Datasets, Labeling, Evaluation",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P004",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A standard invoice-reading task is needed quickly with no custom data. What is the best choice?",
+   "options": [
+    "Train a model from scratch",
+    "Buy new GPUs",
+    "Collect millions of images",
+    "Use a pre-trained EI API"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "When a ready API fits, it is the fastest path with no training.",
+   "ref": "Day 19: Mapping Requirements to Huawei AI Tools",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P005",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "df.groupby('class').mean() follows which pattern?",
+   "options": [
+    "Split-apply-combine",
+    "Train-test split",
+    "One-hot encoding",
+    "Boolean masking"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "GroupBy splits rows by key, applies an aggregation and combines the results.",
+   "ref": "Day 8: Pandas for Data Manipulation and Scikit-learn Basics",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P006",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Early stopping halts training when:",
+   "options": [
+    "Training loss reaches zero",
+    "The epoch count is even",
+    "The learning rate doubles",
+    "Validation performance stops improving"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Early stopping prevents overfitting by ending training when validation stops improving.",
+   "ref": "Day 24: AutoML and Experiment Management in ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P007",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Fashion-MNIST contains which data?",
+   "options": [
+    "Colour 224×224 faces",
+    "70,000 grayscale 28×28 clothing images in 10 classes",
+    "Audio clips",
+    "Tabular sales data"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "It is a standard beginner image-classification dataset.",
+   "ref": "Day 34: Building a CNN with TensorFlow for Image Classification",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P008",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "How does HiLens save bandwidth?",
+   "options": [
+    "By compressing the cloud",
+    "By sending only results or events instead of raw video",
+    "By disabling the network",
+    "By lowering camera power"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Inference happens on the device, so only detections or events go to the cloud.",
+   "ref": "Day 26: HiLens Overview: Hardware and Architecture",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P009",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "How should an application respond to HTTP 429 (rate limit)?",
+   "options": [
+    "Retry instantly in a tight loop",
+    "Retry with back-off",
+    "Stop permanently",
+    "Change the image format"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Waiting progressively longer between retries respects rate limits.",
+   "ref": "Day 12: Authentication and API Calling Methods: REST and SDKs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P010",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "If A has shape (3, 4) and B has shape (4, 2), what is the shape of A @ B?",
+   "options": [
+    "(4, 4)",
+    "(3, 4)",
+    "(3, 2)",
+    "(4, 2)"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "(m x n) @ (n x p) gives (m x p), so the result is (3, 2).",
+   "ref": "Day 7: NumPy Arrays: Creation, Operations, Broadcasting",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P011",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In a hybrid edge-cloud architecture, what does the edge typically do?",
+   "options": [
+    "Train large models",
+    "Run real-time inference",
+    "Store all archives",
+    "Handle billing"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Edge handles low-latency inference; the cloud handles training, aggregation and analytics.",
+   "ref": "Day 19: Mapping Requirements to Huawei AI Tools",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P012",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In HiLens, what is a 'skill'?",
+   "options": [
+    "A user certificate",
+    "A billing plan",
+    "A packaged AI application (model plus logic) deployed to a device",
+    "A camera lens"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Skills bundle code, model and configuration into a deployable unit.",
+   "ref": "Day 26: HiLens Overview: Hardware and Architecture",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P013",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In token authentication, which HTTP header carries the IAM token?",
+   "options": [
+    "Content-Type",
+    "X-Auth-Token",
+    "Accept",
+    "Authorization-Key"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "After obtaining a token from IAM, it is sent in the X-Auth-Token header.",
+   "ref": "Day 12: Authentication and API Calling Methods: REST and SDKs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P014",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Spam filtering and face unlock are examples of which type of AI?",
+   "options": [
+    "Strong AI",
+    "Artificial General Intelligence",
+    "Weak (Narrow) AI",
+    "Symbolic AI only"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Each performs one specific task, so they are Weak (Narrow) AI. All deployed AI today is narrow.",
+   "ref": "Day 1: What is AI? History, Types and Scope",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P015",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What are acceptance criteria?",
+   "options": [
+    "A list of bugs",
+    "The project budget",
+    "Conditions the system must meet for stakeholders to accept it",
+    "Model hyperparameters"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "They define what must be true before stakeholders accept the delivered system.",
+   "ref": "Day 18: Drafting a Complete Requirement Specification",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P016",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What are hyperparameters?",
+   "options": [
+    "Settings chosen before training, such as learning rate, epochs and batch size",
+    "Weights learned during training",
+    "The labels of the data",
+    "The output predictions"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Weights are learned; hyperparameters are set beforehand.",
+   "ref": "Day 23: Model Training Lifecycle: Datasets, Labeling, Evaluation",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P017",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What caused the AI winters?",
+   "options": [
+    "Reduced funding after over-promised results failed to materialize",
+    "Too much cheap compute",
+    "A ban on AI research",
+    "A lack of programming languages"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "AI winters followed periods when over-promised results did not materialize, notably in the 1970s and late 1980s.",
+   "ref": "Day 1: What is AI? History, Types and Scope",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P018",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does a bounding box describe in an OCR response?",
+   "options": [
+    "The recognition confidence",
+    "The API version",
+    "Where the text or cell appears in the image",
+    "The image encoding"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "A bounding box gives the coordinates of where text or a cell is located.",
+   "ref": "Day 13: Deep Dive: General Table OCR API",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P019",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does a confusion matrix show?",
+   "options": [
+    "Network latency",
+    "Dataset licence",
+    "Predicted vs actual labels, revealing error patterns",
+    "GPU temperature"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "It counts TP, FP, TN and FN per class.",
+   "ref": "Day 23: Model Training Lifecycle: Datasets, Labeling, Evaluation",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P020",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does a convolution filter (kernel) do?",
+   "options": [
+    "Slides over the input to detect features such as edges",
+    "Deletes noisy labels",
+    "Shuffles the dataset",
+    "Computes cross-entropy"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "It is a small learnable matrix applied across the input.",
+   "ref": "Day 32: CNNs and RNNs Explained",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P021",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does a neuron compute?",
+   "options": [
+    "Only the maximum of its inputs",
+    "The average of the labels",
+    "A weighted sum plus bias passed through an activation function",
+    "A random number"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "y = f(sum of w_i x_i + b).",
+   "ref": "Day 31: Neural Networks: Perceptrons, Activation Functions, Layers",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P022",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does a NumPy slice return?",
+   "options": [
+    "Always a deep copy",
+    "A Python list",
+    "A view of the original array, not a copy",
+    "A DataFrame"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Slices are views, so changing them can change the original array.",
+   "ref": "Day 7: NumPy Arrays: Creation, Operations, Broadcasting",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P023",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does a use case describe?",
+   "options": [
+    "The hardware price list",
+    "The database schema",
+    "How an actor interacts with the system to reach a goal",
+    "The testing schedule"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "A use case is a scenario of actor and system interaction.",
+   "ref": "Day 18: Drafting a Complete Requirement Specification",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P024",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does auto-labeling do?",
+   "options": [
+    "Removes the need for ground truth",
+    "Speeds annotation using model-assisted labels with human verification",
+    "Deletes unlabelled data",
+    "Trains without data"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Auto-labeling is model-assisted labeling checked by humans.",
+   "ref": "Day 23: Model Training Lifecycle: Datasets, Labeling, Evaluation",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P025",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does backpropagation do?",
+   "options": [
+    "Loads the dataset",
+    "Computes gradients of the loss to update the weights",
+    "Normalizes pixel values",
+    "Deploys the model"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Gradients flow backward from the loss through the layers.",
+   "ref": "Day 31: Neural Networks: Perceptrons, Activation Functions, Layers",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P026",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does debouncing do in an event-triggered application?",
+   "options": [
+    "Increases confidence",
+    "Avoids repeated alerts for the same event in a short time",
+    "Deletes logs",
+    "Speeds up the camera"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "It suppresses duplicate alerts for one event.",
+   "ref": "Day 30: Practical: Event-triggered Inference Application",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P027",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does device linking do in HiLens?",
+   "options": [
+    "Converts the model format",
+    "Registers and connects the device to your cloud account",
+    "Packages the skill",
+    "Suppresses duplicate alerts"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Linking is an early step before deploying skills.",
+   "ref": "Day 28: HiLens SDK and Deployment Pipeline Overview",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P028",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does Dropout do during training?",
+   "options": [
+    "Deletes the dataset",
+    "Doubles the learning rate",
+    "Converts images to text",
+    "Randomly disables neurons to reduce overfitting"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Dropout is a regularization technique.",
+   "ref": "Day 34: Building a CNN with TensorFlow for Image Classification",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P029",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does General Table OCR detect in addition to text?",
+   "options": [
+    "Speaker identity",
+    "Image style",
+    "Table structure (rows, columns and cells)",
+    "Video frames"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "It returns cell locations along with recognised content.",
+   "ref": "Day 13: Deep Dive: General Table OCR API",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P030",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does HTTP status 401 mean?",
+   "options": [
+    "Success",
+    "Rate limited",
+    "Server error",
+    "Unauthorized (authentication failed)"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "401 means missing or invalid credentials. 403 is forbidden and 429 is rate limited.",
+   "ref": "Day 12: Authentication and API Calling Methods: REST and SDKs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P031",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does Huawei Cloud EI provide?",
+   "options": [
+    "Only physical servers",
+    "A hardware chip",
+    "Ready-to-use AI services and APIs for vision, language and speech",
+    "A mobile operating system"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "EI exposes AI as APIs so developers can use AI without building models.",
+   "ref": "Day 3: Huawei's AI Strategy and Huawei Cloud EI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P032",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does OBS stand for in Huawei Cloud?",
+   "options": [
+    "Online Backup Service",
+    "Operations Base Server",
+    "Optimized Batch Scheduler",
+    "Object Storage Service"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "OBS (Object Storage Service) stores datasets, models and logs in buckets.",
+   "ref": "Day 9: ModelArts Notebooks: Environment Setup, Code, Data Access",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P033",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does privacy by design mean in retail analytics?",
+   "options": [
+    "Storing all footage forever",
+    "Anonymising footage and limiting retention",
+    "Publishing camera feeds",
+    "Disabling authentication"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Privacy needs are built into the design from the start.",
+   "ref": "Day 20: Assignment: Requirement Document for a Retail Analytics System",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P034",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does SRS stand for?",
+   "options": [
+    "System Response Standard",
+    "Secure Resource Service",
+    "Software Requirements Specification",
+    "Scalable Runtime System"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "SRS is the formal document collecting all requirements.",
+   "ref": "Day 18: Drafting a Complete Requirement Specification",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P035",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does the F1-score represent?",
+   "options": [
+    "The harmonic mean of precision and recall",
+    "The arithmetic mean of accuracy and loss",
+    "The number of true negatives",
+    "The response time in milliseconds"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "F1 = 2PR / (P + R).",
+   "ref": "Day 15: Practical: Evaluate and Log API Results",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P036",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does the HCCDA-AI certification validate?",
+   "options": [
+    "AI fundamentals and Huawei AI services at associate level",
+    "Expert-level network design",
+    "Only Python syntax",
+    "Database administration"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "HCCDA-AI is the Huawei Certified ICT Associate in AI.",
+   "ref": "Day 4: AI Certification Exam Overview and Preparation",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P037",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does the HiLens Kit contain?",
+   "options": [
+    "A camera device with an Ascend chip for local inference",
+    "Only a cloud server",
+    "A database",
+    "A keyboard"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "The Kit is a camera device with an Ascend AI chip.",
+   "ref": "Day 26: HiLens Overview: Hardware and Architecture",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P038",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does the loss function quantify?",
+   "options": [
+    "Prediction error that training minimises",
+    "The dataset size",
+    "The model file size",
+    "The number of labels"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Training adjusts weights to reduce the loss.",
+   "ref": "Day 23: Model Training Lifecycle: Datasets, Labeling, Evaluation",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P039",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does the rule w ← w − η∇L do?",
+   "options": [
+    "Increases the loss",
+    "Updates weights to reduce the loss",
+    "Removes the bias",
+    "Adds layers"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Gradient descent moves weights against the gradient, scaled by the learning rate.",
+   "ref": "Day 31: Neural Networks: Perceptrons, Activation Functions, Layers",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P040",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is a confidence threshold used for?",
+   "options": [
+    "Choosing the video codec",
+    "Naming skills",
+    "Setting the minimum certainty to accept a detection",
+    "Selecting a region"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Detections below the threshold are rejected.",
+   "ref": "Day 30: Practical: Event-triggered Inference Application",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P041",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is a false positive in detection?",
+   "options": [
+    "A missed object",
+    "A correct detection",
+    "A slow response",
+    "A wrong detection of something that is not there"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "A false negative is a missed object.",
+   "ref": "Day 29: Practical: Deploy a Pre-built Model to a HiLens Device",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P042",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is a stakeholder?",
+   "options": [
+    "Anyone affected by or influencing the system",
+    "Only the software developer",
+    "A type of database",
+    "A testing tool"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Stakeholders include users, business owners, developers and regulators.",
+   "ref": "Day 16: Requirement Analysis: Techniques and Templates",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P043",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is a video frame?",
+   "options": [
+    "A complete video file",
+    "An audio track",
+    "A single image from a video stream",
+    "A model weight"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Models infer per frame or per sampled frames.",
+   "ref": "Day 27: HiLens Features: Edge AI, Video Analytics, Event Handling",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P044",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is an epoch?",
+   "options": [
+    "One batch of data",
+    "One full pass over the training dataset",
+    "One prediction",
+    "One GPU instance"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "A batch is the subset processed per update; an epoch is a complete pass.",
+   "ref": "Day 23: Model Training Lifecycle: Datasets, Labeling, Evaluation",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P045",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is Artificial Intelligence?",
+   "options": [
+    "A database management technique",
+    "The field of building machines that perform tasks normally requiring human intelligence",
+    "A type of network protocol",
+    "A programming language"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "AI covers perceiving, reasoning, learning and decision making.",
+   "ref": "Day 1: What is AI? History, Types and Scope",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P046",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is Edge AI?",
+   "options": [
+    "Training models only in the cloud",
+    "Storing data on tape",
+    "Labelling data manually",
+    "Running inference locally on devices near the data source"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "It reduces latency, bandwidth use and privacy exposure.",
+   "ref": "Day 2: AI Industry Ecosystem, Trends and Adoption Challenges",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P047",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is edge computing?",
+   "options": [
+    "Processing only in a remote data centre",
+    "Storing backups offline",
+    "Compressing videos",
+    "Processing data close to where it is produced"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Edge processing cuts latency and bandwidth.",
+   "ref": "Day 26: HiLens Overview: Hardware and Architecture",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P048",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is ExeML in ModelArts?",
+   "options": [
+    "A GPU chip",
+    "A no-code workflow to train and deploy models",
+    "A monitoring alarm",
+    "A storage bucket"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "ExeML lets users train image, audio, text or tabular models without writing code.",
+   "ref": "Day 24: AutoML and Experiment Management in ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P049",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is fine-tuning?",
+   "options": [
+    "Training from random weights",
+    "Deleting layers",
+    "Continuing training of a pre-trained model on a smaller domain dataset",
+    "Converting images to Base64"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Fine-tuning adapts a pre-trained model to a specific domain using less data.",
+   "ref": "Day 25: Practical: Fine-tune a Pre-trained Sentiment Model",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P050",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is requirement traceability?",
+   "options": [
+    "Encrypting requirements",
+    "Deleting old requirements",
+    "Estimating cost",
+    "Linking each requirement to its source, design, tests and features"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Traceability connects each requirement to where it came from and how it is designed and tested.",
+   "ref": "Day 16: Requirement Analysis: Techniques and Templates",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P051",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the edge inference lifecycle?",
+   "options": [
+    "Infer → capture → act → preprocess → report",
+    "Report → capture → infer → act",
+    "Act → report → infer → capture",
+    "Capture → preprocess → infer → postprocess → act → report"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Frames are captured, preprocessed, inferred, postprocessed, acted on and reported.",
+   "ref": "Day 30: Practical: Event-triggered Inference Application",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P052",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the formula for Intersection over Union (IoU)?",
+   "options": [
+    "|A ∪ B| / |A ∩ B|",
+    "|A| + |B|",
+    "|A ∩ B| / |A ∪ B|",
+    "|A| − |B|"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "IoU is the overlap area divided by the union area of two boxes.",
+   "ref": "Day 29: Practical: Deploy a Pre-built Model to a HiLens Device",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P053",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the main advantage of edge inference over cloud inference?",
+   "options": [
+    "Unlimited compute",
+    "Low latency, offline use and privacy",
+    "Easier large-scale training",
+    "Cheaper storage"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Edge processing is close to the data source; cloud offers more compute.",
+   "ref": "Day 26: HiLens Overview: Hardware and Architecture",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P054",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the most common obstacle to enterprise AI adoption?",
+   "options": [
+    "Insufficient, poor-quality or siloed data",
+    "Too many labelled datasets",
+    "Excess GPU supply",
+    "Overly simple regulation"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Insufficient, poor-quality, siloed or unlabelled data is the most common barrier to AI projects.",
+   "ref": "Day 2: AI Industry Ecosystem, Trends and Adoption Challenges",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P055",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the purpose of pooling in a CNN?",
+   "options": [
+    "Downsample feature maps and add translation tolerance",
+    "Add labels",
+    "Enlarge images",
+    "Compute the loss"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Pooling shrinks feature maps and makes features less sensitive to small shifts.",
+   "ref": "Day 32: CNNs and RNNs Explained",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P056",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the purpose of skill versioning?",
+   "options": [
+    "To support updates and rollback",
+    "To raise camera resolution",
+    "To label data",
+    "To compress models"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Versions let you update or revert a deployed skill.",
+   "ref": "Day 28: HiLens SDK and Deployment Pipeline Overview",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P057",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the purpose of train_test_split?",
+   "options": [
+    "To evaluate the model on unseen samples",
+    "To clean missing data",
+    "To scale features",
+    "To increase dataset size"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Held-out test data gives an unbiased estimate of performance on new data.",
+   "ref": "Day 8: Pandas for Data Manipulation and Scikit-learn Basics",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P058",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the ReLU activation function?",
+   "options": [
+    "f(x) = 1 / (1 + e^-x)",
+    "f(x) = max(0, x)",
+    "f(x) = tanh(x)",
+    "f(x) = x^2"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "ReLU outputs 0 for negative inputs and x otherwise.",
+   "ref": "Day 31: Neural Networks: Perceptrons, Activation Functions, Layers",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P059",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the safest way to handle AK/SK credentials?",
+   "options": [
+    "Store them in environment variables or protected config files",
+    "Hard-code them in scripts",
+    "Post them in a shared notebook",
+    "Embed them in images"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Never hard-code keys in source code.",
+   "ref": "Day 12: Authentication and API Calling Methods: REST and SDKs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P060",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the validation set mainly used for?",
+   "options": [
+    "Final unbiased scoring",
+    "Replacing training data",
+    "Storing labels",
+    "Tuning the model during development"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Validation data tunes the model; the test set gives the final unbiased score.",
+   "ref": "Day 23: Model Training Lifecycle: Datasets, Labeling, Evaluation",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P061",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What may happen if the learning rate is set too high?",
+   "options": [
+    "Faster perfect convergence",
+    "A smaller dataset",
+    "Training may diverge",
+    "Fewer epochs needed"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Steps that are too large can overshoot the minimum and diverge.",
+   "ref": "Day 24: AutoML and Experiment Management in ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P062",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "When should a custom model on ModelArts be chosen over a pre-trained API?",
+   "options": [
+    "When no data exists at all",
+    "When the fastest start with no training is required",
+    "When only OCR is needed",
+    "When domain-specific accuracy is needed and generic APIs fall short"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Custom models need your own data and training.",
+   "ref": "Day 19: Mapping Requirements to Huawei AI Tools",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P063",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which activation is used in the output layer for multi-class classification?",
+   "options": [
+    "ReLU",
+    "Sigmoid",
+    "Step",
+    "Softmax"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Softmax converts scores into a probability distribution across classes.",
+   "ref": "Day 31: Neural Networks: Perceptrons, Activation Functions, Layers",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P064",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which approach hand-codes knowledge as logic and rules, making it transparent but brittle?",
+   "options": [
+    "Machine learning",
+    "Deep learning",
+    "Generative AI",
+    "Symbolic AI"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Symbolic AI (expert systems) relies on hand-written rules and is costly to maintain.",
+   "ref": "Day 1: What is AI? History, Types and Scope",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P065",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which authentication method uses a credential pair to sign requests?",
+   "options": [
+    "Cookies",
+    "AK/SK (Access Key / Secret Key)",
+    "CAPTCHA",
+    "Email OTP"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "AK/SK must be kept confidential.",
+   "ref": "Day 12: Authentication and API Calling Methods: REST and SDKs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P066",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which best describes ModelArts?",
+   "options": [
+    "A relational database",
+    "A video streaming service",
+    "A one-stop AI development platform covering the full lifecycle",
+    "A network firewall"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "ModelArts supports data preparation, training, evaluation, deployment and management.",
+   "ref": "Day 21: What is ModelArts: Features and UI Walkthrough",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P067",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which EI service converts text in scanned invoices into machine-readable text?",
+   "options": [
+    "ASR",
+    "TTS",
+    "OCR",
+    "Image tagging"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "OCR (Optical Character Recognition) extracts text from images and scans.",
+   "ref": "Day 11: EI Overview: Image, NLP, OCR and Speech Services",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P068",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which formula gives accuracy?",
+   "options": [
+    "TP / (TP + FN)",
+    "(TP + TN) / (TP + TN + FP + FN)",
+    "2PR / (P + R)",
+    "TN / (TN + FP)"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Accuracy is the fraction of all predictions that are correct.",
+   "ref": "Day 8: Pandas for Data Manipulation and Scikit-learn Basics",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P069",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which formula gives Precision?",
+   "options": [
+    "TP / (TP + FN)",
+    "(TP + TN) / Total",
+    "TP / (TP + FP)",
+    "2PR / (P + R)"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Precision is the share of detected items that are correct.",
+   "ref": "Day 15: Practical: Evaluate and Log API Results",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P070",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which formula gives Recall?",
+   "options": [
+    "TP / (TP + FN)",
+    "TP / (TP + FP)",
+    "2PR / (P + R)",
+    "(TP + TN) / Total"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Recall is the share of true items that were detected.",
+   "ref": "Day 15: Practical: Evaluate and Log API Results",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P071",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which framework is Huawei's open-source deep learning framework?",
+   "options": [
+    "PyTorch",
+    "TensorFlow",
+    "MindSpore",
+    "Keras"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "MindSpore supports device, edge and cloud scenarios.",
+   "ref": "Day 3: Huawei's AI Strategy and Huawei Cloud EI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P072",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which Gartner Hype Cycle stage follows the peak of inflated expectations?",
+   "options": [
+    "Slope of enlightenment",
+    "Plateau of productivity",
+    "Innovation trigger",
+    "Trough of disillusionment"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "After the peak comes the trough of disillusionment, then the slope of enlightenment and plateau of productivity.",
+   "ref": "Day 2: AI Industry Ecosystem, Trends and Adoption Challenges",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P073",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which Huawei chip is designed mainly for AI training?",
+   "options": [
+    "Ascend 310",
+    "Kirin",
+    "Ascend 910",
+    "Kunpeng"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Ascend 910 is for training; Ascend 310 is aimed at inference. Both use the Da Vinci architecture.",
+   "ref": "Day 3: Huawei's AI Strategy and Huawei Cloud EI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P074",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which Huawei component is the computing layer connecting AI frameworks to Ascend hardware?",
+   "options": [
+    "ModelArts",
+    "CANN",
+    "HiLens",
+    "OBS"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "CANN (Compute Architecture for Neural Networks) links frameworks to Ascend chips.",
+   "ref": "Day 3: Huawei's AI Strategy and Huawei Cloud EI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P075",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which Huawei platform is a one-stop AI development platform covering data preparation, training and deployment?",
+   "options": [
+    "CANN",
+    "ModelArts",
+    "Kirin",
+    "OBS"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "ModelArts covers the full AI development lifecycle.",
+   "ref": "Day 3: Huawei's AI Strategy and Huawei Cloud EI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P076",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which is the standard Scikit-learn estimator workflow?",
+   "options": [
+    "model.fit(X_train, y_train), then model.predict(X_test)",
+    "model.predict first, then fit",
+    "model.split then model.score only",
+    "model.import then model.run"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Fit on training data, then predict on unseen data.",
+   "ref": "Day 8: Pandas for Data Manipulation and Scikit-learn Basics",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P077",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which loss function is standard for classification?",
+   "options": [
+    "Mean pixel value",
+    "Euclidean distance to the origin",
+    "Learning rate decay",
+    "Cross-entropy"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "L = -sum(y_i log y_hat_i).",
+   "ref": "Day 34: Building a CNN with TensorFlow for Image Classification",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P078",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which metric is better than accuracy for imbalanced data?",
+   "options": [
+    "Epoch count",
+    "F1-score",
+    "Batch size",
+    "Learning rate"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Accuracy can mislead when classes are imbalanced.",
+   "ref": "Day 25: Practical: Fine-tune a Pre-trained Sentiment Model",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P079",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which ModelArts feature trains an image classification model without writing code?",
+   "options": [
+    "Notebook only",
+    "ExeML",
+    "OBS",
+    "IAM"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "ExeML is the no-code workflow in ModelArts.",
+   "ref": "Day 35: Practical: Train and Test a Food Classification Model using ExeML",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P080",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which ModelArts tool compares training runs side by side?",
+   "options": [
+    "OBS console",
+    "IAM",
+    "HiLens SDK",
+    "Experiment manager"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "An experiment is a recorded run with its data, parameters and results.",
+   "ref": "Day 24: AutoML and Experiment Management in ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P081",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which network type best suits sequential data such as text and time series?",
+   "options": [
+    "CNN",
+    "K-means",
+    "RNN (LSTM/GRU)",
+    "Linear regression only"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "RNNs carry a hidden state across time steps.",
+   "ref": "Day 32: CNNs and RNNs Explained",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P082",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which NumPy function creates evenly spaced numbers between two values?",
+   "options": [
+    "np.zeros",
+    "np.reshape",
+    "np.dot",
+    "np.linspace"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "np.linspace generates evenly spaced values over an interval.",
+   "ref": "Day 7: NumPy Arrays: Creation, Operations, Broadcasting",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P083",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which of these is a functional requirement?",
+   "options": [
+    "The system shall respond within 2 seconds",
+    "The system shall classify uploaded invoices",
+    "The system shall be available 99.9% of the time",
+    "The system shall encrypt stored data"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Functional requirements describe what the system does.",
+   "ref": "Day 17: Functional and Non-Functional Requirements",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P084",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which of these is a non-functional requirement?",
+   "options": [
+    "Classify uploaded invoices",
+    "The service must be available 99.9% of the time",
+    "Extract table cells",
+    "Return a JSON label"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Availability is a quality attribute (how well), not a function (what).",
+   "ref": "Day 17: Functional and Non-Functional Requirements",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P085",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which Pandas method fills in missing values?",
+   "options": [
+    "dropna()",
+    "fillna()",
+    "isna()",
+    "describe()"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "fillna() imputes missing values; isna() detects them and dropna() removes them.",
+   "ref": "Day 8: Pandas for Data Manipulation and Scikit-learn Basics",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P086",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which Pandas structure is a two-dimensional labelled table?",
+   "options": [
+    "Series",
+    "DataFrame",
+    "ndarray",
+    "Tuple"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Each DataFrame column is a Series.",
+   "ref": "Day 8: Pandas for Data Manipulation and Scikit-learn Basics",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P087",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which problem do LSTM and GRU help mitigate?",
+   "options": [
+    "Vanishing gradients",
+    "Class imbalance",
+    "Over-labelling",
+    "Slow disk I/O"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Gated RNNs reduce vanishing-gradient problems and capture long dependencies.",
+   "ref": "Day 32: CNNs and RNNs Explained",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P088",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which rule lets arrays of different shapes combine by virtually expanding size-1 dimensions?",
+   "options": [
+    "Vectorization",
+    "Slicing",
+    "Masking",
+    "Broadcasting"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Broadcasting expands size-1 dimensions so differently shaped arrays can be combined.",
+   "ref": "Day 7: NumPy Arrays: Creation, Operations, Broadcasting",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P089",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which service converts spoken audio to text?",
+   "options": [
+    "Text-to-Speech (TTS)",
+    "Image tagging",
+    "Speech-to-Text (ASR)",
+    "Content moderation"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "ASR is Automatic Speech Recognition.",
+   "ref": "Day 11: EI Overview: Image, NLP, OCR and Speech Services",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P090",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which success metric is measurable?",
+   "options": [
+    "Good accuracy",
+    "Fast enough",
+    "Users will like it",
+    "At least 95% OCR accuracy"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Success metrics need measurable targets such as accuracy or response time.",
+   "ref": "Day 18: Drafting a Complete Requirement Specification",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P091",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which technique involves watching users in their real workflow?",
+   "options": [
+    "Observation",
+    "Survey",
+    "Interview",
+    "Peer review"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Observation reveals needs users cannot easily articulate.",
+   "ref": "Day 16: Requirement Analysis: Techniques and Templates",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P092",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which term describes a hypothetical AI that matches human ability across all cognitive domains?",
+   "options": [
+    "Artificial General Intelligence (AGI)",
+    "Weak AI",
+    "Symbolic AI",
+    "Computer vision"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "AGI is theoretical and can transfer learning between tasks.",
+   "ref": "Day 1: What is AI? History, Types and Scope",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P093",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which term was coined at the Dartmouth Conference in 1956?",
+   "options": [
+    "Machine Learning",
+    "Deep Learning",
+    "Artificial Intelligence",
+    "Neural Network"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "The term 'Artificial Intelligence' was coined at the Dartmouth Conference in 1956.",
+   "ref": "Day 1: What is AI? History, Types and Scope",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P094",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Why are images sent as Base64 in an OCR request body?",
+   "options": [
+    "To encrypt the image",
+    "To represent binary data as text inside JSON",
+    "To raise resolution",
+    "To shrink the file to zero size"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Base64 turns binary image data into text that can travel in a JSON payload.",
+   "ref": "Day 13: Deep Dive: General Table OCR API",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P095",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Why is a NumPy ndarray preferred over a Python list for numeric work?",
+   "options": [
+    "It stores mixed types freely",
+    "It is homogeneous, faster and more memory-efficient",
+    "It cannot be reshaped",
+    "It only runs on GPUs"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "ndarray holds one dtype in contiguous memory, enabling fast vectorized operations.",
+   "ref": "Day 7: NumPy Arrays: Creation, Operations, Broadcasting",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P096",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Why is model conversion needed before edge deployment?",
+   "options": [
+    "To rename classes",
+    "To add labels",
+    "To change the dataset",
+    "To produce an edge-optimised format for Ascend"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Models are converted to a format optimised for the Ascend chip on the device.",
+   "ref": "Day 28: HiLens SDK and Deployment Pipeline Overview",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P097",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Why should OBS buckets be in the same region as your notebook and services?",
+   "options": [
+    "To increase accuracy",
+    "To make notebooks free",
+    "To disable billing",
+    "To avoid access issues and reduce latency"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Region mismatches cause access problems and extra latency.",
+   "ref": "Day 9: ModelArts Notebooks: Environment Setup, Code, Data Access",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "P098",
+   "source": "portal",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Why should you stop a ModelArts notebook instance when idle?",
+   "options": [
+    "It deletes datasets",
+    "It improves accuracy",
+    "Resources are billed while it runs",
+    "Python stops working"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Notebook compute is charged while the instance is running, so stopping it saves cost.",
+   "ref": "Day 9: ModelArts Notebooks: Environment Setup, Code, Data Access",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S001",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In a Convolutional Neural Network (CNN), what is a \"pooling\" layer primarily used for?",
+   "options": [
+    "To add more filters to the network",
+    "To increase the spatial dimensions of the feature maps",
+    "To reduce the size of the feature maps, making the model more robust to variations",
+    "To introduce more non-linearity"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Reduces feature-map dimensions and adds robustness to small variations.",
+   "ref": "Scribd set 1, Q3",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S002",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In ModelArts, which tool would you use to manage multiple versions of a trained model and its associated metrics?",
+   "options": [
+    "Notebooks",
+    "Data Management",
+    "Experiment Management",
+    "ExeML"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Experiment Management.",
+   "ref": "Scribd set 1, Q8",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S003",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In the context of a deep learning model, what is \"overfitting\"?",
+   "options": [
+    "When a model is too simple to learn from the data",
+    "When a model learns a general trend from the data",
+    "When a model performs well on training data but poorly on unseen data",
+    "When a model trains too slowly"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Performs well on training data but poorly on unseen data.",
+   "ref": "Scribd set 2, Q9",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S004",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "The \"CI\" in CI/CD stands for:",
+   "options": [
+    "Cloud Infrastructure",
+    "Continuous Integration",
+    "Cloud Intelligence",
+    "Continuous Improvement"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Continuous Integration.",
+   "ref": "Scribd set 2, Q2",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S005",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "The Huawei Cloud service used for storing container images and managing their versions is:",
+   "options": [
+    "OBS",
+    "SFS",
+    "CCE",
+    "SWR"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "SWR (Software Repository for Container).",
+   "ref": "Scribd set 2, Q6",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S006",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "The process of packaging a model and all its dependencies into a single, portable unit for deployment is often referred to as:",
+   "options": [
+    "Batch processing",
+    "Containerization",
+    "Model training",
+    "Data preparation"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Containerization.",
+   "ref": "Scribd set 1, Q5",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S007",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the main difference between a functional and a non-functional requirement for an AI application?",
+   "options": [
+    "Functional requirements describe what the system does, while nonfunctional requirements describe how it performs.",
+    "Functional requirements are for the developer, while non-functional requirements are for the user.",
+    "Functional requirements are optional, while non-functional requirements are mandatory.",
+    "There is no difference; they are interchangeable terms."
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Functional = what the system does; non-functional = how well/under what constraints it operates.",
+   "ref": "Scribd set 1, Q10",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S008",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the main purpose of a \"security group\" in a Huawei Cloud Virtual Private Cloud (VPC)?",
+   "options": [
+    "To manage user login credentials",
+    "To act as a virtual firewall for ECS instances",
+    "To monitor network latency",
+    "To provide DNS resolution for private IPs"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "A virtual firewall controlling traffic to/from ECS instances.",
+   "ref": "Scribd set 2, Q3",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S009",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the primary role of an \"API Gateway\" in an AI application architecture?",
+   "options": [
+    "To store model training data",
+    "To serve as a single entry point for all API requests",
+    "To run a deep learning training job",
+    "To manage the security of individual servers"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "A single entry point for API requests.",
+   "ref": "Scribd set 2, Q10",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S010",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the purpose of an \"activation function\" in a neural network?",
+   "options": [
+    "To calculate the loss of the model",
+    "To normalize the input data",
+    "To introduce non-linearity, allowing the network to learn complex patterns",
+    "To connect neurons from different layers"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Introduces non-linearity so the network can learn complex patterns.",
+   "ref": "Scribd set 1, Q1",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S011",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "When analyzing model performance, what does \"latency\" refer to?",
+   "options": [
+    "The time it takes to train the model",
+    "The delay between receiving a request and returning a prediction",
+    "The total number of predictions made in an hour",
+    "The accuracy of the model's predictions"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "The delay between receiving a request and returning a prediction.",
+   "ref": "Scribd set 2, Q8",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S012",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "When deploying a model as a real-time API endpoint, what is the main benefit?",
+   "options": [
+    "Low-latency inference for single requests",
+    "High-throughput processing for large datasets",
+    "Reduced cost compared to batch deployment",
+    "It eliminates the need for a deep learning framework"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Low-latency inference for individual requests.",
+   "ref": "Scribd set 2, Q4",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S013",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which Huawei Cloud service is used for monitoring resource performance and setting up alarms?",
+   "options": [
+    "IAM",
+    "Cloud Eye",
+    "Cloud Trace",
+    "FunctionGraph"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Cloud Eye.",
+   "ref": "Scribd set 1, Q2",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S014",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which Huawei service is primarily responsible for managing user permissions, roles, and access policies?",
+   "options": [
+    "Cloud Eye",
+    "IAM",
+    "VPC",
+    "SWR"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "IAM.",
+   "ref": "Scribd set 2, Q1",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S015",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which MLOps principle focuses on ensuring that an AI model’s performance does not degrade over time due to changes in real-world data?",
+   "options": [
+    "CI/CD",
+    "Reproducibility",
+    "Model drift detection",
+    "Data validation"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Model drift detection.",
+   "ref": "Scribd set 1, Q7",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S016",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which of the following best describes the role of a \"feature\" in a machine learning model?",
+   "options": [
+    "The final output or prediction of the model",
+    "The algorithm used to train the model",
+    "A measurable property or characteristic of the data",
+    "The non-functional requirements of the system"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "A measurable property or characteristic of the data.",
+   "ref": "Scribd set 1, Q9",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S017",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which of the following is a core characteristic of a serverless architecture like Huawei's FunctionGraph?",
+   "options": [
+    "You must manually provision and manage servers.",
+    "You are billed for idle compute time.",
+    "You only pay for the compute time you consume.",
+    "It is only suitable for large, long-running processes."
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "You pay for the compute/request usage you consume; idle code execution is not billed.",
+   "ref": "Scribd set 2, Q7",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S018",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which of the following is a key advantage of using Huawei's HiLens service for edge AI?",
+   "options": [
+    "It is cheaper to use than cloud-based AI for large-scale training.",
+    "It processes data on the device, reducing latency and bandwidth usage.",
+    "It requires a constant, high-speed internet connection to operate.",
+    "It is only compatible with Python and PyTorch."
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Processes data on/near the edge device, reducing latency and bandwidth use.",
+   "ref": "Scribd set 1, Q4",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S019",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which of the following is a key component of a successful MLOps strategy?",
+   "options": [
+    "Manual, ad-hoc model deployment",
+    "Automating the model retraining process",
+    "Using only one type of deep learning framework",
+    "Avoiding version control for code and data"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Automating model retraining.",
+   "ref": "Scribd set 2, Q5",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S020",
+   "source": "scribd",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which type of deep learning model is best suited for time series forecasting?",
+   "options": [
+    "Convolutional Neural Network (CNN)",
+    "Recurrent Neural Network (RNN)",
+    "Simple Perceptron",
+    "Support Vector Machine (SVM)"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Recurrent Neural Network (RNN).",
+   "ref": "Scribd set 1, Q6",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S021",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "A Convolutional Neural Network (CNN) is specifically designed to work with which type of data?",
+   "options": [
+    "Sequential data",
+    "Tabular data",
+    "Image and video data",
+    "Text data"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Image and video data.",
+   "ref": "Scribd set 1, Q28",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S022",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "A robust AI application architecture should be:",
+   "options": [
+    "Scalable",
+    "Secure",
+    "Highly available",
+    "Dependent on manual intervention"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Scalable, secure, and highly available.",
+   "ref": "Scribd set 2, Q22",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S023",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "A well-architected AI solution should be:",
+   "options": [
+    "Cost-optimized",
+    "Reliable",
+    "Operationally excellent",
+    "Monolithic and difficult to update"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Cost-optimized, reliable, and operationally excellent.",
+   "ref": "Scribd set 2, Q30",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S024",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "In a CI/CD pipeline, what would the \"CI\" (Continuous Integration) phase involve for an AI project?",
+   "options": [
+    "Merging code from multiple developers",
+    "Running automated tests on the code and data",
+    "Deploying a new model to production",
+    "Training a model with new data"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Merge code and run automated code/data tests. Deployment belongs to CD; model training may be a later pipeline stage.",
+   "ref": "Scribd set 1, Q29",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S025",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "In a deep neural network, what are the roles of the input and output layers?",
+   "options": [
+    "The input layer accepts the raw data.",
+    "The output layer provides the final prediction.",
+    "The input layer performs complex calculations.",
+    "The output layer connects to the first hidden layer."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Input receives data; output produces the final prediction.",
+   "ref": "Scribd set 1, Q23",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S026",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "In an MLOps pipeline, which services could be used for continuous integration and delivery?",
+   "options": [
+    "OBS for data and model storage",
+    "ModelArts for automated training and deployment jobs",
+    "FunctionGraph to trigger the pipeline",
+    "VPC for network isolation"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "OBS storage, ModelArts training/deployment, and FunctionGraph triggers. VPC provides networking/isolation, not CI/CD itself.",
+   "ref": "Scribd set 1, Q14",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S027",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "In the context of MLOps, which of the following are methods to ensure \"reproducibility\"?",
+   "options": [
+    "Versioning datasets",
+    "Versioning model code and configurations",
+    "Documenting the training environment and dependencies",
+    "Manually creating new training jobs each time"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Version datasets, code/configuration, and environment/dependencies.",
+   "ref": "Scribd set 2, Q23",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S028",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "The Huawei Cloud service that helps with \"continuous integration\" and \"continuous delivery\" for code is:",
+   "options": [
+    "DevCloud",
+    "OBS",
+    "ModelArts",
+    "FunctionGraph"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "DevCloud/CodeArts. Huawei's CodeArts services provide code lifecycle and CI/CD pipeline capabilities.",
+   "ref": "Scribd set 2, Q18",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S029",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "What are some benefits of using a requests library in Python for API calls?",
+   "options": [
+    "It simplifies the process of sending HTTP requests.",
+    "It can automatically handle authentication.",
+    "It makes it easier to handle different response formats.",
+    "It is faster than using NumPy for numerical operations."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Simplifies HTTP requests and response handling. Authentication must be configured/provided; requests does not automatically authenticate every API. (Answer keys disagree. Other view, doc-checked reviewer: \"It simplifies the process of sending HTTP requests.\" + \"It can automatically handle authentication.\" + \"It makes it easier to handle different response formats.\".)",
+   "ref": "Scribd set 2, Q20",
+   "note": "",
+   "outside_outline": true,
+   "disputed": true
+  },
+  {
+   "id": "S030",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "What are some common challenges that can be addressed by MLOps?",
+   "options": [
+    "Model drift",
+    "Manual and error-prone deployments",
+    "Lack of collaboration between data science and engineering teams",
+    "Insufficient computing power for training"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Drift, deployment errors, and collaboration gaps. Compute shortage is an infrastructure-capacity issue.",
+   "ref": "Scribd set 1, Q16",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S031",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "What are some common use cases for a serverless function like FunctionGraph?",
+   "options": [
+    "Resizing an image after it's uploaded to OBS",
+    "Triggering a model retraining pipeline",
+    "Handling a spike in web traffic to an API endpoint",
+    "Hosting a long-running database service"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Event-driven image processing, triggering retraining, and handling variable API traffic. Not a long-running database host.",
+   "ref": "Scribd set 2, Q14",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S032",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "What are some of the advantages of using a hosted notebook environment like ModelArts Notebooks?",
+   "options": [
+    "Pre-installed deep learning frameworks",
+    "Automatic resource scaling (CPU/GPU)",
+    "Direct access to cloud storage services (like OBS)",
+    "You do not need a Huawei Cloud account to use them."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Pre-installed frameworks and access to cloud storage such as OBS. Resource scaling is not necessarily automatic. Question Type Answer",
+   "ref": "Scribd set 1, Q20",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S033",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "What are some of the components involved in a model's \"testing and evaluation\" phase?",
+   "options": [
+    "A separate test dataset",
+    "A confusion matrix to analyze results",
+    "Performance metrics like accuracy and latency",
+    "The final production deployment"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Separate test data, confusion-matrix analysis, and performance metrics.",
+   "ref": "Scribd set 2, Q16",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S034",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "What are some of the key capabilities of Huawei's ModelArts platform?",
+   "options": [
+    "Providing a managed environment for Jupyter notebooks",
+    "Supporting popular deep learning frameworks like TensorFlow and PyTorch",
+    "Offering a tool for automated machine learning (AutoML)",
+    "Providing infrastructure for building a website"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Managed notebooks; framework support; AutoML. Website hosting is not a ModelArts core capability.",
+   "ref": "Scribd set 1, Q12",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S035",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "What are some of the key features of Huawei Cloud's IAM service?",
+   "options": [
+    "Creating users and user groups",
+    "Assigning fine-grained permissions to users",
+    "Enabling multi-factor authentication (MFA)",
+    "Deploying a machine learning model"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Create users/groups, assign fine-grained permissions, and support MFA.",
+   "ref": "Scribd set 2, Q12",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S036",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "What are some of the steps involved in \"error analysis\" for a machine learning model?",
+   "options": [
+    "Identifying false positives and false negatives",
+    "Examining the data points that the model misclassified",
+    "Adjusting the model's hyper-parameters",
+    "Gathering new data to improve the model"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Error analysis means inspecting FP/FN and misclassified examples. Hyper-parameter tuning and gathering data are remedies that come after it, though a loose key might include them. (Answer keys disagree. Other view, shared Scribd answer key: \"Identifying false positives and false negatives\" + \"Examining the data points that the model misclassified\" + \"Gathering new data to improve the model\".)",
+   "ref": "Scribd set 1, Q18",
+   "note": "",
+   "outside_outline": false,
+   "disputed": true
+  },
+  {
+   "id": "S037",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "What does an \"end-to-end\" AI application lifecycle refer to?",
+   "options": [
+    "The full process from data collection to model monitoring",
+    "The process of training a model only",
+    "The process of deploying a model to a production environment",
+    "The cycle of a user interacting with the application"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "The full lifecycle from data collection/preparation through deployment and monitoring.",
+   "ref": "Scribd set 2, Q26",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S038",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "What does an \"end-to-end\" AI pipeline typically include?",
+   "options": [
+    "Data ingestion",
+    "Model training",
+    "Deployment",
+    "Monitoring"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Ingestion, training, deployment, and monitoring.",
+   "ref": "Scribd set 1, Q26",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S039",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "What is the purpose of a \"test set\" in machine learning?",
+   "options": [
+    "To train the model on a small portion of the data",
+    "To evaluate the model's performance on data it has never seen",
+    "To tune the model's hyper-parameters",
+    "To clean and pre-process the data before training"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Evaluate on data the model has not seen. Question Type Answer",
+   "ref": "Scribd set 2, Q28",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S040",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "What is the purpose of an \"API Gateway\" in a serverless architecture?",
+   "options": [
+    "To store data in a highly scalable way",
+    "To provide a single, managed entry point for API requests",
+    "To execute serverless functions",
+    "To monitor the performance of an application"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "A managed entry point for API requests.",
+   "ref": "Scribd set 1, Q30",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S041",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "When performing a requirement analysis, what would you consider when determining if a project is suitable for an AI solution?",
+   "options": [
+    "The availability of sufficient, high-quality data.",
+    "The presence of a clear problem that can be solved with a pattern-finding algorithm.",
+    "The business value of the solution.",
+    "The price of the AI service."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "AI suitability depends on data, a pattern-learnable problem and business value. Service price is a procurement detail, not a suitability criterion. (Answer keys disagree. Other view, shared Scribd answer key: \"The availability of sufficient, high-quality data.\" + \"The presence of a clear problem that can be solved with a pattern-finding algorithm.\" + \"The business value of the solution.\" + \"The price of the AI service.\".)",
+   "ref": "Scribd set 1, Q24",
+   "note": "",
+   "outside_outline": false,
+   "disputed": true
+  },
+  {
+   "id": "S042",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "When using a Huawei Cloud API, what are some potential errors that you might encounter?",
+   "options": [
+    "Authentication failure (wrong AK/SK)",
+    "Rate limit exceeded",
+    "Incorrect input format",
+    "Disk space issues on your local machine"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Authentication failure, rate limiting, and invalid input. Local disk space is not a typical remote API response error.",
+   "ref": "Scribd set 2, Q29",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S043",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are aspects of the \"Model Training Lifecycle\" on ModelArts?",
+   "options": [
+    "Creating a dataset from OBS",
+    "Configuring training parameters (e.g., learning rate)",
+    "Submitting a training job to the cloud",
+    "Registering a domain name for the AI application"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Create/import data from OBS, configure training parameters, and submit a cloud training job.",
+   "ref": "Scribd set 1, Q27",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S044",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are benefits of using a private network (VPC) for your AI applications?",
+   "options": [
+    "Network isolation and security",
+    "Control over IP address ranges and subnets",
+    "Ability to host a public website",
+    "Direct access to all other users' cloud resources"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Network isolation/security and control over IP ranges/subnets.",
+   "ref": "Scribd set 2, Q11",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S045",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are benefits of using an MLOps approach for AI development?",
+   "options": [
+    "Faster deployment of new models",
+    "Automated retraining of models",
+    "Improved collaboration between teams",
+    "Eliminating the need for data preparation"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Faster deployment; automated retraining; better team collaboration.",
+   "ref": "Scribd set 1, Q13",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S046",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are common use cases for Huawei's HiLens service?",
+   "options": [
+    "Retail store analytics (e.g., customer traffic)",
+    "Smart city surveillance",
+    "Logistics and inventory management",
+    "Hosting a static website"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Retail analytics, smart-city surveillance, and logistics/inventory scenarios.",
+   "ref": "Scribd set 1, Q15",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S047",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are considered best practices for model testing and evaluation?",
+   "options": [
+    "Using a separate test set that the model has never seen before",
+    "Analyzing misclassifications using a confusion matrix",
+    "Re-training the model on the test set to improve accuracy",
+    "Benchmarking the model's latency for production readiness"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Use an unseen test set, inspect a confusion matrix, and benchmark latency. Do not train on the test set.",
+   "ref": "Scribd set 1, Q25",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S048",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are considered types of model deployment?",
+   "options": [
+    "Real-time inference",
+    "Batch inference",
+    "On-device (edge) inference",
+    "Serverless inference"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Real-time, batch, edge/on-device, and serverless inference are all deployment patterns.",
+   "ref": "Scribd set 1, Q21",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S049",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are examples of how pandas is used in a typical AI project workflow?",
+   "options": [
+    "Loading raw data from a CSV file",
+    "Cleaning and pre-processing data",
+    "Visualizing data using built-in plotting functions",
+    "Training a deep learning model directly"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Load CSV data, clean/pre-process, and use plotting functions. pandas does not directly train deep-learning models.",
+   "ref": "Scribd set 2, Q19",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S050",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are examples of security best practices in Huawei Cloud?",
+   "options": [
+    "Using IAM roles with the principle of least privilege",
+    "Storing all credentials directly in code",
+    "Enabling Cloud Eye for monitoring",
+    "Using security groups to control network access"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Least-privilege IAM, Cloud Eye monitoring, and security-group rules. Never hard-code credentials.",
+   "ref": "Scribd set 2, Q13",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S051",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are important for securing your Huawei Cloud account?",
+   "options": [
+    "Using a strong password",
+    "Enabling Multi-Factor Authentication (MFA)",
+    "Not sharing your Access Key/Secret Key",
+    "Publishing your access keys in a public repository"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Strong password, MFA, and keeping AK/SK private.",
+   "ref": "Scribd set 2, Q27",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S052",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are key considerations when designing an AI application architecture?",
+   "options": [
+    "Latency requirements",
+    "Data security and privacy",
+    "Scalability and cost",
+    "The color scheme of the user interface"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Latency, security/privacy, and scalability/cost.",
+   "ref": "Scribd set 2, Q17",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S053",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are key features of the Huawei HiLens SDK?",
+   "options": [
+    "Building and packaging a simple AI model",
+    "Deploying the model to a HiLens device",
+    "Running a full-scale deep learning training job",
+    "Monitoring the status of the edge device"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Develop/package AI skills, deploy to HiLens devices, and monitor device/skill status through the HiLens toolchain/management environment. Full-scale model training is not an SDK function.",
+   "ref": "Scribd set 2, Q25",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S054",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are key metrics used to evaluate a classification model's performance?",
+   "options": [
+    "Accuracy",
+    "Latency",
+    "Precision",
+    "Recall"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Accuracy, precision, and recall. Latency is an operational/performance metric, not a classification-quality metric.",
+   "ref": "Scribd set 1, Q17",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S055",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are key steps in a basic MLOps CI/CD pipeline?",
+   "options": [
+    "A new training dataset is uploaded to OBS.",
+    "The pipeline is manually triggered by a user.",
+    "A new model is trained and evaluated.",
+    "The updated model is automatically deployed to a production endpoint."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Dataset arrival, model training/evaluation, and automated deployment. Manual triggering is not required in an automated pipeline.",
+   "ref": "Scribd set 2, Q15",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S056",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are responsibilities of an MLOps engineer?",
+   "options": [
+    "Designing the model architecture",
+    "Building and maintaining automated pipelines",
+    "Monitoring model performance in production",
+    "Identifying and addressing model drift"
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Build/maintain pipelines, monitor production performance, and detect/address drift. Model architecture design is not a universal MLOps engineer responsibility.",
+   "ref": "Scribd set 2, Q21",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S057",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are true statements about the pandas library?",
+   "options": [
+    "It is built on top of NumPy.",
+    "Its primary data structure is the DataFrame.",
+    "It is optimized for numerical operations on large arrays.",
+    "It can read and write various file formats like CSV and Excel."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "pandas is built on NumPy, uses DataFrames, and reads/writes formats such as CSV/Excel. Large-array numerical optimization is primarily NumPy.",
+   "ref": "Scribd set 1, Q22",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S058",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are types of access keys used for API authentication on Huawei Cloud?",
+   "options": [
+    "Access Key ID",
+    "Secret Access Key",
+    "API Key",
+    "Personal Access Token"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Huawei Cloud access keys are an AK (Access Key ID) and SK (Secret Access Key) pair used to sign API requests. (Answer keys disagree. Other view, shared Scribd answer key: \"Access Key ID\" + \"Secret Access Key\" + \"API Key\".)",
+   "ref": "Scribd set 2, Q24",
+   "note": "",
+   "outside_outline": false,
+   "disputed": true
+  },
+  {
+   "id": "S059",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following services are part of the Huawei Cloud EI (Enterprise Intelligence) portfolio?",
+   "options": [
+    "OCR (Optical Character Recognition)",
+    "NLP (Natural Language Processing)",
+    "Computer Vision",
+    "Cloud Backup and Recovery (CBR)"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "OCR, NLP, and Computer Vision.",
+   "ref": "Scribd set 1, Q19",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S060",
+   "source": "scribd",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following statements about Recurrent Neural Networks (RNNs) are true?",
+   "options": [
+    "They are designed to handle sequential data.",
+    "They have a \"memory\" that allows them to use information from previous steps.",
+    "They are the best choice for image classification.",
+    "They use convolutions to extract features."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Sequential data; retains information from earlier time steps.",
+   "ref": "Scribd set 1, Q11",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S061",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "A confusion matrix can help you identify false positives and false negatives in a classification task.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "A confusion matrix shows the TP/TN/FP/FN counts.",
+   "ref": "Scribd set 1, Q58",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S062",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "A confusion matrix is a good tool for evaluating the performance of a regression model.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "a confusion matrix is for classification, not regression evaluation. Question Type Answer",
+   "ref": "Scribd set 2, Q52",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S063",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "A non-functional requirement is just as important as a functional requirement for a successful AI project.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "Latency, security and scalability requirements are critical to an AI project succeeding.",
+   "ref": "Scribd set 1, Q52",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S064",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "A serverless function like FunctionGraph is ideal for long-running, CPUintensive tasks.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "FunctionGraph is designed for event-driven functions, not long-running CPU-intensive workloads.",
+   "ref": "Scribd set 2, Q57",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S065",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "A single perceptron can learn to solve complex, non-linear classification problems.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "a single-layer perceptron cannot solve general non-linearly separable problems.",
+   "ref": "Scribd set 1, Q59",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S066",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "A well-architected AI solution should prioritize performance over security.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "security is a core design requirement alongside performance.",
+   "ref": "Scribd set 2, Q58",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S067",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "All Huawei Cloud APIs can be accessed using a RESTful API call.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "Huawei Cloud's open APIs are REST/HTTPS APIs. The absolute word 'All' adds slight doubt. (Answer keys disagree. Other view, shared Scribd answer key: False.)",
+   "ref": "Scribd set 2, Q55",
+   "note": "",
+   "outside_outline": false,
+   "disputed": true
+  },
+  {
+   "id": "S068",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "Huawei's Cloud Eye service can be configured to trigger alarms when an AI model's CPU utilization exceeds a certain threshold.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "Cloud Eye can monitor CPU utilization and trigger configured alarms.",
+   "ref": "Scribd set 1, Q60",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S069",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "In an MLOps pipeline, model retraining should be triggered manually.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "retraining can and often should be triggered automatically by monitored conditions or pipeline events.",
+   "ref": "Scribd set 2, Q56",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S070",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "In the context of MLOps, CI/CD stands for \"Continuous Integration/Continuous Deployment.\"",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "commonly expanded as Continuous Integration/Continuous Deployment (sometimes Continuous Delivery).",
+   "ref": "Scribd set 1, Q56",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S071",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "Model drift can be detected by monitoring the performance metrics of a model in production.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "Falling production metrics are a main signal of drift.",
+   "ref": "Scribd set 1, Q54",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S072",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "Model drift occurs when the data distribution in production changes, causing the model to perform worse.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "production data/distribution changes can reduce model performance.",
+   "ref": "Scribd set 2, Q54",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S073",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "ModelArts provides a managed CI/CD pipeline for automating the AI model lifecycle.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "ModelArts provides ML lifecycle tools/pipelines; Huawei CodeArts is the dedicated general CI/CD service. Do not confuse ML pipeline orchestration with a managed software CI/CD service. (Answer keys disagree. Other view, doc-checked reviewer: True.)",
+   "ref": "Scribd set 2, Q53",
+   "note": "",
+   "outside_outline": true,
+   "disputed": true
+  },
+  {
+   "id": "S074",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "ModelArts supports both TensorFlow and PyTorch frameworks for model training.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "ModelArts training supports TensorFlow, PyTorch and MindSpore.",
+   "ref": "Scribd set 1, Q53",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S075",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "The Huawei HiLens service is an example of a serverless AI solution.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "HiLens is an edge AI development/deployment service, not a serverless compute service.",
+   "ref": "Scribd set 2, Q59",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S076",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "The Huawei HiLens service requires all data to be sent to the cloud for inference.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "HiLens supports edge/on-device inference; not all data must be sent to the cloud.",
+   "ref": "Scribd set 1, Q55",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S077",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "The IAM service helps you manage your budget and billing on Huawei Cloud.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "IAM manages identities, permissions, and access, not budgets/billing.",
+   "ref": "Scribd set 2, Q60",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S078",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "The primary function of a CNN is to process sequential data like text.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "CNNs are primarily associated with spatial data such as images, not sequential text as their primary purpose.",
+   "ref": "Scribd set 1, Q51",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "S079",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "The principle of least privilege dictates that users should have maximum access to all resources.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "least privilege means minimum necessary access, not maximum access.",
+   "ref": "Scribd set 2, Q51",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  },
+  {
+   "id": "S080",
+   "source": "scribd",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "The requests library in Python is primarily used for machine learning.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "requests is an HTTP client library, not primarily a machine-learning library.",
+   "ref": "Scribd set 1, Q57",
+   "note": "",
+   "outside_outline": true,
+   "disputed": false
+  }
+ ]
 }

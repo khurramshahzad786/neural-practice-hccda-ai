@@ -1,0 +1,33 @@
+/* Dark theme: appended after style.css when the student turns on "🌙 Dark". */
+:root{
+  --np-bg:#060a14; --np-bg-top:#0a1430; --np-card:#0f1729; --np-soft:#1a2540;
+  --np-ink:#e6edf8; --np-ink2:#b8c5da; --np-muted:#8496b3; --np-line:#22314f;
+  --np-brand:#3b82f6; --np-brand2:#22d3ee; --np-hover-bg:#14213d;
+  --np-sel-bg:#132a55; --np-sel-ink:#9cc3ff;
+  --np-ok:#22c55e; --np-ok-bg:#0c2a1a; --np-ok-line:#166534; --np-ok-ink:#86efac;
+  --np-bad:#f87171; --np-bad-bg:#2d1114; --np-bad-line:#7f1d1d; --np-bad-ink:#fca5a5;
+  --np-warn-bg:#2d1d0b; --np-warn-ink:#fdba74; --np-track:#22314f;
+}
+.np-chip.multi{background:#0c2e45;color:#7dd3fc}.np-chip.tf{background:#33260a;color:#fcd34d}
+.np-badge.unofficial{border-color:#7c2d12}
+.np-q,.np-score{box-shadow:none}
+
+/* Streamlit native elements */
+.stApp, .stApp p, .stApp li, .stApp label, .stApp span, .stApp h1, .stApp h2, .stApp h3, .stApp h4,
+[data-testid="stMarkdownContainer"], [data-testid="stCaptionContainer"]{color:var(--np-ink)}
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p{color:var(--np-muted) !important}
+[data-testid="stExpander"] details{background:var(--np-card);border-color:var(--np-line)}
+[data-testid="stExpander"] summary{color:var(--np-ink)}
+[data-testid="stExpander"] summary:hover{color:var(--np-brand2)}
+[data-testid="stMetric"]{color:var(--np-ink)}
+[data-testid="stMetricLabel"] p{color:var(--np-muted) !important}
+[data-baseweb="select"] > div{background:var(--np-card) !important;border-color:var(--np-line) !important;color:var(--np-ink)}
+[data-baseweb="tag"]{background:var(--np-sel-bg) !important}
+[data-baseweb="popover"] ul, [data-baseweb="menu"]{background:var(--np-card) !important}
+[data-baseweb="popover"] li{color:var(--np-ink) !important}
+[data-testid="stButtonGroup"] button{background:var(--np-card);border-color:var(--np-line);color:var(--np-ink)}
+[data-testid="stButtonGroup"] button p{color:var(--np-ink)}
+[data-testid="stProgressBarTrack"]{background:var(--np-line) !important}
+[data-testid="stAlert"]{background:var(--np-ok-bg)}
+[data-testid="stToast"]{background:var(--np-card);color:var(--np-ink)}
+header[data-testid="stHeader"]{background:transparent}

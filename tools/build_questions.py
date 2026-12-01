@@ -1,17 +1,20 @@
-"""Merge per-screenshot transcriptions into a de-duplicated question bank.
+"""Merge per-source transcriptions into one de-duplicated, source-labelled question bank.
 
 Usage:
-    python tools/build_questions.py <dir with *.json transcription batches>
+    python tools/build_questions.py [transcriptions_dir]     (default: tools/transcriptions)
+
+Layout: one sub-folder per source key from tools/sources.json, each holding JSON arrays of
+records (one record per screenshot / parsed question).
 
 Writes (project root):
-    questions.json         - the bank the Streamlit app loads
-    QUESTIONS.md           - human-readable list of unique questions + answers
+    questions.json         - the bank the Streamlit app loads (with a sources list)
+    QUESTIONS.md           - human-readable list grouped by source
     tools/build_report.md  - duplicates, answer conflicts, unresolved items
 
-Duplicate detection: same type + (exact normalized stem and option set) OR
-(fuzzy stem >= STEM_RATIO, or one stem contains the other when cropped) with
-matching option sets. Option order is ignored. The correct answer is stored as
-option text and resolved by majority vote over every screenshot of the question.
+Duplicate detection (across all sources): same type + (exact or fuzzy stem) + matching option set,
+option order ignored. A question found in several sources belongs to the most trusted source
+(lowest "trust" number) and lists the others in "also_in". Its answer comes only from that source
+(majority vote over its screenshots); disagreeing answers from other sources are reported.
 """
 
 from __future__ import annotations
@@ -27,6 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 STEM_RATIO = 0.90
 OPT_RATIO = 0.88
 DEFAULT_POINTS = {"single": 3, "multi": 4, "tf": 3}
+TYPE_ORDER = {"single": 0, "multi": 1, "tf": 2}
 QUOTES = str.maketrans({"‘": "'", "’": "'", "“": '"', "”": '"', "–": "-", "—": "-"})
 
 
@@ -59,24 +63,25 @@ def stems_match(a: str, b: str, cropped: bool) -> bool:
     return cropped and len(shorter) >= 25 and shorter in longer
 
 
-def load_records(src: Path) -> list[dict]:
+def load_sources() -> dict[str, dict]:
+    data = json.loads((ROOT / "tools" / "sources.json").read_text(encoding="utf-8"))
+    return {s["key"]: s for s in data["sources"]}
+
+
+def load_records(src: Path, sources: dict[str, dict]) -> list[dict]:
     records = []
-    for path in sorted(src.glob("*.json")):
-        for rec in json.loads(path.read_text(encoding="utf-8")):
-            rec["_batch"] = path.stem
-            records.append(rec)
+    for key in sorted(sources, key=lambda k: sources[k]["trust"]):
+        for path in sorted((src / key).glob("*.json")):
+            for rec in json.loads(path.read_text(encoding="utf-8")):
+                rec["_source"] = key
+                records.append(rec)
     return records
 
 
 def tf_normalize(rec: dict) -> None:
     rec["options"] = ["True", "False"]
     ans = (rec.get("answer_letters") or "").strip().lower()
-    if ans in ("true", "a", "t"):
-        rec["answer_texts"] = ["True"]
-    elif ans in ("false", "b", "f"):
-        rec["answer_texts"] = ["False"]
-    else:
-        rec["answer_texts"] = []
+    rec["answer_texts"] = ["True"] if ans in ("true", "a", "t") else ["False"] if ans in ("false", "b", "f") else []
 
 
 def answer_key(rec: dict) -> frozenset[str] | None:
@@ -86,8 +91,13 @@ def answer_key(rec: dict) -> frozenset[str] | None:
     return frozenset(norm(t) for t in texts)
 
 
+def same_answer(a: frozenset[str], b: frozenset[str]) -> bool:
+    """Equal answer sets, tolerating small wording differences between sources."""
+    return a == b or options_match(sorted(a), sorted(b))
+
+
 def group_records(records: list[dict]) -> list[list[dict]]:
-    groups: list[dict] = []  # {"type", "stem", "opts", "members"}
+    groups: list[dict] = []
     for rec in records:
         if rec.get("type") not in ("single", "multi", "tf") or not rec.get("stem"):
             continue
@@ -98,9 +108,7 @@ def group_records(records: list[dict]) -> list[list[dict]]:
         cropped = bool({"cropped_stem", "cropped_options"} & set(rec.get("flags", [])))
         target = None
         for g in groups:
-            if g["type"] != rec["type"]:
-                continue
-            if stems_match(stem, g["stem"], cropped or g["cropped"]) and (
+            if g["type"] == rec["type"] and stems_match(stem, g["stem"], cropped or g["cropped"]) and (
                 rec["type"] == "tf" or options_match(opts, g["opts"])
             ):
                 target = g
@@ -109,7 +117,6 @@ def group_records(records: list[dict]) -> list[list[dict]]:
             groups.append({"type": rec["type"], "stem": stem, "opts": opts, "cropped": cropped, "members": [rec]})
         else:
             target["members"].append(rec)
-            # prefer the longest, uncropped stem as the group's reference
             if len(stem) > len(target["stem"]) and not cropped:
                 target["stem"], target["opts"], target["cropped"] = stem, opts, False
     return [g["members"] for g in groups]
@@ -118,12 +125,7 @@ def group_records(records: list[dict]) -> list[list[dict]]:
 def pick_representative(members: list[dict], winner: frozenset[str]) -> dict:
     def quality(r: dict) -> tuple:
         flags = set(r.get("flags", []))
-        return (
-            answer_key(r) == winner,
-            "cropped_stem" not in flags,
-            "cropped_options" not in flags,
-            len(r["stem"]),
-        )
+        return (answer_key(r) == winner, "cropped_stem" not in flags, "cropped_options" not in flags, len(r["stem"]))
 
     return max(members, key=quality)
 
@@ -139,112 +141,146 @@ def resolve_answer(options: list[str], winner: frozenset[str]) -> list[int] | No
     return sorted(set(idx)) if len(set(idx)) == len(winner) else None
 
 
-def main() -> int:
-    if len(sys.argv) != 2:
-        print(__doc__)
-        return 2
-    records = load_records(Path(sys.argv[1]))
+def build(records: list[dict], sources: dict[str, dict]):
+    bank, conflicts, cross, unresolved = [], [], [], []
     groups = group_records(records)
-
-    bank, conflicts, unresolved = [], [], []
     for members in groups:
-        votes = Counter(k for k in (answer_key(r) for r in members) if k is not None)
+        answered = [r for r in members if answer_key(r) is not None]
         files = [r["file"] for r in members]
-        if not votes:
-            unresolved.append((members[0], files, "no screenshot shows the answer"))
+        if not answered:
+            unresolved.append((members[0], files, "no source shows the answer"))
             continue
-        ranked = votes.most_common()
-        winner = ranked[0][0]
-        if len(ranked) > 1:
-            conflicts.append((members[0], files, ranked))
-        rep = pick_representative(members, winner)
+        primary = min(answered, key=lambda r: sources[r["_source"]]["trust"])["_source"]
+        prim = [r for r in members if r["_source"] == primary]
+        votes = Counter(k for k in (answer_key(r) for r in prim) if k is not None).most_common()
+        winner = votes[0][0]
+        if len(votes) > 1:
+            conflicts.append((prim[0], [r["file"] for r in prim], votes))
+        for r in answered:
+            if r["_source"] != primary and not same_answer(answer_key(r), winner):
+                cross.append((r, primary, winner))
+        rep = pick_representative(prim, winner)
         answer = resolve_answer(rep["options"], winner)
-        if answer is None:
-            unresolved.append((rep, files, "answer text does not match the options"))
+        if answer is None or (rep["type"] == "single" and len(answer) != 1):
+            unresolved.append((rep, files, "answer does not map to exactly the right options"))
             continue
-        if rep["type"] == "single" and len(answer) != 1:
-            unresolved.append((rep, files, f"single-answer question with {len(answer)} answers"))
-            continue
-        flags = set().union(*(set(r.get("flags", [])) for r in members))
-        seen_points = Counter(r["points"] for r in members if isinstance(r.get("points"), int))
+        flags = set().union(*(set(r.get("flags", [])) for r in prim))
+        pts = Counter(r["points"] for r in prim if isinstance(r.get("points"), int))
+        explanation = next((r.get("explanation", "").strip() for r in prim if r.get("explanation")), "")
         bank.append({
-            "points": seen_points.most_common(1)[0][0] if seen_points else DEFAULT_POINTS[rep["type"]],
+            "source": primary,
+            "also_in": sorted({r["_source"] for r in members} - {primary}, key=lambda k: sources[k]["trust"]),
             "type": rep["type"],
+            "points": pts.most_common(1)[0][0] if pts else DEFAULT_POINTS[rep["type"]],
             "question": rep["stem"].strip(),
             "options": [o.strip() for o in rep["options"]],
             "answer": answer,
             "shuffle": rep["type"] != "tf" and "option_refs_other_options" not in flags,
+            "explanation": explanation,
+            "ref": (rep.get("ref") or "").strip(),
             "note": (rep.get("figure_note") or "").strip(),
+            "outside_outline": "outside_outline" in flags,
+            "disputed": "disputed" in flags,
             "seen": len(members),
-            "sources": sorted(set(files)),
-            "contested": len(ranked) > 1,
+            "sources_files": sorted(set(files)),
         })
+    return groups, bank, conflicts, cross, unresolved
 
-    order = {"single": 0, "multi": 1, "tf": 2}
-    bank.sort(key=lambda q: (order[q["type"]], q["question"].lower()))
-    for i, q in enumerate(bank, 1):
-        q["id"] = f"Q{i:03d}"
 
-    public = [{k: q[k] for k in ("id", "type", "points", "question", "options", "answer", "shuffle", "note")}
-              for q in bank]
-    counts = Counter(q["type"] for q in bank)
+def main() -> int:
+    src = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "tools" / "transcriptions"
+    sources = load_sources()
+    records = load_records(src, sources)
+    groups, bank, conflicts, cross, unresolved = build(records, sources)
+
+    bank.sort(key=lambda q: (sources[q["source"]]["trust"], TYPE_ORDER[q["type"]], q["question"].lower()))
+    prefix = {key: key[0].upper() for key in sources}
+    counters: Counter = Counter()
+    for q in bank:
+        counters[q["source"]] += 1
+        q["id"] = f"{prefix[q['source']]}{counters[q['source']]:03d}"
+
+    fields = ("id", "source", "also_in", "type", "points", "question", "options", "answer", "shuffle",
+              "explanation", "ref", "note", "outside_outline", "disputed")
+    public = [{k: q[k] for k in fields} for q in bank]
+    source_list = [
+        {k: s[k] for k in ("key", "name", "description", "answers")}
+        | {"count": counters[s["key"]], "also_count": sum(s["key"] in q["also_in"] for q in bank)}
+        for s in sorted(sources.values(), key=lambda s: s["trust"])
+    ]
     (ROOT / "questions.json").write_text(
-        json.dumps({"exam": "HCCDA-AI", "count": len(public), "by_type": dict(counts), "questions": public},
-                   ensure_ascii=False, indent=2),
+        json.dumps({"exam": "HCCDA-AI", "count": len(public), "sources": source_list, "questions": public},
+                   ensure_ascii=False, indent=1),
         encoding="utf-8",
     )
-    write_markdown(bank, counts)
-    write_report(records, groups, bank, conflicts, unresolved)
-    print(f"records={len(records)} groups={len(groups)} unique={len(bank)} by_type={dict(counts)} "
-          f"conflicts={len(conflicts)} unresolved={len(unresolved)}")
+    write_markdown(bank, sources, source_list)
+    write_report(records, groups, bank, conflicts, cross, unresolved, sources)
+    print(f"records={len(records)} groups={len(groups)} unique={len(bank)} "
+          f"by_source={dict(counters)} by_type={dict(Counter(q['type'] for q in bank))} "
+          f"conflicts={len(conflicts)} cross_source_conflicts={len(cross)} unresolved={len(unresolved)}")
     return 0
 
 
-def write_markdown(bank: list[dict], counts: Counter) -> None:
-    title = {"single": "Single-Answer Questions", "multi": "Multiple-Answer Questions", "tf": "True or False"}
-    lines = ["# HCCDA-AI Unique Question Bank", "",
-             f"{len(bank)} unique questions: {counts['single']} single-answer, {counts['multi']} multiple-answer, "
-             f"{counts['tf']} true/false. Answers are taken from the official answer shown on the exam review screens.",
-             ""]
-    current = None
-    for q in bank:
-        if q["type"] != current:
-            current = q["type"]
-            lines += [f"## {title[current]}", ""]
-        lines.append(f"**{q['id']}.** {q['question']}")
-        lines.append("")
-        if q["type"] == "tf":
-            lines.append(f"**Answer:** {q['options'][q['answer'][0]]}")
-        else:
-            for i, opt in enumerate(q["options"]):
-                mark = " ✅" if i in q["answer"] else ""
-                lines.append(f"- {'ABCDEFGH'[i]}. {opt}{mark}")
+def write_markdown(bank: list[dict], sources: dict, source_list: list[dict]) -> None:
+    title = {"single": "Single answer", "multi": "Multiple answer", "tf": "True or False"}
+    lines = ["# HCCDA-AI Practice Portal: Question Bank", "",
+             f"{len(bank)} unique questions from {sum(1 for s in source_list if s['count'])} sources. "
+             "Each section names where its questions come from and how the answers were obtained.", ""]
+    for s in source_list:
+        qs = [q for q in bank if q["source"] == s["key"]]
+        if not qs:
+            continue
+        lines += [f"## {s['name']} ({len(qs)} questions)", "", f"*{s['description']}*  ",
+                  f"**Answers:** {s['answers']}", ""]
+        current = None
+        for q in qs:
+            if q["type"] != current:
+                current = q["type"]
+                lines += [f"### {title[current]}", ""]
+            badges = []
+            if q["also_in"]:
+                badges.append("also in: " + ", ".join(sources[k]["name"] for k in q["also_in"]))
+            if q["outside_outline"]:
+                badges.append("outside exam outline")
+            if q["disputed"]:
+                badges.append("answer keys disagree")
+            lines.append(f"**{q['id']}.** {q['question']}" + (f"  _({'; '.join(badges)})_" if badges else ""))
             lines.append("")
-            lines.append(f"**Answer:** {''.join('ABCDEFGH'[i] for i in q['answer'])}")
-        lines.append("")
+            if q["type"] == "tf":
+                lines.append(f"**Answer:** {q['options'][q['answer'][0]]}")
+            else:
+                for i, opt in enumerate(q["options"]):
+                    lines.append(f"- {'ABCDEFGH'[i]}. {opt}{' ✅' if i in q['answer'] else ''}")
+                lines += ["", f"**Answer:** {''.join('ABCDEFGH'[i] for i in q['answer'])}"]
+            if q["explanation"]:
+                lines += ["", f"> {q['explanation']}"]
+            lines.append("")
     (ROOT / "QUESTIONS.md").write_text("\n".join(lines), encoding="utf-8")
 
 
-def write_report(records, groups, bank, conflicts, unresolved) -> None:
+def write_report(records, groups, bank, conflicts, cross, unresolved, sources) -> None:
+    per_source = Counter(r["_source"] for r in records)
     lines = ["# Build report", "",
-             f"- Screenshots transcribed: {len(records)}",
-             f"- Question groups (after de-duplication): {len(groups)}",
+             "- Records per source: " + ", ".join(f"{sources[k]['name']} {n}" for k, n in per_source.items()),
+             f"- Question groups after de-duplication: {len(groups)}",
              f"- Unique questions in bank: {len(bank)}",
-             f"- Answer conflicts (resolved by majority vote): {len(conflicts)}",
-             f"- Unresolved (excluded from bank): {len(unresolved)}",
-             f"- Non-question / unknown screenshots: "
-             f"{sum(1 for r in records if r.get('type') not in ('single', 'multi', 'tf'))}", ""]
-    lines += ["## Answer conflicts", ""]
-    for rec, files, ranked in conflicts:
-        votes = "; ".join(f"{sorted(k)} x{n}" for k, n in ranked)
-        lines.append(f"- {rec['stem'][:120]}\n  - votes: {votes}\n  - files: {', '.join(files)}")
+             f"- Answer conflicts inside a source (majority vote used): {len(conflicts)}",
+             f"- Cross-source disagreements (most trusted source used): {len(cross)}",
+             f"- Unresolved (excluded): {len(unresolved)}",
+             f"- Non-question screenshots: {sum(1 for r in records if r.get('type') not in ('single', 'multi', 'tf'))}",
+             "", "## Cross-source disagreements", ""]
+    for r, primary, winner in cross:
+        lines.append(f"- {r['stem'][:110]}\n  - {sources[primary]['name']} (used): {sorted(winner)}\n"
+                     f"  - {sources[r['_source']]['name']} ({r['file']}): {r['answer_texts']}")
+    lines += ["", "## Answer conflicts inside a source", ""]
+    for rec, files, votes in conflicts:
+        lines.append(f"- {rec['stem'][:110]}\n  - votes: " + "; ".join(f"{sorted(k)} x{n}" for k, n in votes))
     lines += ["", "## Unresolved", ""]
-    for rec, files, why in unresolved:
-        lines.append(f"- ({why}) {rec['stem'][:120]}\n  - files: {', '.join(files)}")
-    lines += ["", "## Unknown screenshots", ""]
-    lines += [f"- {r['file']}: {r.get('flags')}" for r in records if r.get("type") not in ("single", "multi", "tf")]
-    lines += ["", "## Questions seen in only one screenshot (verify these first)", ""]
-    lines += [f"- {q['id']} ({q['sources'][0]}): {q['question'][:100]}" for q in bank if q["seen"] == 1]
+    lines += [f"- ({why}) {rec['stem'][:110]} [{', '.join(files[:5])}]" for rec, files, why in unresolved]
+    lines += ["", "## Disputed answers (no official key; keys disagreed)", ""]
+    lines += [f"- {q['id']}: {q['question'][:100]}" for q in bank if q["disputed"]]
+    lines += ["", "## Non-question screenshots", ""]
+    lines += [f"- {r['file']}" for r in records if r.get("type") not in ("single", "multi", "tf")]
     (ROOT / "tools" / "build_report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 

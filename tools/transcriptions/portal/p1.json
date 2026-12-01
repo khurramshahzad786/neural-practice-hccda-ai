@@ -1,0 +1,1040 @@
+[
+ {
+  "file": "Screenshot_20261201_112913_568.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "A generative model gives a confident but incorrect answer. This is called:",
+  "options": [
+   "Hallucination",
+   "Drift",
+   "Overfitting",
+   "Augmentation"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Hallucination"
+  ],
+  "explanation": "Hallucination is confident but incorrect output from generative models.",
+  "ref": "Day 5: Quiz and Group Discussion: AI Trends and Huawei Strategy",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112917_386.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which approach hand-codes knowledge as logic and rules, making it transparent but brittle?",
+  "options": [
+   "Machine learning",
+   "Deep learning",
+   "Generative AI",
+   "Symbolic AI"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Symbolic AI"
+  ],
+  "explanation": "Symbolic AI (expert systems) relies on hand-written rules and is costly to maintain.",
+  "ref": "Day 1: What is AI? History, Types and Scope",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112921_486.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which NumPy function creates evenly spaced numbers between two values?",
+  "options": [
+   "np.zeros",
+   "np.reshape",
+   "np.dot",
+   "np.linspace"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "np.linspace"
+  ],
+  "explanation": "np.linspace generates evenly spaced values over an interval.",
+  "ref": "Day 7: NumPy Arrays: Creation, Operations, Broadcasting",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112925_274.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does the rule w ← w − η∇L do?",
+  "options": [
+   "Increases the loss",
+   "Updates weights to reduce the loss",
+   "Removes the bias",
+   "Adds layers"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Updates weights to reduce the loss"
+  ],
+  "explanation": "Gradient descent moves weights against the gradient, scaled by the learning rate.",
+  "ref": "Day 31: Neural Networks: Perceptrons, Activation Functions, Layers",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112929_427.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does auto-labeling do?",
+  "options": [
+   "Removes the need for ground truth",
+   "Speeds annotation using model-assisted labels with human verification",
+   "Deletes unlabelled data",
+   "Trains without data"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Speeds annotation using model-assisted labels with human verification"
+  ],
+  "explanation": "Auto-labeling is model-assisted labeling checked by humans.",
+  "ref": "Day 23: Model Training Lifecycle: Datasets, Labeling, Evaluation",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112933_551.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What caused the AI winters?",
+  "options": [
+   "Reduced funding after over-promised results failed to materialize",
+   "Too much cheap compute",
+   "A ban on AI research",
+   "A lack of programming languages"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Reduced funding after over-promised results failed to materialize"
+  ],
+  "explanation": "AI winters followed periods when over-promised results did not materialize, notably in the 1970s and late 1980s.",
+  "ref": "Day 1: What is AI? History, Types and Scope",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112943_549.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which Pandas structure is a two-dimensional labelled table?",
+  "options": [
+   "Series",
+   "DataFrame",
+   "ndarray",
+   "Tuple"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "DataFrame"
+  ],
+  "explanation": "Each DataFrame column is a Series.",
+  "ref": "Day 8: Pandas for Data Manipulation and Scikit-learn Basics",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112948_320.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which loss function is standard for classification?",
+  "options": [
+   "Mean pixel value",
+   "Euclidean distance to the origin",
+   "Learning rate decay",
+   "Cross-entropy"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Cross-entropy"
+  ],
+  "explanation": "L = -sum(y_i log y_hat_i).",
+  "ref": "Day 34: Building a CNN with TensorFlow for Image Classification",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112952_100.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "df.groupby('class').mean() follows which pattern?",
+  "options": [
+   "Split-apply-combine",
+   "Train-test split",
+   "One-hot encoding",
+   "Boolean masking"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Split-apply-combine"
+  ],
+  "explanation": "GroupBy splits rows by key, applies an aggregation and combines the results.",
+  "ref": "Day 8: Pandas for Data Manipulation and Scikit-learn Basics",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112955_686.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Why should you stop a ModelArts notebook instance when idle?",
+  "options": [
+   "It deletes datasets",
+   "It improves accuracy",
+   "Resources are billed while it runs",
+   "Python stops working"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Resources are billed while it runs"
+  ],
+  "explanation": "Notebook compute is charged while the instance is running, so stopping it saves cost.",
+  "ref": "Day 9: ModelArts Notebooks: Environment Setup, Code, Data Access",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_112956_032.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Why should you stop a ModelArts notebook instance when idle?",
+  "options": [
+   "It deletes datasets",
+   "It improves accuracy",
+   "Resources are billed while it runs",
+   "Python stops working"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Resources are billed while it runs"
+  ],
+  "explanation": "Notebook compute is charged while the instance is running, so stopping it saves cost.",
+  "ref": "Day 9: ModelArts Notebooks: Environment Setup, Code, Data Access",
+  "flags": [
+   "duplicate_of_previous"
+  ]
+ },
+ {
+  "file": "Screenshot_20261201_113002_028.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What are acceptance criteria?",
+  "options": [
+   "A list of bugs",
+   "The project budget",
+   "Conditions the system must meet for stakeholders to accept it",
+   "Model hyperparameters"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Conditions the system must meet for stakeholders to accept it"
+  ],
+  "explanation": "They define what must be true before stakeholders accept the delivered system.",
+  "ref": "Day 18: Drafting a Complete Requirement Specification",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113006_438.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does HTTP status 401 mean?",
+  "options": [
+   "Success",
+   "Rate limited",
+   "Server error",
+   "Unauthorized (authentication failed)"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Unauthorized (authentication failed)"
+  ],
+  "explanation": "401 means missing or invalid credentials. 403 is forbidden and 429 is rate limited.",
+  "ref": "Day 12: Authentication and API Calling Methods: REST and SDKs",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113011_183.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Early stopping halts training when:",
+  "options": [
+   "Training loss reaches zero",
+   "The epoch count is even",
+   "The learning rate doubles",
+   "Validation performance stops improving"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Validation performance stops improving"
+  ],
+  "explanation": "Early stopping prevents overfitting by ending training when validation stops improving.",
+  "ref": "Day 24: AutoML and Experiment Management in ModelArts",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113015_279.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which of these is a functional requirement?",
+  "options": [
+   "The system shall respond within 2 seconds",
+   "The system shall classify uploaded invoices",
+   "The system shall be available 99.9% of the time",
+   "The system shall encrypt stored data"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "The system shall classify uploaded invoices"
+  ],
+  "explanation": "Functional requirements describe what the system does.",
+  "ref": "Day 17: Functional and Non-Functional Requirements",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113019_396.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which Huawei component is the computing layer connecting AI frameworks to Ascend hardware?",
+  "options": [
+   "ModelArts",
+   "CANN",
+   "HiLens",
+   "OBS"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "CANN"
+  ],
+  "explanation": "CANN (Compute Architecture for Neural Networks) links frameworks to Ascend chips.",
+  "ref": "Day 3: Huawei's AI Strategy and Huawei Cloud EI",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113025_424.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which EI service converts text in scanned invoices into machine-readable text?",
+  "options": [
+   "ASR",
+   "TTS",
+   "OCR",
+   "Image tagging"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "OCR"
+  ],
+  "explanation": "OCR (Optical Character Recognition) extracts text from images and scans.",
+  "ref": "Day 11: EI Overview: Image, NLP, OCR and Speech Services",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113029_636.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which of these is a non-functional requirement?",
+  "options": [
+   "Classify uploaded invoices",
+   "The service must be available 99.9% of the time",
+   "Extract table cells",
+   "Return a JSON label"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "The service must be available 99.9% of the time"
+  ],
+  "explanation": "Availability is a quality attribute (how well), not a function (what).",
+  "ref": "Day 17: Functional and Non-Functional Requirements",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113029_995.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which of these is a non-functional requirement?",
+  "options": [
+   "Classify uploaded invoices",
+   "The service must be available 99.9% of the time",
+   "Extract table cells",
+   "Return a JSON label"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "The service must be available 99.9% of the time"
+  ],
+  "explanation": "Availability is a quality attribute (how well), not a function (what).",
+  "ref": "Day 17: Functional and Non-Functional Requirements",
+  "flags": [
+   "duplicate_of_previous"
+  ]
+ },
+ {
+  "file": "Screenshot_20261201_113033_355.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which metric is better than accuracy for imbalanced data?",
+  "options": [
+   "Epoch count",
+   "F1-score",
+   "Batch size",
+   "Learning rate"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "F1-score"
+  ],
+  "explanation": "Accuracy can mislead when classes are imbalanced.",
+  "ref": "Day 25: Practical: Fine-tune a Pre-trained Sentiment Model",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113037_148.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "In a hybrid edge-cloud architecture, what does the edge typically do?",
+  "options": [
+   "Train large models",
+   "Run real-time inference",
+   "Store all archives",
+   "Handle billing"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Run real-time inference"
+  ],
+  "explanation": "Edge handles low-latency inference; the cloud handles training, aggregation and analytics.",
+  "ref": "Day 19: Mapping Requirements to Huawei AI Tools",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113042_827.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which best describes ModelArts?",
+  "options": [
+   "A relational database",
+   "A video streaming service",
+   "A one-stop AI development platform covering the full lifecycle",
+   "A network firewall"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "A one-stop AI development platform covering the full lifecycle"
+  ],
+  "explanation": "ModelArts supports data preparation, training, evaluation, deployment and management.",
+  "ref": "Day 21: What is ModelArts: Features and UI Walkthrough",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113046_660.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which term was coined at the Dartmouth Conference in 1956?",
+  "options": [
+   "Machine Learning",
+   "Deep Learning",
+   "Artificial Intelligence",
+   "Neural Network"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Artificial Intelligence"
+  ],
+  "explanation": "The term 'Artificial Intelligence' was coined at the Dartmouth Conference in 1956.",
+  "ref": "Day 1: What is AI? History, Types and Scope",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113052_441.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does a convolution filter (kernel) do?",
+  "options": [
+   "Slides over the input to detect features such as edges",
+   "Deletes noisy labels",
+   "Shuffles the dataset",
+   "Computes cross-entropy"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Slides over the input to detect features such as edges"
+  ],
+  "explanation": "It is a small learnable matrix applied across the input.",
+  "ref": "Day 32: CNNs and RNNs Explained",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113052_779.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does a convolution filter (kernel) do?",
+  "options": [
+   "Slides over the input to detect features such as edges",
+   "Deletes noisy labels",
+   "Shuffles the dataset",
+   "Computes cross-entropy"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Slides over the input to detect features such as edges"
+  ],
+  "explanation": "It is a small learnable matrix applied across the input.",
+  "ref": "Day 32: CNNs and RNNs Explained",
+  "flags": [
+   "duplicate_of_previous"
+  ]
+ },
+ {
+  "file": "Screenshot_20261201_113056_622.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which formula gives Precision?",
+  "options": [
+   "TP / (TP + FN)",
+   "(TP + TN) / Total",
+   "TP / (TP + FP)",
+   "2PR / (P + R)"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "TP / (TP + FP)"
+  ],
+  "explanation": "Precision is the share of detected items that are correct.",
+  "ref": "Day 15: Practical: Evaluate and Log API Results",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113104_197.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is an epoch?",
+  "options": [
+   "One batch of data",
+   "One full pass over the training dataset",
+   "One prediction",
+   "One GPU instance"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "One full pass over the training dataset"
+  ],
+  "explanation": "A batch is the subset processed per update; an epoch is a complete pass.",
+  "ref": "Day 23: Model Training Lifecycle: Datasets, Labeling, Evaluation",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113108_323.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What are hyperparameters?",
+  "options": [
+   "Settings chosen before training, such as learning rate, epochs and batch size",
+   "Weights learned during training",
+   "The labels of the data",
+   "The output predictions"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Settings chosen before training, such as learning rate, epochs and batch size"
+  ],
+  "explanation": "Weights are learned; hyperparameters are set beforehand.",
+  "ref": "Day 23: Model Training Lifecycle: Datasets, Labeling, Evaluation",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113112_090.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is the formula for Intersection over Union (IoU)?",
+  "options": [
+   "|A ∪ B| / |A ∩ B|",
+   "|A| + |B|",
+   "|A ∩ B| / |A ∪ B|",
+   "|A| − |B|"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "|A ∩ B| / |A ∪ B|"
+  ],
+  "explanation": "IoU is the overlap area divided by the union area of two boxes.",
+  "ref": "Day 29: Practical: Deploy a Pre-built Model to a HiLens Device",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113115_867.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "A model scores very high on training data but poorly on new data. This is:",
+  "options": [
+   "Overfitting",
+   "Underfitting",
+   "Normalization",
+   "Augmentation"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Overfitting"
+  ],
+  "explanation": "The model memorised the training data instead of generalising.",
+  "ref": "Day 23: Model Training Lifecycle: Datasets, Labeling, Evaluation",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113119_956.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which formula gives accuracy?",
+  "options": [
+   "TP / (TP + FN)",
+   "(TP + TN) / (TP + TN + FP + FN)",
+   "2PR / (P + R)",
+   "TN / (TN + FP)"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "(TP + TN) / (TP + TN + FP + FN)"
+  ],
+  "explanation": "Accuracy is the fraction of all predictions that are correct.",
+  "ref": "Day 8: Pandas for Data Manipulation and Scikit-learn Basics",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113124_374.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does backpropagation do?",
+  "options": [
+   "Loads the dataset",
+   "Computes gradients of the loss to update the weights",
+   "Normalizes pixel values",
+   "Deploys the model"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Computes gradients of the loss to update the weights"
+  ],
+  "explanation": "Gradients flow backward from the loss through the layers.",
+  "ref": "Day 31: Neural Networks: Perceptrons, Activation Functions, Layers",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113130_157.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which problem do LSTM and GRU help mitigate?",
+  "options": [
+   "Vanishing gradients",
+   "Class imbalance",
+   "Over-labelling",
+   "Slow disk I/O"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Vanishing gradients"
+  ],
+  "explanation": "Gated RNNs reduce vanishing-gradient problems and capture long dependencies.",
+  "ref": "Day 32: CNNs and RNNs Explained",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113130_499.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which problem do LSTM and GRU help mitigate?",
+  "options": [
+   "Vanishing gradients",
+   "Class imbalance",
+   "Over-labelling",
+   "Slow disk I/O"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Vanishing gradients"
+  ],
+  "explanation": "Gated RNNs reduce vanishing-gradient problems and capture long dependencies.",
+  "ref": "Day 32: CNNs and RNNs Explained",
+  "flags": [
+   "duplicate_of_previous"
+  ]
+ },
+ {
+  "file": "Screenshot_20261201_113134_980.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does the HiLens Kit contain?",
+  "options": [
+   "A camera device with an Ascend chip for local inference",
+   "Only a cloud server",
+   "A database",
+   "A keyboard"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "A camera device with an Ascend chip for local inference"
+  ],
+  "explanation": "The Kit is a camera device with an Ascend AI chip.",
+  "ref": "Day 26: HiLens Overview: Hardware and Architecture",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113139_700.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does Huawei Cloud EI provide?",
+  "options": [
+   "Only physical servers",
+   "A hardware chip",
+   "Ready-to-use AI services and APIs for vision, language and speech",
+   "A mobile operating system"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Ready-to-use AI services and APIs for vision, language and speech"
+  ],
+  "explanation": "EI exposes AI as APIs so developers can use AI without building models.",
+  "ref": "Day 3: Huawei's AI Strategy and Huawei Cloud EI",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113144_154.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is fine-tuning?",
+  "options": [
+   "Training from random weights",
+   "Deleting layers",
+   "Continuing training of a pre-trained model on a smaller domain dataset",
+   "Converting images to Base64"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Continuing training of a pre-trained model on a smaller domain dataset"
+  ],
+  "explanation": "Fine-tuning adapts a pre-trained model to a specific domain using less data.",
+  "ref": "Day 25: Practical: Fine-tune a Pre-trained Sentiment Model",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113148_259.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is the ReLU activation function?",
+  "options": [
+   "f(x) = 1 / (1 + e^-x)",
+   "f(x) = max(0, x)",
+   "f(x) = tanh(x)",
+   "f(x) = x^2"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "f(x) = max(0, x)"
+  ],
+  "explanation": "ReLU outputs 0 for negative inputs and x otherwise.",
+  "ref": "Day 31: Neural Networks: Perceptrons, Activation Functions, Layers",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113151_728.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What is a stakeholder?",
+  "options": [
+   "Anyone affected by or influencing the system",
+   "Only the software developer",
+   "A type of database",
+   "A testing tool"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Anyone affected by or influencing the system"
+  ],
+  "explanation": "Stakeholders include users, business owners, developers and regulators.",
+  "ref": "Day 16: Requirement Analysis: Techniques and Templates",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113155_514.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does OBS stand for in Huawei Cloud?",
+  "options": [
+   "Online Backup Service",
+   "Operations Base Server",
+   "Optimized Batch Scheduler",
+   "Object Storage Service"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Object Storage Service"
+  ],
+  "explanation": "OBS (Object Storage Service) stores datasets, models and logs in buckets.",
+  "ref": "Day 9: ModelArts Notebooks: Environment Setup, Code, Data Access",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113200_542.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Fashion-MNIST contains which data?",
+  "options": [
+   "Colour 224×224 faces",
+   "70,000 grayscale 28×28 clothing images in 10 classes",
+   "Audio clips",
+   "Tabular sales data"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "70,000 grayscale 28×28 clothing images in 10 classes"
+  ],
+  "explanation": "It is a standard beginner image-classification dataset.",
+  "ref": "Day 34: Building a CNN with TensorFlow for Image Classification",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113205_045.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does the loss function quantify?",
+  "options": [
+   "Prediction error that training minimises",
+   "The dataset size",
+   "The model file size",
+   "The number of labels"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Prediction error that training minimises"
+  ],
+  "explanation": "Training adjusts weights to reduce the loss.",
+  "ref": "Day 23: Model Training Lifecycle: Datasets, Labeling, Evaluation",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113212_352.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which network type best suits sequential data such as text and time series?",
+  "options": [
+   "CNN",
+   "K-means",
+   "RNN (LSTM/GRU)",
+   "Linear regression only"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "RNN (LSTM/GRU)"
+  ],
+  "explanation": "RNNs carry a hidden state across time steps.",
+  "ref": "Day 32: CNNs and RNNs Explained",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113216_142.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does SRS stand for?",
+  "options": [
+   "System Response Standard",
+   "Secure Resource Service",
+   "Software Requirements Specification",
+   "Scalable Runtime System"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Software Requirements Specification"
+  ],
+  "explanation": "SRS is the formal document collecting all requirements.",
+  "ref": "Day 18: Drafting a Complete Requirement Specification",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113220_947.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Why is a NumPy ndarray preferred over a Python list for numeric work?",
+  "options": [
+   "It stores mixed types freely",
+   "It is homogeneous, faster and more memory-efficient",
+   "It cannot be reshaped",
+   "It only runs on GPUs"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "It is homogeneous, faster and more memory-efficient"
+  ],
+  "explanation": "ndarray holds one dtype in contiguous memory, enabling fast vectorized operations.",
+  "ref": "Day 7: NumPy Arrays: Creation, Operations, Broadcasting",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113225_682.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which framework is Huawei's open-source deep learning framework?",
+  "options": [
+   "PyTorch",
+   "TensorFlow",
+   "MindSpore",
+   "Keras"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "MindSpore"
+  ],
+  "explanation": "MindSpore supports device, edge and cloud scenarios.",
+  "ref": "Day 3: Huawei's AI Strategy and Huawei Cloud EI",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113231_503.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "How should an application respond to HTTP 429 (rate limit)?",
+  "options": [
+   "Retry instantly in a tight loop",
+   "Retry with back-off",
+   "Stop permanently",
+   "Change the image format"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Retry with back-off"
+  ],
+  "explanation": "Waiting progressively longer between retries respects rate limits.",
+  "ref": "Day 12: Authentication and API Calling Methods: REST and SDKs",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113231_834.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "How should an application respond to HTTP 429 (rate limit)?",
+  "options": [
+   "Retry instantly in a tight loop",
+   "Retry with back-off",
+   "Stop permanently",
+   "Change the image format"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Retry with back-off"
+  ],
+  "explanation": "Waiting progressively longer between retries respects rate limits.",
+  "ref": "Day 12: Authentication and API Calling Methods: REST and SDKs",
+  "flags": [
+   "duplicate_of_previous"
+  ]
+ },
+ {
+  "file": "Screenshot_20261201_113236_270.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does a neuron compute?",
+  "options": [
+   "Only the maximum of its inputs",
+   "The average of the labels",
+   "A weighted sum plus bias passed through an activation function",
+   "A random number"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "A weighted sum plus bias passed through an activation function"
+  ],
+  "explanation": "y = f(sum of w_i x_i + b).",
+  "ref": "Day 31: Neural Networks: Perceptrons, Activation Functions, Layers",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113240_392.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which success metric is measurable?",
+  "options": [
+   "Good accuracy",
+   "Fast enough",
+   "Users will like it",
+   "At least 95% OCR accuracy"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "At least 95% OCR accuracy"
+  ],
+  "explanation": "Success metrics need measurable targets such as accuracy or response time.",
+  "ref": "Day 18: Drafting a Complete Requirement Specification",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113249_547.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which success metric is measurable?",
+  "options": [
+   "Good accuracy",
+   "Fast enough",
+   "Users will like it",
+   "At least 95% OCR accuracy"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "At least 95% OCR accuracy"
+  ],
+  "explanation": "Success metrics need measurable targets such as accuracy or response time.",
+  "ref": "Day 18: Drafting a Complete Requirement Specification",
+  "flags": [
+   "duplicate_of_previous"
+  ]
+ },
+ {
+  "file": "Screenshot_20261201_113256_512.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "What does debouncing do in an event-triggered application?",
+  "options": [
+   "Increases confidence",
+   "Avoids repeated alerts for the same event in a short time",
+   "Deletes logs",
+   "Speeds up the camera"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Avoids repeated alerts for the same event in a short time"
+  ],
+  "explanation": "It suppresses duplicate alerts for one event.",
+  "ref": "Day 30: Practical: Event-triggered Inference Application",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113300_598.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "If A has shape (3, 4) and B has shape (4, 2), what is the shape of A @ B?",
+  "options": [
+   "(4, 4)",
+   "(3, 4)",
+   "(3, 2)",
+   "(4, 2)"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "(3, 2)"
+  ],
+  "explanation": "(m x n) @ (n x p) gives (m x p), so the result is (3, 2).",
+  "ref": "Day 7: NumPy Arrays: Creation, Operations, Broadcasting",
+  "flags": []
+ },
+ {
+  "file": "Screenshot_20261201_113304_386.png",
+  "type": "single",
+  "qnum": null,
+  "stem": "Which term describes a hypothetical AI that matches human ability across all cognitive domains?",
+  "options": [
+   "Artificial General Intelligence (AGI)",
+   "Weak AI",
+   "Symbolic AI",
+   "Computer vision"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Artificial General Intelligence (AGI)"
+  ],
+  "explanation": "AGI is theoretical and can transfer learning between tasks.",
+  "ref": "Day 1: What is AI? History, Types and Scope",
+  "flags": []
+ }
+]

@@ -1,26 +1,41 @@
-# Neural Practice: HCCDA-AI exam practice
+# HCCDA-AI Practice Portal
 
-Free practice app for the Huawei **HCCDA-AI** certification, by **Neural ThinkPad**. Built with Streamlit.
+A free practice app for the Huawei **HCCDA-AI** certification, by **Neural ThinkPad**. Built with Streamlit.
 
-- **All 30 unique exam questions:** 12 single-answer, 9 multiple-answer and 9 true/false. The real exam total is 100 points.
-- **Instant feedback:** a tap shows right or wrong straight away, together with the official correct answer.
-- **Fresh shuffle on every attempt:** question order and option positions (A/B/C/D) change with each start or restart.
-- **Final score:** a percentage and points out of 100, a breakdown by type, and a review of mistakes.
-- **Private sessions:** each student's progress lives only in their own browser session, so students never see each other's answers.
-- **Mobile friendly.**
+- **208 unique questions in labelled sections.** Every question shows where it comes from:
+
+  | Section | Questions | Answers |
+  |---|---|---|
+  | Huawei Practice Exam | 30 (100 points) | Official Huawei answers |
+  | Online Practice Portal | 98 | Portal answers, each with an explanation and a course-day reference |
+  | Scribd Practice Set | 80 | Unofficial: three answer keys compared (one written blind and checked against Huawei Cloud docs); disputed items are flagged |
+  | Teacher Practice Set | the same 30 as the Huawei exam | Merged into the Huawei section; the official answers take priority |
+
+- **Instant feedback.** The correct answer and an explanation appear as soon as you answer.
+- **Fresh shuffle.** Each attempt shuffles the question order and the option positions (A/B/C/D).
+- **Final score.** Shown with a breakdown by question type and by source, plus a review of every mistake.
+- **Dark and light themes.**
+- **Private sessions.** Each student's progress stays in their own browser session.
+- **Works on phones.**
 
 ## Project layout
 
 | Path | Purpose |
 |---|---|
-| `app.py` | Streamlit app |
-| `assets/style.css` | UI styling |
-| `questions.json` | The question bank the app loads (answers are option indices) |
-| `QUESTIONS.md` | Human-readable list of all unique questions and answers |
-| `tools/build_questions.py` | Rebuilds `questions.json` from screenshot transcriptions (dedupe + answer vote) |
-| `tools/build_report.md` | Last build report: duplicates, conflicts, skipped screenshots |
+| `app.py` | Streamlit screens (home, exam, results) |
+| `logic.py` | Exam state, shuffling and scoring |
+| `assets/style.css`, `assets/dark.css` | Light theme and dark theme |
+| `assets/logo.png`, `assets/logo_mark.png` | Neural ThinkPad logo and the "N" mark cropped from it (used in the app header and browser tab) |
+| `questions.json` | The question bank the app loads |
+| `QUESTIONS.md` | Human-readable list of every question, grouped by source |
+| `tools/sources.json` | Source names, descriptions and trust order (official answers always win) |
+| `tools/transcriptions/<source>/` | Per-source question records (screenshots transcribed, PDFs parsed) |
+| `tools/build_questions.py` | Merges all sources, removes duplicates and resolves answers |
+| `tools/parse_scribd.py`, `tools/parse_teacher.py`, `tools/resolve_scribd.py` | PDF parsers and the 3-way answer vote for the Scribd set |
+| `tools/build_report.md` | Latest build report: duplicates, disagreements and disputed answers |
 | `tests/test_app.py` | Behaviour tests (Streamlit `AppTest`) |
-| `Questions/` | Source screenshots. Git ignores this folder and it is not needed for deployment |
+
+Raw source material (`Questions/`, `New source data/`) is git-ignored and never published.
 
 ## Run locally
 
@@ -31,34 +46,30 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Run the tests with `pip install pytest`, then `python -m pytest tests`.
+To run the tests:
+
+```bash
+pip install pytest
+python -m pytest tests
+```
 
 ## Deploy free on Streamlit Community Cloud
 
-1. Push this folder to a **GitHub** repository (public, or private on the free plan). `.gitignore` already leaves out the ~120 MB `Questions/` screenshots.
-2. Go to <https://share.streamlit.io>, sign in with GitHub and click **Create app**.
-3. Choose the repository and branch, and set **Main file path** to `app.py`.
-4. Optionally choose a custom subdomain such as `neural-practice`, then click **Deploy**.
-5. Share the `https://<your-subdomain>.streamlit.app` link with students.
+1. Go to <https://share.streamlit.io> and click **Create app**.
+2. Choose this repository, branch `main`, and main file `app.py`. Then click **Deploy**.
+3. Every push to `main` redeploys the app automatically.
 
-No secrets or database are required. Apps on the free tier go to sleep after a period of no traffic and wake up when someone opens the link.
-
-## Adding or fixing questions
-
-`tools/transcriptions/*.json` holds the per-screenshot transcriptions, one record per screenshot. To rebuild the bank after adding new transcriptions, run:
+## Rebuilding the question bank
 
 ```bash
-python tools/build_questions.py tools/transcriptions
+python tools/resolve_scribd.py       # only when Scribd answers change
+python tools/build_questions.py      # regenerates questions.json, QUESTIONS.md, tools/build_report.md
 ```
 
-That regenerates `questions.json`, `QUESTIONS.md` and `tools/build_report.md`. It merges duplicates and settles the correct answer by majority vote across screenshots.
+To add a new source:
 
-You can also edit `questions.json` directly. Each question looks like this:
+1. Add an entry to `tools/sources.json`.
+2. Put its records in `tools/transcriptions/<key>/*.json`, using the same record format as the existing sources.
+3. Rebuild.
 
-```json
-{ "id": "Q013", "type": "multi", "points": 4,
-  "question": "…", "options": ["…", "…", "…", "…"],
-  "answer": [0, 1, 2], "shuffle": true, "note": "" }
-```
-
-`answer` lists the zero-based indexes of the correct options. Set `"shuffle": false` for questions whose options must stay in order, such as "All of the above".
+When a question appears in several sources, it belongs to the most trusted one. The others are listed under "also in".

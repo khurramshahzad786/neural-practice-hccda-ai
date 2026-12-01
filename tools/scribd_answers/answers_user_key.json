@@ -1,0 +1,326 @@
+{
+ "set1": {
+  "Q1": {
+   "answer": "C",
+   "explanation": "Introduces non-linearity so the network can learn complex patterns."
+  },
+  "Q2": {
+   "answer": "B",
+   "explanation": "Cloud Eye."
+  },
+  "Q3": {
+   "answer": "C",
+   "explanation": "Reduces feature-map dimensions and adds robustness to small variations."
+  },
+  "Q4": {
+   "answer": "B",
+   "explanation": "Processes data on/near the edge device, reducing latency and bandwidth use."
+  },
+  "Q5": {
+   "answer": "B",
+   "explanation": "Containerization."
+  },
+  "Q6": {
+   "answer": "B",
+   "explanation": "Recurrent Neural Network (RNN)."
+  },
+  "Q7": {
+   "answer": "C",
+   "explanation": "Model drift detection."
+  },
+  "Q8": {
+   "answer": "C",
+   "explanation": "Experiment Management."
+  },
+  "Q9": {
+   "answer": "C",
+   "explanation": "A measurable property or characteristic of the data."
+  },
+  "Q10": {
+   "answer": "A",
+   "explanation": "Functional = what the system does; non-functional = how well/under what constraints it operates."
+  },
+  "Q11": {
+   "answer": "AB",
+   "explanation": "Sequential data; retains information from earlier time steps."
+  },
+  "Q12": {
+   "answer": "ABC",
+   "explanation": "Managed notebooks; framework support; AutoML. Website hosting is not a ModelArts core capability."
+  },
+  "Q13": {
+   "answer": "ABC",
+   "explanation": "Faster deployment; automated retraining; better team collaboration."
+  },
+  "Q14": {
+   "answer": "ABC",
+   "explanation": "OBS storage, ModelArts training/deployment, and FunctionGraph triggers. VPC provides networking/isolation, not CI/CD itself."
+  },
+  "Q15": {
+   "answer": "ABC",
+   "explanation": "Retail analytics, smart-city surveillance, and logistics/inventory scenarios."
+  },
+  "Q16": {
+   "answer": "ABC",
+   "explanation": "Drift, deployment errors, and collaboration gaps. Compute shortage is an infrastructure-capacity issue."
+  },
+  "Q17": {
+   "answer": "ACD",
+   "explanation": "Accuracy, precision, and recall. Latency is an operational/performance metric, not a classification-quality metric."
+  },
+  "Q18": {
+   "answer": "ABD",
+   "explanation": "Identify false positives/negatives, inspect misclassified samples, and use additional data where needed. Hyperparameter tuning is a subsequent optimization step."
+  },
+  "Q19": {
+   "answer": "ABC",
+   "explanation": "OCR, NLP, and Computer Vision."
+  },
+  "Q20": {
+   "answer": "AC",
+   "explanation": "Pre-installed frameworks and access to cloud storage such as OBS. Resource scaling is not necessarily automatic. Question Type Answer"
+  },
+  "Q21": {
+   "answer": "ABCD",
+   "explanation": "Real-time, batch, edge/on-device, and serverless inference are all deployment patterns."
+  },
+  "Q22": {
+   "answer": "ABD",
+   "explanation": "pandas is built on NumPy, uses DataFrames, and reads/writes formats such as CSV/Excel. Large-array numerical optimization is primarily NumPy."
+  },
+  "Q23": {
+   "answer": "AB",
+   "explanation": "Input receives data; output produces the final prediction."
+  },
+  "Q24": {
+   "answer": "ABCD",
+   "explanation": "Data quality/availability, a pattern-solvable problem, business value, and cost are all feasibility considerations."
+  },
+  "Q25": {
+   "answer": "ABD",
+   "explanation": "Use an unseen test set, inspect a confusion matrix, and benchmark latency. Do not train on the test set."
+  },
+  "Q26": {
+   "answer": "ABCD",
+   "explanation": "Ingestion, training, deployment, and monitoring."
+  },
+  "Q27": {
+   "answer": "ABC",
+   "explanation": "Create/import data from OBS, configure training parameters, and submit a cloud training job."
+  },
+  "Q28": {
+   "answer": "C",
+   "explanation": "Image and video data."
+  },
+  "Q29": {
+   "answer": "AB",
+   "explanation": "Merge code and run automated code/data tests. Deployment belongs to CD; model training may be a later pipeline stage."
+  },
+  "Q30": {
+   "answer": "B",
+   "explanation": "A managed entry point for API requests."
+  },
+  "Q51": {
+   "answer": "False",
+   "explanation": "CNNs are primarily associated with spatial data such as images, not sequential text as their primary purpose."
+  },
+  "Q52": {
+   "answer": "True",
+   "explanation": ""
+  },
+  "Q53": {
+   "answer": "True",
+   "explanation": ""
+  },
+  "Q54": {
+   "answer": "True",
+   "explanation": ""
+  },
+  "Q55": {
+   "answer": "False",
+   "explanation": "HiLens supports edge/on-device inference; not all data must be sent to the cloud."
+  },
+  "Q56": {
+   "answer": "True",
+   "explanation": "commonly expanded as Continuous Integration/Continuous Deployment (sometimes Continuous Delivery)."
+  },
+  "Q57": {
+   "answer": "False",
+   "explanation": "requests is an HTTP client library, not primarily a machine-learning library."
+  },
+  "Q58": {
+   "answer": "True",
+   "explanation": ""
+  },
+  "Q59": {
+   "answer": "False",
+   "explanation": "a single-layer perceptron cannot solve general non-linearly separable problems."
+  },
+  "Q60": {
+   "answer": "True",
+   "explanation": "Cloud Eye can monitor CPU utilization and trigger configured alarms."
+  }
+ },
+ "set2": {
+  "Q1": {
+   "answer": "B",
+   "explanation": "IAM."
+  },
+  "Q2": {
+   "answer": "B",
+   "explanation": "Continuous Integration."
+  },
+  "Q3": {
+   "answer": "B",
+   "explanation": "A virtual firewall controlling traffic to/from ECS instances."
+  },
+  "Q4": {
+   "answer": "A",
+   "explanation": "Low-latency inference for individual requests."
+  },
+  "Q5": {
+   "answer": "B",
+   "explanation": "Automating model retraining."
+  },
+  "Q6": {
+   "answer": "D",
+   "explanation": "SWR (Software Repository for Container)."
+  },
+  "Q7": {
+   "answer": "C",
+   "explanation": "You pay for the compute/request usage you consume; idle code execution is not billed."
+  },
+  "Q8": {
+   "answer": "B",
+   "explanation": "The delay between receiving a request and returning a prediction."
+  },
+  "Q9": {
+   "answer": "C",
+   "explanation": "Performs well on training data but poorly on unseen data."
+  },
+  "Q10": {
+   "answer": "B",
+   "explanation": "A single entry point for API requests."
+  },
+  "Q11": {
+   "answer": "AB",
+   "explanation": "Network isolation/security and control over IP ranges/subnets."
+  },
+  "Q12": {
+   "answer": "ABC",
+   "explanation": "Create users/groups, assign fine-grained permissions, and support MFA."
+  },
+  "Q13": {
+   "answer": "ACD",
+   "explanation": "Least-privilege IAM, Cloud Eye monitoring, and security-group rules. Never hard-code credentials."
+  },
+  "Q14": {
+   "answer": "ABC",
+   "explanation": "Event-driven image processing, triggering retraining, and handling variable API traffic. Not a long-running database host."
+  },
+  "Q15": {
+   "answer": "ACD",
+   "explanation": "Dataset arrival, model training/evaluation, and automated deployment. Manual triggering is not required in an automated pipeline."
+  },
+  "Q16": {
+   "answer": "ABC",
+   "explanation": "Separate test data, confusion-matrix analysis, and performance metrics."
+  },
+  "Q17": {
+   "answer": "ABC",
+   "explanation": "Latency, security/privacy, and scalability/cost."
+  },
+  "Q18": {
+   "answer": "A",
+   "explanation": "DevCloud/CodeArts. Huawei's CodeArts services provide code lifecycle and CI/CD pipeline capabilities."
+  },
+  "Q19": {
+   "answer": "ABC",
+   "explanation": "Load CSV data, clean/pre-process, and use plotting functions. pandas does not directly train deep-learning models."
+  },
+  "Q20": {
+   "answer": "AC",
+   "explanation": "Simplifies HTTP requests and response handling. Authentication must be configured/provided; requests does not automatically authenticate every API."
+  },
+  "Q21": {
+   "answer": "BCD",
+   "explanation": "Build/maintain pipelines, monitor production performance, and detect/address drift. Model architecture design is not a universal MLOps engineer responsibility."
+  },
+  "Q22": {
+   "answer": "ABC",
+   "explanation": "Scalable, secure, and highly available."
+  },
+  "Q23": {
+   "answer": "ABC",
+   "explanation": "Version datasets, code/configuration, and environment/dependencies."
+  },
+  "Q24": {
+   "answer": "ABC",
+   "explanation": "Access Key ID, Secret Access Key, and API key where the API/service supports it. A personal access token is not the general Huawei Cloud AK/SK credential pair."
+  },
+  "Q25": {
+   "answer": "ABD",
+   "explanation": "Develop/package AI skills, deploy to HiLens devices, and monitor device/skill status through the HiLens toolchain/management environment. Full-scale model training is not an SDK function."
+  },
+  "Q26": {
+   "answer": "A",
+   "explanation": "The full lifecycle from data collection/preparation through deployment and monitoring."
+  },
+  "Q27": {
+   "answer": "ABC",
+   "explanation": "Strong password, MFA, and keeping AK/SK private."
+  },
+  "Q28": {
+   "answer": "B",
+   "explanation": "Evaluate on data the model has not seen. Question Type Answer"
+  },
+  "Q29": {
+   "answer": "ABC",
+   "explanation": "Authentication failure, rate limiting, and invalid input. Local disk space is not a typical remote API response error."
+  },
+  "Q30": {
+   "answer": "ABC",
+   "explanation": "Cost-optimized, reliable, and operationally excellent."
+  },
+  "Q51": {
+   "answer": "False",
+   "explanation": "least privilege means minimum necessary access, not maximum access."
+  },
+  "Q52": {
+   "answer": "False",
+   "explanation": "a confusion matrix is for classification, not regression evaluation. Question Type Answer"
+  },
+  "Q53": {
+   "answer": "False",
+   "explanation": "ModelArts provides ML lifecycle tools/pipelines; Huawei CodeArts is the dedicated general CI/CD service. Do not confuse ML pipeline orchestration with a managed software CI/CD service."
+  },
+  "Q54": {
+   "answer": "True",
+   "explanation": "production data/distribution changes can reduce model performance."
+  },
+  "Q55": {
+   "answer": "False",
+   "explanation": "Huawei Cloud APIs commonly expose REST interfaces, but the absolute word “all” is too broad; check the specific service API."
+  },
+  "Q56": {
+   "answer": "False",
+   "explanation": "retraining can and often should be triggered automatically by monitored conditions or pipeline events."
+  },
+  "Q57": {
+   "answer": "False",
+   "explanation": "FunctionGraph is designed for event-driven functions, not long-running CPU-intensive workloads."
+  },
+  "Q58": {
+   "answer": "False",
+   "explanation": "security is a core design requirement alongside performance."
+  },
+  "Q59": {
+   "answer": "False",
+   "explanation": "HiLens is an edge AI development/deployment service, not a serverless compute service."
+  },
+  "Q60": {
+   "answer": "False",
+   "explanation": "IAM manages identities, permissions, and access, not budgets/billing."
+  }
+ }
+}

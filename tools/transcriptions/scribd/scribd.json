@@ -1,0 +1,1646 @@
+[
+ {
+  "file": "scribd-set1-Q1",
+  "type": "single",
+  "qnum": 1,
+  "stem": "What is the purpose of an \"activation function\" in a neural network?",
+  "options": [
+   "To calculate the loss of the model",
+   "To normalize the input data",
+   "To introduce non-linearity, allowing the network to learn complex patterns",
+   "To connect neurons from different layers"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "To introduce non-linearity, allowing the network to learn complex patterns"
+  ],
+  "flags": [],
+  "explanation": "Introduces non-linearity so the network can learn complex patterns.",
+  "ref": "Scribd set 1, Q1"
+ },
+ {
+  "file": "scribd-set1-Q2",
+  "type": "single",
+  "qnum": 2,
+  "stem": "Which Huawei Cloud service is used for monitoring resource performance and setting up alarms?",
+  "options": [
+   "IAM",
+   "Cloud Eye",
+   "Cloud Trace",
+   "FunctionGraph"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Cloud Eye"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Cloud Eye.",
+  "ref": "Scribd set 1, Q2"
+ },
+ {
+  "file": "scribd-set1-Q3",
+  "type": "single",
+  "qnum": 3,
+  "stem": "In a Convolutional Neural Network (CNN), what is a \"pooling\" layer primarily used for?",
+  "options": [
+   "To add more filters to the network",
+   "To increase the spatial dimensions of the feature maps",
+   "To reduce the size of the feature maps, making the model more robust to variations",
+   "To introduce more non-linearity"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "To reduce the size of the feature maps, making the model more robust to variations"
+  ],
+  "flags": [],
+  "explanation": "Reduces feature-map dimensions and adds robustness to small variations.",
+  "ref": "Scribd set 1, Q3"
+ },
+ {
+  "file": "scribd-set1-Q4",
+  "type": "single",
+  "qnum": 4,
+  "stem": "Which of the following is a key advantage of using Huawei's HiLens service for edge AI?",
+  "options": [
+   "It is cheaper to use than cloud-based AI for large-scale training.",
+   "It processes data on the device, reducing latency and bandwidth usage.",
+   "It requires a constant, high-speed internet connection to operate.",
+   "It is only compatible with Python and PyTorch."
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "It processes data on the device, reducing latency and bandwidth usage."
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Processes data on/near the edge device, reducing latency and bandwidth use.",
+  "ref": "Scribd set 1, Q4"
+ },
+ {
+  "file": "scribd-set1-Q5",
+  "type": "single",
+  "qnum": 5,
+  "stem": "The process of packaging a model and all its dependencies into a single, portable unit for deployment is often referred to as:",
+  "options": [
+   "Batch processing",
+   "Containerization",
+   "Model training",
+   "Data preparation"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Containerization"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Containerization.",
+  "ref": "Scribd set 1, Q5"
+ },
+ {
+  "file": "scribd-set1-Q6",
+  "type": "single",
+  "qnum": 6,
+  "stem": "Which type of deep learning model is best suited for time series forecasting?",
+  "options": [
+   "Convolutional Neural Network (CNN)",
+   "Recurrent Neural Network (RNN)",
+   "Simple Perceptron",
+   "Support Vector Machine (SVM)"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Recurrent Neural Network (RNN)"
+  ],
+  "flags": [],
+  "explanation": "Recurrent Neural Network (RNN).",
+  "ref": "Scribd set 1, Q6"
+ },
+ {
+  "file": "scribd-set1-Q7",
+  "type": "single",
+  "qnum": 7,
+  "stem": "Which MLOps principle focuses on ensuring that an AI model’s performance does not degrade over time due to changes in real-world data?",
+  "options": [
+   "CI/CD",
+   "Reproducibility",
+   "Model drift detection",
+   "Data validation"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Model drift detection"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Model drift detection.",
+  "ref": "Scribd set 1, Q7"
+ },
+ {
+  "file": "scribd-set1-Q8",
+  "type": "single",
+  "qnum": 8,
+  "stem": "In ModelArts, which tool would you use to manage multiple versions of a trained model and its associated metrics?",
+  "options": [
+   "Notebooks",
+   "Data Management",
+   "Experiment Management",
+   "ExeML"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Experiment Management"
+  ],
+  "flags": [],
+  "explanation": "Experiment Management.",
+  "ref": "Scribd set 1, Q8"
+ },
+ {
+  "file": "scribd-set1-Q9",
+  "type": "single",
+  "qnum": 9,
+  "stem": "Which of the following best describes the role of a \"feature\" in a machine learning model?",
+  "options": [
+   "The final output or prediction of the model",
+   "The algorithm used to train the model",
+   "A measurable property or characteristic of the data",
+   "The non-functional requirements of the system"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "A measurable property or characteristic of the data"
+  ],
+  "flags": [],
+  "explanation": "A measurable property or characteristic of the data.",
+  "ref": "Scribd set 1, Q9"
+ },
+ {
+  "file": "scribd-set1-Q10",
+  "type": "single",
+  "qnum": 10,
+  "stem": "What is the main difference between a functional and a non-functional requirement for an AI application?",
+  "options": [
+   "Functional requirements describe what the system does, while nonfunctional requirements describe how it performs.",
+   "Functional requirements are for the developer, while non-functional requirements are for the user.",
+   "Functional requirements are optional, while non-functional requirements are mandatory.",
+   "There is no difference; they are interchangeable terms."
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Functional requirements describe what the system does, while nonfunctional requirements describe how it performs."
+  ],
+  "flags": [],
+  "explanation": "Functional = what the system does; non-functional = how well/under what constraints it operates.",
+  "ref": "Scribd set 1, Q10"
+ },
+ {
+  "file": "scribd-set1-Q11",
+  "type": "multi",
+  "qnum": 11,
+  "stem": "Which of the following statements about Recurrent Neural Networks (RNNs) are true?",
+  "options": [
+   "They are designed to handle sequential data.",
+   "They have a \"memory\" that allows them to use information from previous steps.",
+   "They are the best choice for image classification.",
+   "They use convolutions to extract features."
+  ],
+  "answer_letters": "AB",
+  "answer_texts": [
+   "They are designed to handle sequential data.",
+   "They have a \"memory\" that allows them to use information from previous steps."
+  ],
+  "flags": [],
+  "explanation": "Sequential data; retains information from earlier time steps.",
+  "ref": "Scribd set 1, Q11"
+ },
+ {
+  "file": "scribd-set1-Q12",
+  "type": "multi",
+  "qnum": 12,
+  "stem": "What are some of the key capabilities of Huawei's ModelArts platform?",
+  "options": [
+   "Providing a managed environment for Jupyter notebooks",
+   "Supporting popular deep learning frameworks like TensorFlow and PyTorch",
+   "Offering a tool for automated machine learning (AutoML)",
+   "Providing infrastructure for building a website"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Providing a managed environment for Jupyter notebooks",
+   "Supporting popular deep learning frameworks like TensorFlow and PyTorch",
+   "Offering a tool for automated machine learning (AutoML)"
+  ],
+  "flags": [],
+  "explanation": "Managed notebooks; framework support; AutoML. Website hosting is not a ModelArts core capability.",
+  "ref": "Scribd set 1, Q12"
+ },
+ {
+  "file": "scribd-set1-Q13",
+  "type": "multi",
+  "qnum": 13,
+  "stem": "Which of the following are benefits of using an MLOps approach for AI development?",
+  "options": [
+   "Faster deployment of new models",
+   "Automated retraining of models",
+   "Improved collaboration between teams",
+   "Eliminating the need for data preparation"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Faster deployment of new models",
+   "Automated retraining of models",
+   "Improved collaboration between teams"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Faster deployment; automated retraining; better team collaboration.",
+  "ref": "Scribd set 1, Q13"
+ },
+ {
+  "file": "scribd-set1-Q14",
+  "type": "multi",
+  "qnum": 14,
+  "stem": "In an MLOps pipeline, which services could be used for continuous integration and delivery?",
+  "options": [
+   "OBS for data and model storage",
+   "ModelArts for automated training and deployment jobs",
+   "FunctionGraph to trigger the pipeline",
+   "VPC for network isolation"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "OBS for data and model storage",
+   "ModelArts for automated training and deployment jobs",
+   "FunctionGraph to trigger the pipeline"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "OBS storage, ModelArts training/deployment, and FunctionGraph triggers. VPC provides networking/isolation, not CI/CD itself.",
+  "ref": "Scribd set 1, Q14"
+ },
+ {
+  "file": "scribd-set1-Q15",
+  "type": "multi",
+  "qnum": 15,
+  "stem": "Which of the following are common use cases for Huawei's HiLens service?",
+  "options": [
+   "Retail store analytics (e.g., customer traffic)",
+   "Smart city surveillance",
+   "Logistics and inventory management",
+   "Hosting a static website"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Retail store analytics (e.g., customer traffic)",
+   "Smart city surveillance",
+   "Logistics and inventory management"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Retail analytics, smart-city surveillance, and logistics/inventory scenarios.",
+  "ref": "Scribd set 1, Q15"
+ },
+ {
+  "file": "scribd-set1-Q16",
+  "type": "multi",
+  "qnum": 16,
+  "stem": "What are some common challenges that can be addressed by MLOps?",
+  "options": [
+   "Model drift",
+   "Manual and error-prone deployments",
+   "Lack of collaboration between data science and engineering teams",
+   "Insufficient computing power for training"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Model drift",
+   "Manual and error-prone deployments",
+   "Lack of collaboration between data science and engineering teams"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Drift, deployment errors, and collaboration gaps. Compute shortage is an infrastructure-capacity issue.",
+  "ref": "Scribd set 1, Q16"
+ },
+ {
+  "file": "scribd-set1-Q17",
+  "type": "multi",
+  "qnum": 17,
+  "stem": "Which of the following are key metrics used to evaluate a classification model's performance?",
+  "options": [
+   "Accuracy",
+   "Latency",
+   "Precision",
+   "Recall"
+  ],
+  "answer_letters": "ACD",
+  "answer_texts": [
+   "Accuracy",
+   "Precision",
+   "Recall"
+  ],
+  "flags": [],
+  "explanation": "Accuracy, precision, and recall. Latency is an operational/performance metric, not a classification-quality metric.",
+  "ref": "Scribd set 1, Q17"
+ },
+ {
+  "file": "scribd-set1-Q18",
+  "type": "multi",
+  "qnum": 18,
+  "stem": "What are some of the steps involved in \"error analysis\" for a machine learning model?",
+  "options": [
+   "Identifying false positives and false negatives",
+   "Examining the data points that the model misclassified",
+   "Adjusting the model's hyper-parameters",
+   "Gathering new data to improve the model"
+  ],
+  "answer_letters": "AB",
+  "answer_texts": [
+   "Identifying false positives and false negatives",
+   "Examining the data points that the model misclassified"
+  ],
+  "flags": [
+   "disputed"
+  ],
+  "explanation": "Error analysis means inspecting FP/FN and misclassified examples. Hyper-parameter tuning and gathering data are remedies that come after it, though a loose key might include them. (Answer keys disagree. Other view, shared Scribd answer key: \"Identifying false positives and false negatives\" + \"Examining the data points that the model misclassified\" + \"Gathering new data to improve the model\".)",
+  "ref": "Scribd set 1, Q18"
+ },
+ {
+  "file": "scribd-set1-Q19",
+  "type": "multi",
+  "qnum": 19,
+  "stem": "Which of the following services are part of the Huawei Cloud EI (Enterprise Intelligence) portfolio?",
+  "options": [
+   "OCR (Optical Character Recognition)",
+   "NLP (Natural Language Processing)",
+   "Computer Vision",
+   "Cloud Backup and Recovery (CBR)"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "OCR (Optical Character Recognition)",
+   "NLP (Natural Language Processing)",
+   "Computer Vision"
+  ],
+  "flags": [],
+  "explanation": "OCR, NLP, and Computer Vision.",
+  "ref": "Scribd set 1, Q19"
+ },
+ {
+  "file": "scribd-set1-Q20",
+  "type": "multi",
+  "qnum": 20,
+  "stem": "What are some of the advantages of using a hosted notebook environment like ModelArts Notebooks?",
+  "options": [
+   "Pre-installed deep learning frameworks",
+   "Automatic resource scaling (CPU/GPU)",
+   "Direct access to cloud storage services (like OBS)",
+   "You do not need a Huawei Cloud account to use them."
+  ],
+  "answer_letters": "AC",
+  "answer_texts": [
+   "Pre-installed deep learning frameworks",
+   "Direct access to cloud storage services (like OBS)"
+  ],
+  "flags": [],
+  "explanation": "Pre-installed frameworks and access to cloud storage such as OBS. Resource scaling is not necessarily automatic. Question Type Answer",
+  "ref": "Scribd set 1, Q20"
+ },
+ {
+  "file": "scribd-set1-Q21",
+  "type": "multi",
+  "qnum": 21,
+  "stem": "Which of the following are considered types of model deployment?",
+  "options": [
+   "Real-time inference",
+   "Batch inference",
+   "On-device (edge) inference",
+   "Serverless inference"
+  ],
+  "answer_letters": "ABCD",
+  "answer_texts": [
+   "Real-time inference",
+   "Batch inference",
+   "On-device (edge) inference",
+   "Serverless inference"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Real-time, batch, edge/on-device, and serverless inference are all deployment patterns.",
+  "ref": "Scribd set 1, Q21"
+ },
+ {
+  "file": "scribd-set1-Q22",
+  "type": "multi",
+  "qnum": 22,
+  "stem": "Which of the following are true statements about the pandas library?",
+  "options": [
+   "It is built on top of NumPy.",
+   "Its primary data structure is the DataFrame.",
+   "It is optimized for numerical operations on large arrays.",
+   "It can read and write various file formats like CSV and Excel."
+  ],
+  "answer_letters": "ABD",
+  "answer_texts": [
+   "It is built on top of NumPy.",
+   "Its primary data structure is the DataFrame.",
+   "It can read and write various file formats like CSV and Excel."
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "pandas is built on NumPy, uses DataFrames, and reads/writes formats such as CSV/Excel. Large-array numerical optimization is primarily NumPy.",
+  "ref": "Scribd set 1, Q22"
+ },
+ {
+  "file": "scribd-set1-Q23",
+  "type": "multi",
+  "qnum": 23,
+  "stem": "In a deep neural network, what are the roles of the input and output layers?",
+  "options": [
+   "The input layer accepts the raw data.",
+   "The output layer provides the final prediction.",
+   "The input layer performs complex calculations.",
+   "The output layer connects to the first hidden layer."
+  ],
+  "answer_letters": "AB",
+  "answer_texts": [
+   "The input layer accepts the raw data.",
+   "The output layer provides the final prediction."
+  ],
+  "flags": [],
+  "explanation": "Input receives data; output produces the final prediction.",
+  "ref": "Scribd set 1, Q23"
+ },
+ {
+  "file": "scribd-set1-Q24",
+  "type": "multi",
+  "qnum": 24,
+  "stem": "When performing a requirement analysis, what would you consider when determining if a project is suitable for an AI solution?",
+  "options": [
+   "The availability of sufficient, high-quality data.",
+   "The presence of a clear problem that can be solved with a pattern-finding algorithm.",
+   "The business value of the solution.",
+   "The price of the AI service."
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "The availability of sufficient, high-quality data.",
+   "The presence of a clear problem that can be solved with a pattern-finding algorithm.",
+   "The business value of the solution."
+  ],
+  "flags": [
+   "disputed"
+  ],
+  "explanation": "AI suitability depends on data, a pattern-learnable problem and business value. Service price is a procurement detail, not a suitability criterion. (Answer keys disagree. Other view, shared Scribd answer key: \"The availability of sufficient, high-quality data.\" + \"The presence of a clear problem that can be solved with a pattern-finding algorithm.\" + \"The business value of the solution.\" + \"The price of the AI service.\".)",
+  "ref": "Scribd set 1, Q24"
+ },
+ {
+  "file": "scribd-set1-Q25",
+  "type": "multi",
+  "qnum": 25,
+  "stem": "Which of the following are considered best practices for model testing and evaluation?",
+  "options": [
+   "Using a separate test set that the model has never seen before",
+   "Analyzing misclassifications using a confusion matrix",
+   "Re-training the model on the test set to improve accuracy",
+   "Benchmarking the model's latency for production readiness"
+  ],
+  "answer_letters": "ABD",
+  "answer_texts": [
+   "Using a separate test set that the model has never seen before",
+   "Analyzing misclassifications using a confusion matrix",
+   "Benchmarking the model's latency for production readiness"
+  ],
+  "flags": [],
+  "explanation": "Use an unseen test set, inspect a confusion matrix, and benchmark latency. Do not train on the test set.",
+  "ref": "Scribd set 1, Q25"
+ },
+ {
+  "file": "scribd-set1-Q26",
+  "type": "multi",
+  "qnum": 26,
+  "stem": "What does an \"end-to-end\" AI pipeline typically include?",
+  "options": [
+   "Data ingestion",
+   "Model training",
+   "Deployment",
+   "Monitoring"
+  ],
+  "answer_letters": "ABCD",
+  "answer_texts": [
+   "Data ingestion",
+   "Model training",
+   "Deployment",
+   "Monitoring"
+  ],
+  "flags": [],
+  "explanation": "Ingestion, training, deployment, and monitoring.",
+  "ref": "Scribd set 1, Q26"
+ },
+ {
+  "file": "scribd-set1-Q27",
+  "type": "multi",
+  "qnum": 27,
+  "stem": "Which of the following are aspects of the \"Model Training Lifecycle\" on ModelArts?",
+  "options": [
+   "Creating a dataset from OBS",
+   "Configuring training parameters (e.g., learning rate)",
+   "Submitting a training job to the cloud",
+   "Registering a domain name for the AI application"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Creating a dataset from OBS",
+   "Configuring training parameters (e.g., learning rate)",
+   "Submitting a training job to the cloud"
+  ],
+  "flags": [],
+  "explanation": "Create/import data from OBS, configure training parameters, and submit a cloud training job.",
+  "ref": "Scribd set 1, Q27"
+ },
+ {
+  "file": "scribd-set1-Q28",
+  "type": "multi",
+  "qnum": 28,
+  "stem": "A Convolutional Neural Network (CNN) is specifically designed to work with which type of data?",
+  "options": [
+   "Sequential data",
+   "Tabular data",
+   "Image and video data",
+   "Text data"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Image and video data"
+  ],
+  "flags": [],
+  "explanation": "Image and video data.",
+  "ref": "Scribd set 1, Q28"
+ },
+ {
+  "file": "scribd-set1-Q29",
+  "type": "multi",
+  "qnum": 29,
+  "stem": "In a CI/CD pipeline, what would the \"CI\" (Continuous Integration) phase involve for an AI project?",
+  "options": [
+   "Merging code from multiple developers",
+   "Running automated tests on the code and data",
+   "Deploying a new model to production",
+   "Training a model with new data"
+  ],
+  "answer_letters": "AB",
+  "answer_texts": [
+   "Merging code from multiple developers",
+   "Running automated tests on the code and data"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Merge code and run automated code/data tests. Deployment belongs to CD; model training may be a later pipeline stage.",
+  "ref": "Scribd set 1, Q29"
+ },
+ {
+  "file": "scribd-set1-Q30",
+  "type": "multi",
+  "qnum": 30,
+  "stem": "What is the purpose of an \"API Gateway\" in a serverless architecture?",
+  "options": [
+   "To store data in a highly scalable way",
+   "To provide a single, managed entry point for API requests",
+   "To execute serverless functions",
+   "To monitor the performance of an application"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "To provide a single, managed entry point for API requests"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "A managed entry point for API requests.",
+  "ref": "Scribd set 1, Q30"
+ },
+ {
+  "file": "scribd-set1-Q51",
+  "type": "tf",
+  "qnum": 51,
+  "stem": "The primary function of a CNN is to process sequential data like text.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [],
+  "explanation": "CNNs are primarily associated with spatial data such as images, not sequential text as their primary purpose.",
+  "ref": "Scribd set 1, Q51"
+ },
+ {
+  "file": "scribd-set1-Q52",
+  "type": "tf",
+  "qnum": 52,
+  "stem": "A non-functional requirement is just as important as a functional requirement for a successful AI project.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "explanation": "Latency, security and scalability requirements are critical to an AI project succeeding.",
+  "ref": "Scribd set 1, Q52"
+ },
+ {
+  "file": "scribd-set1-Q53",
+  "type": "tf",
+  "qnum": 53,
+  "stem": "ModelArts supports both TensorFlow and PyTorch frameworks for model training.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "explanation": "ModelArts training supports TensorFlow, PyTorch and MindSpore.",
+  "ref": "Scribd set 1, Q53"
+ },
+ {
+  "file": "scribd-set1-Q54",
+  "type": "tf",
+  "qnum": 54,
+  "stem": "Model drift can be detected by monitoring the performance metrics of a model in production.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "explanation": "Falling production metrics are a main signal of drift.",
+  "ref": "Scribd set 1, Q54"
+ },
+ {
+  "file": "scribd-set1-Q55",
+  "type": "tf",
+  "qnum": 55,
+  "stem": "The Huawei HiLens service requires all data to be sent to the cloud for inference.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "HiLens supports edge/on-device inference; not all data must be sent to the cloud.",
+  "ref": "Scribd set 1, Q55"
+ },
+ {
+  "file": "scribd-set1-Q56",
+  "type": "tf",
+  "qnum": 56,
+  "stem": "In the context of MLOps, CI/CD stands for \"Continuous Integration/Continuous Deployment.\"",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "commonly expanded as Continuous Integration/Continuous Deployment (sometimes Continuous Delivery).",
+  "ref": "Scribd set 1, Q56"
+ },
+ {
+  "file": "scribd-set1-Q57",
+  "type": "tf",
+  "qnum": 57,
+  "stem": "The requests library in Python is primarily used for machine learning.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "requests is an HTTP client library, not primarily a machine-learning library.",
+  "ref": "Scribd set 1, Q57"
+ },
+ {
+  "file": "scribd-set1-Q58",
+  "type": "tf",
+  "qnum": 58,
+  "stem": "A confusion matrix can help you identify false positives and false negatives in a classification task.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "explanation": "A confusion matrix shows the TP/TN/FP/FN counts.",
+  "ref": "Scribd set 1, Q58"
+ },
+ {
+  "file": "scribd-set1-Q59",
+  "type": "tf",
+  "qnum": 59,
+  "stem": "A single perceptron can learn to solve complex, non-linear classification problems.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [],
+  "explanation": "a single-layer perceptron cannot solve general non-linearly separable problems.",
+  "ref": "Scribd set 1, Q59"
+ },
+ {
+  "file": "scribd-set1-Q60",
+  "type": "tf",
+  "qnum": 60,
+  "stem": "Huawei's Cloud Eye service can be configured to trigger alarms when an AI model's CPU utilization exceeds a certain threshold.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Cloud Eye can monitor CPU utilization and trigger configured alarms.",
+  "ref": "Scribd set 1, Q60"
+ },
+ {
+  "file": "scribd-set2-Q1",
+  "type": "single",
+  "qnum": 1,
+  "stem": "Which Huawei service is primarily responsible for managing user permissions, roles, and access policies?",
+  "options": [
+   "Cloud Eye",
+   "IAM",
+   "VPC",
+   "SWR"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "IAM"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "IAM.",
+  "ref": "Scribd set 2, Q1"
+ },
+ {
+  "file": "scribd-set2-Q2",
+  "type": "single",
+  "qnum": 2,
+  "stem": "The \"CI\" in CI/CD stands for:",
+  "options": [
+   "Cloud Infrastructure",
+   "Continuous Integration",
+   "Cloud Intelligence",
+   "Continuous Improvement"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Continuous Integration"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Continuous Integration.",
+  "ref": "Scribd set 2, Q2"
+ },
+ {
+  "file": "scribd-set2-Q3",
+  "type": "single",
+  "qnum": 3,
+  "stem": "What is the main purpose of a \"security group\" in a Huawei Cloud Virtual Private Cloud (VPC)?",
+  "options": [
+   "To manage user login credentials",
+   "To act as a virtual firewall for ECS instances",
+   "To monitor network latency",
+   "To provide DNS resolution for private IPs"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "To act as a virtual firewall for ECS instances"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "A virtual firewall controlling traffic to/from ECS instances.",
+  "ref": "Scribd set 2, Q3"
+ },
+ {
+  "file": "scribd-set2-Q4",
+  "type": "single",
+  "qnum": 4,
+  "stem": "When deploying a model as a real-time API endpoint, what is the main benefit?",
+  "options": [
+   "Low-latency inference for single requests",
+   "High-throughput processing for large datasets",
+   "Reduced cost compared to batch deployment",
+   "It eliminates the need for a deep learning framework"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Low-latency inference for single requests"
+  ],
+  "flags": [],
+  "explanation": "Low-latency inference for individual requests.",
+  "ref": "Scribd set 2, Q4"
+ },
+ {
+  "file": "scribd-set2-Q5",
+  "type": "single",
+  "qnum": 5,
+  "stem": "Which of the following is a key component of a successful MLOps strategy?",
+  "options": [
+   "Manual, ad-hoc model deployment",
+   "Automating the model retraining process",
+   "Using only one type of deep learning framework",
+   "Avoiding version control for code and data"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Automating the model retraining process"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Automating model retraining.",
+  "ref": "Scribd set 2, Q5"
+ },
+ {
+  "file": "scribd-set2-Q6",
+  "type": "single",
+  "qnum": 6,
+  "stem": "The Huawei Cloud service used for storing container images and managing their versions is:",
+  "options": [
+   "OBS",
+   "SFS",
+   "CCE",
+   "SWR"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "SWR"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "SWR (Software Repository for Container).",
+  "ref": "Scribd set 2, Q6"
+ },
+ {
+  "file": "scribd-set2-Q7",
+  "type": "single",
+  "qnum": 7,
+  "stem": "Which of the following is a core characteristic of a serverless architecture like Huawei's FunctionGraph?",
+  "options": [
+   "You must manually provision and manage servers.",
+   "You are billed for idle compute time.",
+   "You only pay for the compute time you consume.",
+   "It is only suitable for large, long-running processes."
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "You only pay for the compute time you consume."
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "You pay for the compute/request usage you consume; idle code execution is not billed.",
+  "ref": "Scribd set 2, Q7"
+ },
+ {
+  "file": "scribd-set2-Q8",
+  "type": "single",
+  "qnum": 8,
+  "stem": "When analyzing model performance, what does \"latency\" refer to?",
+  "options": [
+   "The time it takes to train the model",
+   "The delay between receiving a request and returning a prediction",
+   "The total number of predictions made in an hour",
+   "The accuracy of the model's predictions"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "The delay between receiving a request and returning a prediction"
+  ],
+  "flags": [],
+  "explanation": "The delay between receiving a request and returning a prediction.",
+  "ref": "Scribd set 2, Q8"
+ },
+ {
+  "file": "scribd-set2-Q9",
+  "type": "single",
+  "qnum": 9,
+  "stem": "In the context of a deep learning model, what is \"overfitting\"?",
+  "options": [
+   "When a model is too simple to learn from the data",
+   "When a model learns a general trend from the data",
+   "When a model performs well on training data but poorly on unseen data",
+   "When a model trains too slowly"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "When a model performs well on training data but poorly on unseen data"
+  ],
+  "flags": [],
+  "explanation": "Performs well on training data but poorly on unseen data.",
+  "ref": "Scribd set 2, Q9"
+ },
+ {
+  "file": "scribd-set2-Q10",
+  "type": "single",
+  "qnum": 10,
+  "stem": "What is the primary role of an \"API Gateway\" in an AI application architecture?",
+  "options": [
+   "To store model training data",
+   "To serve as a single entry point for all API requests",
+   "To run a deep learning training job",
+   "To manage the security of individual servers"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "To serve as a single entry point for all API requests"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "A single entry point for API requests.",
+  "ref": "Scribd set 2, Q10"
+ },
+ {
+  "file": "scribd-set2-Q11",
+  "type": "multi",
+  "qnum": 11,
+  "stem": "Which of the following are benefits of using a private network (VPC) for your AI applications?",
+  "options": [
+   "Network isolation and security",
+   "Control over IP address ranges and subnets",
+   "Ability to host a public website",
+   "Direct access to all other users' cloud resources"
+  ],
+  "answer_letters": "AB",
+  "answer_texts": [
+   "Network isolation and security",
+   "Control over IP address ranges and subnets"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Network isolation/security and control over IP ranges/subnets.",
+  "ref": "Scribd set 2, Q11"
+ },
+ {
+  "file": "scribd-set2-Q12",
+  "type": "multi",
+  "qnum": 12,
+  "stem": "What are some of the key features of Huawei Cloud's IAM service?",
+  "options": [
+   "Creating users and user groups",
+   "Assigning fine-grained permissions to users",
+   "Enabling multi-factor authentication (MFA)",
+   "Deploying a machine learning model"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Creating users and user groups",
+   "Assigning fine-grained permissions to users",
+   "Enabling multi-factor authentication (MFA)"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Create users/groups, assign fine-grained permissions, and support MFA.",
+  "ref": "Scribd set 2, Q12"
+ },
+ {
+  "file": "scribd-set2-Q13",
+  "type": "multi",
+  "qnum": 13,
+  "stem": "Which of the following are examples of security best practices in Huawei Cloud?",
+  "options": [
+   "Using IAM roles with the principle of least privilege",
+   "Storing all credentials directly in code",
+   "Enabling Cloud Eye for monitoring",
+   "Using security groups to control network access"
+  ],
+  "answer_letters": "ACD",
+  "answer_texts": [
+   "Using IAM roles with the principle of least privilege",
+   "Enabling Cloud Eye for monitoring",
+   "Using security groups to control network access"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Least-privilege IAM, Cloud Eye monitoring, and security-group rules. Never hard-code credentials.",
+  "ref": "Scribd set 2, Q13"
+ },
+ {
+  "file": "scribd-set2-Q14",
+  "type": "multi",
+  "qnum": 14,
+  "stem": "What are some common use cases for a serverless function like FunctionGraph?",
+  "options": [
+   "Resizing an image after it's uploaded to OBS",
+   "Triggering a model retraining pipeline",
+   "Handling a spike in web traffic to an API endpoint",
+   "Hosting a long-running database service"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Resizing an image after it's uploaded to OBS",
+   "Triggering a model retraining pipeline",
+   "Handling a spike in web traffic to an API endpoint"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Event-driven image processing, triggering retraining, and handling variable API traffic. Not a long-running database host.",
+  "ref": "Scribd set 2, Q14"
+ },
+ {
+  "file": "scribd-set2-Q15",
+  "type": "multi",
+  "qnum": 15,
+  "stem": "Which of the following are key steps in a basic MLOps CI/CD pipeline?",
+  "options": [
+   "A new training dataset is uploaded to OBS.",
+   "The pipeline is manually triggered by a user.",
+   "A new model is trained and evaluated.",
+   "The updated model is automatically deployed to a production endpoint."
+  ],
+  "answer_letters": "ACD",
+  "answer_texts": [
+   "A new training dataset is uploaded to OBS.",
+   "A new model is trained and evaluated.",
+   "The updated model is automatically deployed to a production endpoint."
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Dataset arrival, model training/evaluation, and automated deployment. Manual triggering is not required in an automated pipeline.",
+  "ref": "Scribd set 2, Q15"
+ },
+ {
+  "file": "scribd-set2-Q16",
+  "type": "multi",
+  "qnum": 16,
+  "stem": "What are some of the components involved in a model's \"testing and evaluation\" phase?",
+  "options": [
+   "A separate test dataset",
+   "A confusion matrix to analyze results",
+   "Performance metrics like accuracy and latency",
+   "The final production deployment"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "A separate test dataset",
+   "A confusion matrix to analyze results",
+   "Performance metrics like accuracy and latency"
+  ],
+  "flags": [],
+  "explanation": "Separate test data, confusion-matrix analysis, and performance metrics.",
+  "ref": "Scribd set 2, Q16"
+ },
+ {
+  "file": "scribd-set2-Q17",
+  "type": "multi",
+  "qnum": 17,
+  "stem": "Which of the following are key considerations when designing an AI application architecture?",
+  "options": [
+   "Latency requirements",
+   "Data security and privacy",
+   "Scalability and cost",
+   "The color scheme of the user interface"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Latency requirements",
+   "Data security and privacy",
+   "Scalability and cost"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Latency, security/privacy, and scalability/cost.",
+  "ref": "Scribd set 2, Q17"
+ },
+ {
+  "file": "scribd-set2-Q18",
+  "type": "multi",
+  "qnum": 18,
+  "stem": "The Huawei Cloud service that helps with \"continuous integration\" and \"continuous delivery\" for code is:",
+  "options": [
+   "DevCloud",
+   "OBS",
+   "ModelArts",
+   "FunctionGraph"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "DevCloud"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "DevCloud/CodeArts. Huawei's CodeArts services provide code lifecycle and CI/CD pipeline capabilities.",
+  "ref": "Scribd set 2, Q18"
+ },
+ {
+  "file": "scribd-set2-Q19",
+  "type": "multi",
+  "qnum": 19,
+  "stem": "Which of the following are examples of how pandas is used in a typical AI project workflow?",
+  "options": [
+   "Loading raw data from a CSV file",
+   "Cleaning and pre-processing data",
+   "Visualizing data using built-in plotting functions",
+   "Training a deep learning model directly"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Loading raw data from a CSV file",
+   "Cleaning and pre-processing data",
+   "Visualizing data using built-in plotting functions"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Load CSV data, clean/pre-process, and use plotting functions. pandas does not directly train deep-learning models.",
+  "ref": "Scribd set 2, Q19"
+ },
+ {
+  "file": "scribd-set2-Q20",
+  "type": "multi",
+  "qnum": 20,
+  "stem": "What are some benefits of using a requests library in Python for API calls?",
+  "options": [
+   "It simplifies the process of sending HTTP requests.",
+   "It can automatically handle authentication.",
+   "It makes it easier to handle different response formats.",
+   "It is faster than using NumPy for numerical operations."
+  ],
+  "answer_letters": "AC",
+  "answer_texts": [
+   "It simplifies the process of sending HTTP requests.",
+   "It makes it easier to handle different response formats."
+  ],
+  "flags": [
+   "disputed",
+   "outside_outline"
+  ],
+  "explanation": "Simplifies HTTP requests and response handling. Authentication must be configured/provided; requests does not automatically authenticate every API. (Answer keys disagree. Other view, doc-checked reviewer: \"It simplifies the process of sending HTTP requests.\" + \"It can automatically handle authentication.\" + \"It makes it easier to handle different response formats.\".)",
+  "ref": "Scribd set 2, Q20"
+ },
+ {
+  "file": "scribd-set2-Q21",
+  "type": "multi",
+  "qnum": 21,
+  "stem": "Which of the following are responsibilities of an MLOps engineer?",
+  "options": [
+   "Designing the model architecture",
+   "Building and maintaining automated pipelines",
+   "Monitoring model performance in production",
+   "Identifying and addressing model drift"
+  ],
+  "answer_letters": "BCD",
+  "answer_texts": [
+   "Building and maintaining automated pipelines",
+   "Monitoring model performance in production",
+   "Identifying and addressing model drift"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Build/maintain pipelines, monitor production performance, and detect/address drift. Model architecture design is not a universal MLOps engineer responsibility.",
+  "ref": "Scribd set 2, Q21"
+ },
+ {
+  "file": "scribd-set2-Q22",
+  "type": "multi",
+  "qnum": 22,
+  "stem": "A robust AI application architecture should be:",
+  "options": [
+   "Scalable",
+   "Secure",
+   "Highly available",
+   "Dependent on manual intervention"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Scalable",
+   "Secure",
+   "Highly available"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Scalable, secure, and highly available.",
+  "ref": "Scribd set 2, Q22"
+ },
+ {
+  "file": "scribd-set2-Q23",
+  "type": "multi",
+  "qnum": 23,
+  "stem": "In the context of MLOps, which of the following are methods to ensure \"reproducibility\"?",
+  "options": [
+   "Versioning datasets",
+   "Versioning model code and configurations",
+   "Documenting the training environment and dependencies",
+   "Manually creating new training jobs each time"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Versioning datasets",
+   "Versioning model code and configurations",
+   "Documenting the training environment and dependencies"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Version datasets, code/configuration, and environment/dependencies.",
+  "ref": "Scribd set 2, Q23"
+ },
+ {
+  "file": "scribd-set2-Q24",
+  "type": "multi",
+  "qnum": 24,
+  "stem": "Which of the following are types of access keys used for API authentication on Huawei Cloud?",
+  "options": [
+   "Access Key ID",
+   "Secret Access Key",
+   "API Key",
+   "Personal Access Token"
+  ],
+  "answer_letters": "AB",
+  "answer_texts": [
+   "Access Key ID",
+   "Secret Access Key"
+  ],
+  "flags": [
+   "disputed"
+  ],
+  "explanation": "Huawei Cloud access keys are an AK (Access Key ID) and SK (Secret Access Key) pair used to sign API requests. (Answer keys disagree. Other view, shared Scribd answer key: \"Access Key ID\" + \"Secret Access Key\" + \"API Key\".)",
+  "ref": "Scribd set 2, Q24"
+ },
+ {
+  "file": "scribd-set2-Q25",
+  "type": "multi",
+  "qnum": 25,
+  "stem": "Which of the following are key features of the Huawei HiLens SDK?",
+  "options": [
+   "Building and packaging a simple AI model",
+   "Deploying the model to a HiLens device",
+   "Running a full-scale deep learning training job",
+   "Monitoring the status of the edge device"
+  ],
+  "answer_letters": "ABD",
+  "answer_texts": [
+   "Building and packaging a simple AI model",
+   "Deploying the model to a HiLens device",
+   "Monitoring the status of the edge device"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Develop/package AI skills, deploy to HiLens devices, and monitor device/skill status through the HiLens toolchain/management environment. Full-scale model training is not an SDK function.",
+  "ref": "Scribd set 2, Q25"
+ },
+ {
+  "file": "scribd-set2-Q26",
+  "type": "multi",
+  "qnum": 26,
+  "stem": "What does an \"end-to-end\" AI application lifecycle refer to?",
+  "options": [
+   "The full process from data collection to model monitoring",
+   "The process of training a model only",
+   "The process of deploying a model to a production environment",
+   "The cycle of a user interacting with the application"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "The full process from data collection to model monitoring"
+  ],
+  "flags": [],
+  "explanation": "The full lifecycle from data collection/preparation through deployment and monitoring.",
+  "ref": "Scribd set 2, Q26"
+ },
+ {
+  "file": "scribd-set2-Q27",
+  "type": "multi",
+  "qnum": 27,
+  "stem": "Which of the following are important for securing your Huawei Cloud account?",
+  "options": [
+   "Using a strong password",
+   "Enabling Multi-Factor Authentication (MFA)",
+   "Not sharing your Access Key/Secret Key",
+   "Publishing your access keys in a public repository"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Using a strong password",
+   "Enabling Multi-Factor Authentication (MFA)",
+   "Not sharing your Access Key/Secret Key"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Strong password, MFA, and keeping AK/SK private.",
+  "ref": "Scribd set 2, Q27"
+ },
+ {
+  "file": "scribd-set2-Q28",
+  "type": "multi",
+  "qnum": 28,
+  "stem": "What is the purpose of a \"test set\" in machine learning?",
+  "options": [
+   "To train the model on a small portion of the data",
+   "To evaluate the model's performance on data it has never seen",
+   "To tune the model's hyper-parameters",
+   "To clean and pre-process the data before training"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "To evaluate the model's performance on data it has never seen"
+  ],
+  "flags": [],
+  "explanation": "Evaluate on data the model has not seen. Question Type Answer",
+  "ref": "Scribd set 2, Q28"
+ },
+ {
+  "file": "scribd-set2-Q29",
+  "type": "multi",
+  "qnum": 29,
+  "stem": "When using a Huawei Cloud API, what are some potential errors that you might encounter?",
+  "options": [
+   "Authentication failure (wrong AK/SK)",
+   "Rate limit exceeded",
+   "Incorrect input format",
+   "Disk space issues on your local machine"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Authentication failure (wrong AK/SK)",
+   "Rate limit exceeded",
+   "Incorrect input format"
+  ],
+  "flags": [],
+  "explanation": "Authentication failure, rate limiting, and invalid input. Local disk space is not a typical remote API response error.",
+  "ref": "Scribd set 2, Q29"
+ },
+ {
+  "file": "scribd-set2-Q30",
+  "type": "multi",
+  "qnum": 30,
+  "stem": "A well-architected AI solution should be:",
+  "options": [
+   "Cost-optimized",
+   "Reliable",
+   "Operationally excellent",
+   "Monolithic and difficult to update"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Cost-optimized",
+   "Reliable",
+   "Operationally excellent"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "Cost-optimized, reliable, and operationally excellent.",
+  "ref": "Scribd set 2, Q30"
+ },
+ {
+  "file": "scribd-set2-Q51",
+  "type": "tf",
+  "qnum": 51,
+  "stem": "The principle of least privilege dictates that users should have maximum access to all resources.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "least privilege means minimum necessary access, not maximum access.",
+  "ref": "Scribd set 2, Q51"
+ },
+ {
+  "file": "scribd-set2-Q52",
+  "type": "tf",
+  "qnum": 52,
+  "stem": "A confusion matrix is a good tool for evaluating the performance of a regression model.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [],
+  "explanation": "a confusion matrix is for classification, not regression evaluation. Question Type Answer",
+  "ref": "Scribd set 2, Q52"
+ },
+ {
+  "file": "scribd-set2-Q53",
+  "type": "tf",
+  "qnum": 53,
+  "stem": "ModelArts provides a managed CI/CD pipeline for automating the AI model lifecycle.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [
+   "disputed",
+   "outside_outline"
+  ],
+  "explanation": "ModelArts provides ML lifecycle tools/pipelines; Huawei CodeArts is the dedicated general CI/CD service. Do not confuse ML pipeline orchestration with a managed software CI/CD service. (Answer keys disagree. Other view, doc-checked reviewer: True.)",
+  "ref": "Scribd set 2, Q53"
+ },
+ {
+  "file": "scribd-set2-Q54",
+  "type": "tf",
+  "qnum": 54,
+  "stem": "Model drift occurs when the data distribution in production changes, causing the model to perform worse.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "explanation": "production data/distribution changes can reduce model performance.",
+  "ref": "Scribd set 2, Q54"
+ },
+ {
+  "file": "scribd-set2-Q55",
+  "type": "tf",
+  "qnum": 55,
+  "stem": "All Huawei Cloud APIs can be accessed using a RESTful API call.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [
+   "disputed"
+  ],
+  "explanation": "Huawei Cloud's open APIs are REST/HTTPS APIs. The absolute word 'All' adds slight doubt. (Answer keys disagree. Other view, shared Scribd answer key: False.)",
+  "ref": "Scribd set 2, Q55"
+ },
+ {
+  "file": "scribd-set2-Q56",
+  "type": "tf",
+  "qnum": 56,
+  "stem": "In an MLOps pipeline, model retraining should be triggered manually.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "retraining can and often should be triggered automatically by monitored conditions or pipeline events.",
+  "ref": "Scribd set 2, Q56"
+ },
+ {
+  "file": "scribd-set2-Q57",
+  "type": "tf",
+  "qnum": 57,
+  "stem": "A serverless function like FunctionGraph is ideal for long-running, CPUintensive tasks.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "FunctionGraph is designed for event-driven functions, not long-running CPU-intensive workloads.",
+  "ref": "Scribd set 2, Q57"
+ },
+ {
+  "file": "scribd-set2-Q58",
+  "type": "tf",
+  "qnum": 58,
+  "stem": "A well-architected AI solution should prioritize performance over security.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "security is a core design requirement alongside performance.",
+  "ref": "Scribd set 2, Q58"
+ },
+ {
+  "file": "scribd-set2-Q59",
+  "type": "tf",
+  "qnum": 59,
+  "stem": "The Huawei HiLens service is an example of a serverless AI solution.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "HiLens is an edge AI development/deployment service, not a serverless compute service.",
+  "ref": "Scribd set 2, Q59"
+ },
+ {
+  "file": "scribd-set2-Q60",
+  "type": "tf",
+  "qnum": 60,
+  "stem": "The IAM service helps you manage your budget and billing on Huawei Cloud.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [
+   "outside_outline"
+  ],
+  "explanation": "IAM manages identities, permissions, and access, not budgets/billing.",
+  "ref": "Scribd set 2, Q60"
+ }
+]

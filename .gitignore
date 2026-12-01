@@ -6,3 +6,6 @@ __pycache__/
 .venv/
 venv/
 .env
+
+# Raw source material (PDFs, screenshots, internal outline) - never publish
+New source data/

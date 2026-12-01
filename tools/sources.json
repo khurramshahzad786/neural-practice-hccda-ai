@@ -1,0 +1,33 @@
+{
+  "_about": "Question sources. trust: 1 = official answers (always wins), higher = less authoritative. A question found in several sources belongs to the most trusted one and lists the others in also_in.",
+  "sources": [
+    {
+      "key": "huawei",
+      "name": "Huawei Practice Exam",
+      "description": "Questions from the HCCDA-AI exam on Huawei Talent, with the official answer shown on the exam review screen.",
+      "answers": "Official Huawei answers",
+      "trust": 1
+    },
+    {
+      "key": "portal",
+      "name": "Online Practice Portal",
+      "description": "Single-answer questions from an online HCCDA-AI practice portal, each with the portal's explanation and course-day reference.",
+      "answers": "Answers and explanations from the portal",
+      "trust": 2
+    },
+    {
+      "key": "scribd",
+      "name": "Scribd Practice Set",
+      "description": "Two 60-question practice sets shared on Scribd (fill-in-the-blank and matching items not included). The original has no answer key.",
+      "answers": "Unofficial answers: three answer keys compared (one written blind and checked against Huawei Cloud docs); disputed items flagged",
+      "trust": 3
+    },
+    {
+      "key": "teacher",
+      "name": "Teacher Practice Set",
+      "description": "Teacher-provided practice questions with an unofficial answer key.",
+      "answers": "Unofficial teacher answer key",
+      "trust": 4
+    }
+  ]
+}

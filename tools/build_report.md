@@ -1,22 +1,35 @@
 # Build report
 
-- Screenshots transcribed: 905
-- Question groups (after de-duplication): 30
-- Unique questions in bank: 30
-- Answer conflicts (resolved by majority vote): 0
-- Unresolved (excluded from bank): 0
-- Non-question / unknown screenshots: 2
+- Records per source: Huawei Practice Exam 905, Online Practice Portal 108, Scribd Practice Set 80, Teacher Practice Set 30
+- Question groups after de-duplication: 208
+- Unique questions in bank: 208
+- Answer conflicts inside a source (majority vote used): 0
+- Cross-source disagreements (most trusted source used): 1
+- Unresolved (excluded): 0
+- Non-question screenshots: 2
 
-## Answer conflicts
+## Cross-source disagreements
+
+- John believes that in terms of knowledge representation, the concept of a cat can be represented by a “cat nod
+  - Huawei Practice Exam (used): ['symbolism']
+  - Teacher Practice Set (teacher-single-12): ['Connectionism']
+
+## Answer conflicts inside a source
 
 
 ## Unresolved
 
 
-## Unknown screenshots
+## Disputed answers (no official key; keys disagreed)
 
-- 4.5.png: ['not_a_question']
-- Screenshot 2026-11-30 120612.png: ['not_a_question']
+- S029: What are some benefits of using a requests library in Python for API calls?
+- S036: What are some of the steps involved in "error analysis" for a machine learning model?
+- S041: When performing a requirement analysis, what would you consider when determining if a project is sui
+- S058: Which of the following are types of access keys used for API authentication on Huawei Cloud?
+- S067: All Huawei Cloud APIs can be accessed using a RESTful API call.
+- S073: ModelArts provides a managed CI/CD pipeline for automating the AI model lifecycle.
 
-## Questions seen in only one screenshot (verify these first)
+## Non-question screenshots
 
+- 4.5.png
+- Screenshot 2026-11-30 120612.png
