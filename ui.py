@@ -86,22 +86,44 @@ def _keep_theme() -> None:
     s.theme_mode = s.theme_switch
 
 
-def page_header(title: str, subtitle: str = "", crumb: str = "") -> None:
-    """Page title on the left, light/dark switch on the right."""
-    with st.container(key="page_head"):
-        left, right = st.columns([5, 1], vertical_alignment="center")
-        crumb_html = f'<div class="np-crumb">{esc(crumb)}</div>' if crumb else ""
-        sub_html = f'<p class="np-sub">{esc(subtitle)}</p>' if subtitle else ""
-        left.markdown(f'{crumb_html}<h2 class="np-title">{esc(title)}</h2>{sub_html}', unsafe_allow_html=True)
-        with right:
+def _top_search() -> None:
+    s = L.ss()
+    query = (s.get("top_search") or "").strip()
+    s.top_search = ""
+    if query:
+        s.bank_q = query  # the Question Bank search box picks this up
+        s.goto = "bank"
+
+
+def top_bar(section: str = "") -> None:
+    """App header shown on every page: app name and section, search, AI Tutor status, light/dark switch."""
+    s = L.ss()
+    with st.container(key="row_topbar"):
+        c1, c2, c3, c4 = st.columns([3.2, 3, 1.6, 1], vertical_alignment="center")
+        crumb = f'<span class="sep">/</span><span class="sec">{esc(section)}</span>' if section else ""
+        c1.markdown(f'<div class="np-topbrand">{icon("school")}<b>{APP_NAME}</b>{crumb}</div>',
+                    unsafe_allow_html=True)
+        c2.text_input("Search", key="top_search", placeholder="Search questions, topics…", on_change=_top_search,
+                      label_visibility="collapsed", icon=":material/search:")
+        tutor_on = bool(s.get("tutor_key"))
+        c3.markdown(f'<div class="np-tutorstatus {"on" if tutor_on else ""}">{icon("smart_toy")}'
+                    f'{"AI Tutor connected" if tutor_on else "AI Tutor offline"}</div>', unsafe_allow_html=True)
+        with c4:
             theme_switch()
+
+
+def page_header(title: str, subtitle: str = "", crumb: str = "") -> None:
+    """Top app header, then the page title and subtitle."""
+    top_bar(crumb or title)
+    with st.container(key="page_head"):
+        sub_html = f'<p class="np-sub">{esc(subtitle)}</p>' if subtitle else ""
+        st.markdown(f'<h2 class="np-title">{esc(title)}</h2>{sub_html}', unsafe_allow_html=True)
 
 
 def theme_switch() -> None:
     """The light/dark control. Call once per page run."""
     current = theme() if theme() in ("light", "dark") else "light"
-    if L.ss().get("theme_switch") != current:
-        L.ss().theme_switch = current
+    L.ss().theme_switch = current  # re-set every run: page changes recreate the widget
     with st.container(key="theme_box"):
         st.segmented_control("Theme", ["light", "dark"], key="theme_switch", on_change=_keep_theme,
                              format_func={"light": ":material/light_mode:", "dark": ":material/dark_mode:"}.get,

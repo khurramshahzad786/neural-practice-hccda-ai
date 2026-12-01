@@ -292,6 +292,15 @@ def test_bookmarks_and_question_bank_search():
     assert [i["qid"] for i in at.session_state.exam] == [qid]
 
 
+def test_top_bar_on_every_page_and_search_opens_question_bank():
+    for page in MENU:
+        assert "np-topbrand" in page_text(app(page))
+    at = app("dashboard")
+    stay(at).text_input(key="top_search").input("ModelArts").run()
+    assert at.session_state["_page"] == "bank" and at.session_state["bank_q"] == "ModelArts"
+    assert any(b.key and b.key.startswith("bank_bm_") for b in at.button)
+
+
 def test_theme_modes():
     assert "--np-bg:#060b16" in page_text(app(theme_mode="dark"))
     assert "prefers-color-scheme: dark" in page_text(app(theme_mode="system"))

@@ -53,7 +53,7 @@ if target in PAGES and (target in MENU or target in session):
 current = next((k for k, p in PAGES.items() if p.url_path == nav.url_path), "dashboard")
 if L.ss().get("_page") not in (None, current):
     # On phones, close the sidebar after a page change (Streamlit leaves it open over the content).
-    with st.container(key="sb_autoclose"):
+    with st.sidebar, st.container(key="sb_autoclose"):  # in the sidebar so it never shifts the page layout
         st.iframe(f"""<script>/* {current} */
           setTimeout(() => {{
             const w = window.parent, d = w.document, bar = d.querySelector('section[data-testid="stSidebar"]');

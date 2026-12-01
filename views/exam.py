@@ -7,7 +7,7 @@ import streamlit as st
 import logic as L
 import ui
 
-FILTERS = {"all": "All", "answered": "Done", "flagged": "Flagged", "open": "Left"}
+FILTERS = {"all": "All", "answered": "Done", "flagged": "Flag", "open": "Left"}
 
 
 def go(page: str) -> None:
@@ -47,7 +47,7 @@ def countdown() -> None:
 def header(pos: int, total: int) -> None:
     s = L.ss()
     with st.container(key="row_exam_head"):
-        c1, c2, c3, c4, c5, c6 = st.columns([4, 2, 0.9, 0.9, 1.4, 1.5], vertical_alignment="center")
+        c1, c2, c3, c4, c5 = st.columns([4.6, 2, 0.8, 0.8, 1.4], vertical_alignment="center")
         mode = "Mock exam" if L.is_mock() else "Practice mode"
         c1.markdown(f'<div class="np-examtitle"><b>{ui.esc(s.exam_title)}</b><small>{mode} · Question {pos + 1} '
                     f'of {total}</small></div>', unsafe_allow_html=True)
@@ -61,8 +61,6 @@ def header(pos: int, total: int) -> None:
                   on_click=toggle_big)
         c5.button("Submit" if L.is_mock() else "Finish", key=f"fn_{s.run}", on_click=L.finish,
                   help="End the exam and see your score (unanswered questions count as wrong)")
-        with c6:
-            ui.theme_switch()
     answered = len(s.answers)
     st.progress(answered / total, text=f"{answered} of {total} answered · {round(100 * answered / total)}%")
 
@@ -139,11 +137,12 @@ def _count(flt: str, total: int) -> int:
 def render() -> None:
     s = L.ss()
     if s.get("stage") != "exam" or not s.get("exam"):
-        ui.page_header("Exam", crumb="Practice Exams")
+        ui.page_header("Exam", crumb="Current Exam")
         ui.empty_state("assignment", "No exam in progress", "Start one from Practice Exams or Mock Exams.")
         st.button("Go to Practice Exams", key="exam_go_practice", type="primary", on_click=go, args=("practice",))
         return
     total, pos = len(s.exam), s.idx
+    ui.top_bar("Current Exam")
     header(pos, total)
     main, side = st.columns([2.3, 1], gap="large")
     with main:
