@@ -138,9 +138,12 @@ div[data-testid="stButton"] button p{font-size:1rem}
 /* section bar under the hero */
 .st-key-section_bar{margin-top:6px}
 .st-key-section_bar [data-testid="stButtonGroup"] [role="radiogroup"]{background:var(--np-card);border:1px solid var(--np-line);
-  border-radius:14px;padding:4px;gap:4px;flex-wrap:wrap}
+  border-radius:14px;padding:4px;gap:4px;flex-wrap:nowrap !important;overflow-x:auto;scrollbar-width:none;width:100%}
+.st-key-section_bar [data-testid="stButtonGroup"] [role="radiogroup"]::-webkit-scrollbar{display:none}
+/* one row: tabs share the width on desktop, and the row scrolls sideways on narrow phones */
 .st-key-section_bar [data-testid="stButtonGroup"] button{border:none !important;border-radius:10px !important;min-height:38px;
-  flex:1 1 auto;background:transparent;color:var(--np-ink2)}
+  flex:1 0 auto;padding:0 .7rem !important;white-space:nowrap;background:transparent;color:var(--np-ink2)}
+.st-key-section_bar [data-testid="stButtonGroup"] button p{font-size:.9rem;white-space:nowrap}
 .st-key-section_bar [data-testid="stButtonGroup"] button[aria-checked="true"]{background:linear-gradient(90deg,var(--np-brand),var(--np-brand2)) !important}
 .st-key-section_bar [data-testid="stButtonGroup"] button[aria-checked="true"] p{color:#fff !important;font-weight:700}
 .st-key-section_bar [data-testid="stWidgetLabel"] p{font-weight:700;color:var(--np-ink);font-size:1rem}
@@ -169,6 +172,8 @@ div[data-testid="stButton"] button p{font-size:1rem}
   .st-key-theme_switch_page{top:54px;right:13px}
   .np-hero h1{padding-right:0}
   .np-hero-brand{padding-right:96px}
+  /* hint that the one-row section bar scrolls sideways */
+  .st-key-section_bar [role="radiogroup"]{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
   .np-stats{grid-template-columns:repeat(2,1fr)}
   .np-q{padding:14px 14px 10px}.np-q .text{font-size:1rem}
   .np-score{justify-content:center;text-align:center}

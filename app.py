@@ -163,7 +163,7 @@ def view_home() -> None:
         L.ss().section_pick = options[0]
     with st.container(key="section_bar"):
         st.segmented_control("Choose a question source", options, key="section_pick", on_change=keep_section,
-                             format_func=lambda k: "🎯 Custom mix" if k == "custom" else SHORT_NAME.get(k, k),
+                             format_func=lambda k: "🎯 Mix" if k == "custom" else SHORT_NAME.get(k, k),
                              width="stretch")
     pick = L.ss().section_pick
     L.ss()._last_section = pick
