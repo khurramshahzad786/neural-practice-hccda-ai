@@ -1,0 +1,8 @@
+# Source screenshots are large (~120 MB) and only needed to rebuild questions.json
+Questions/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env

@@ -1,0 +1,1150 @@
+[
+ {
+  "file": "Screenshot 2026-11-29 132627.png",
+  "type": "single",
+  "qnum": 7,
+  "points": 3,
+  "stem": "ModelArts is a one-stop development platform for AI developers. It supports major open-source AI development frameworks such as TensorFlow, PyTorch, and MindSpore, and allows developers to use self-developed algorithm frameworks. Which of the following Huawei-developed AI frameworks is supported by ModelArts?",
+  "options": [
+   "PyTorch",
+   "TensorFlow",
+   "MindSpore",
+   "PaddlePaddle"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "MindSpore"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132632.png",
+  "type": "single",
+  "qnum": 8,
+  "points": null,
+  "stem": "Dirty data refers to data in a dataset that does not comply with pre-defined formats or is misleading in some way. Examples of dirty data include incorrect, missing, or duplicate values, which may have a negative impact on the results of data analysis and modeling. For example, duplicate records in a subscriber database may lead to the incorrect interpretation of subscriber data. Which of the following methods can be used to handle dirty data?",
+  "options": [
+   "Model parameter tuning",
+   "Data cleaning",
+   "Feature extraction",
+   "Feature selection"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Data cleaning"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132637.png",
+  "type": "single",
+  "qnum": 9,
+  "points": null,
+  "stem": "Computer vision technologies can be used to fix blurry old photos. Which of the following computer vision technologies is used in this scenario?",
+  "options": [
+   "Super-resolution reconstruction",
+   "Image repair",
+   "Object detection",
+   "Image segmentation"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Super-resolution reconstruction"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132645.png",
+  "type": "single",
+  "qnum": 10,
+  "points": null,
+  "stem": "John believes that in terms of knowledge representation, the concept of a cat can be represented by a \"cat node\" or a group of nodes that represent the attributes of cats, for example, \"two eyes\", \"four legs\", and \"fluffy\". Which of the following AI schools does John most likely belong to?",
+  "options": [
+   "Symbolism",
+   "Connectionism",
+   "Behaviorism",
+   "Cognitivism"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Symbolism"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132651.png",
+  "type": "single",
+  "qnum": 11,
+  "points": 3,
+  "stem": "Which of the following architecture can unify multi-modal data such as images, texts, videos, and audios?",
+  "options": [
+   "CNN",
+   "RNN",
+   "Transformer",
+   "GAN"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Transformer"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132657.png",
+  "type": "single",
+  "qnum": 12,
+  "points": null,
+  "stem": "Which of the following is not a benefit of AI for creative industries?",
+  "options": [
+   "New job types",
+   "Less cross-domain cooperation opportunities",
+   "Faster content iteration",
+   "Reduced repetitive work"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Less cross-domain cooperation opportunities"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132703.png",
+  "type": "multi",
+  "qnum": 13,
+  "points": null,
+  "stem": "A company intends to adopt the AI development framework MindSpore for its development needs. Consequently, the company requires suitable computing devices. Which of the following options would be appropriate for purchase?",
+  "options": [
+   "Ascend NPU",
+   "CPU",
+   "GPU",
+   "TPU"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Ascend NPU",
+   "CPU",
+   "GPU"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132713.png",
+  "type": "multi",
+  "qnum": 14,
+  "points": null,
+  "stem": "Huawei Pangu models have created a novel business model for industrial-scale AI development. They are both versatile and adaptable to a wide array of industries and scenarios. Which of the following layers are included in the hierarchical architecture of Pangu models?",
+  "options": [
+   "L0 foundation models",
+   "L1 industry-specific models",
+   "L2 scenario-specific models",
+   "L3 domain-specific models"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "L0 foundation models",
+   "L1 industry-specific models",
+   "L2 scenario-specific models"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132726.png",
+  "type": "multi",
+  "qnum": 15,
+  "points": null,
+  "stem": "Which of the following can be used to manage training jobs in ModelArts?",
+  "options": [
+   "Console",
+   "Jupyter notebook",
+   "Command line tool",
+   "DevEco Studio"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Console",
+   "Jupyter notebook",
+   "Command line tool"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132731.png",
+  "type": "multi",
+  "qnum": 16,
+  "points": 4,
+  "stem": "In formal conferences and lectures, Natural Language Processing (NLP) and speech recognition technologies can be used to automatically convert speeches into text and generate an abstract containing key meeting information. Which of the following AI technologies are used in this scenario?",
+  "options": [
+   "Speech synthesis",
+   "Text abstract",
+   "Speech recognition",
+   "Public opinion analysis"
+  ],
+  "answer_letters": "BC",
+  "answer_texts": [
+   "Text abstract",
+   "Speech recognition"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132737.png",
+  "type": "multi",
+  "qnum": 17,
+  "points": null,
+  "stem": "The self-attention mechanism is a core component of the Transformer architecture. Which of the following statements about this mechanism are true?",
+  "options": [
+   "It enables the model to capture dependencies between different positions in a sequence, regardless of distance.",
+   "It works by computing attention weights that determine how strongly each element in a sequence relates to every other element.",
+   "It can reduce model complexity.",
+   "It cannot capture long-range dependencies in the input."
+  ],
+  "answer_letters": "AB",
+  "answer_texts": [
+   "It enables the model to capture dependencies between different positions in a sequence, regardless of distance.",
+   "It works by computing attention weights that determine how strongly each element in a sequence relates to every other element."
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132743.png",
+  "type": "multi",
+  "qnum": 18,
+  "points": null,
+  "stem": "Which of the following are key factors that affect the quality of generated images?",
+  "options": [
+   "Resolution of sampling in the latent space",
+   "Step size of the denoising scheduler",
+   "UI design of the prompt text box",
+   "Prompt content"
+  ],
+  "answer_letters": "ABD",
+  "answer_texts": [
+   "Resolution of sampling in the latent space",
+   "Step size of the denoising scheduler",
+   "Prompt content"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132748.png",
+  "type": "multi",
+  "qnum": 19,
+  "points": null,
+  "stem": "Which of the following components are part of Huawei's full-stack AI solution?",
+  "options": [
+   "ModelArts",
+   "MindSpore",
+   "CANN",
+   "Kunpeng"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "ModelArts",
+   "MindSpore",
+   "CANN"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132753.png",
+  "type": "multi",
+  "qnum": 20,
+  "points": null,
+  "stem": "Which of the following are advantages of diffusion models over generative adversarial networks (GANs)?",
+  "options": [
+   "Higher diversity of generated samples",
+   "More stable training processes",
+   "Faster generation",
+   "Lower video memory usage"
+  ],
+  "answer_letters": "AB",
+  "answer_texts": [
+   "Higher diversity of generated samples",
+   "More stable training processes"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132758.png",
+  "type": "multi",
+  "qnum": 21,
+  "points": null,
+  "stem": "Which of the following technologies can be used for edge model optimization?",
+  "options": [
+   "Selection of a more appropriate optimizer",
+   "Network distillation",
+   "Model pruning",
+   "Model quantization"
+  ],
+  "answer_letters": "BCD",
+  "answer_texts": [
+   "Network distillation",
+   "Model pruning",
+   "Model quantization"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132804.png",
+  "type": "tf",
+  "qnum": 22,
+  "points": null,
+  "stem": "Huawei's all-scenario AI solution can be deployed in all kinds of environments, including public cloud, private clouds, various forms of edge computing, industrial IoT devices, and consumer devices.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132808.png",
+  "type": "tf",
+  "qnum": 23,
+  "points": 3,
+  "stem": "AI will completely replace humans in creative industries.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132813.png",
+  "type": "tf",
+  "qnum": 24,
+  "points": null,
+  "stem": "ModelArts is a one-stop AI development platform that supports AI lifecycle development, including data processing and model training, management, and deployment. ModelArts also provides AI Gallery, which allows developers to share their models with others, promoting cooperation and knowledge sharing.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132820.png",
+  "type": "tf",
+  "qnum": 25,
+  "points": null,
+  "stem": "Huawei Cloud Smart Document Analysis can extract key-value pairs, recognize tables, and analyze layouts from any document image containing structured information, and return analysis results in parallel. This function is mainly built on Huawei Cloud Optical Character Recognition (OCR).",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132826.png",
+  "type": "tf",
+  "qnum": 26,
+  "points": 3,
+  "stem": "The core innovation of the zero convolution layer is the initialized random values for parameters.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132831.png",
+  "type": "tf",
+  "qnum": 27,
+  "points": 3,
+  "stem": "The problem abstraction in the requirement analysis prior to AI application development refers to abstracting, modeling, and converting real-world problems into problems that can be solved by AI.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132836.png",
+  "type": "tf",
+  "qnum": 28,
+  "points": null,
+  "stem": "Machine learning and deep learning are two independent branches of AI. They use different theories to implement AI.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132842.png",
+  "type": "tf",
+  "qnum": 29,
+  "points": 3,
+  "stem": "An L2 scenario-specific model is a fine-tuned version of a domain-specific model, adapted for a specific task using a curated, labeled dataset.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 132849.png",
+  "type": "tf",
+  "qnum": 30,
+  "points": 3,
+  "stem": "After data cleaning is complete, further analysis and understanding of the data are needed in order to select the appropriate data for model training and iteration. This is an important step in AI application development. Understanding data can be divided into two tasks: sample distribution analysis and negative sample analysis.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133016.png",
+  "type": "single",
+  "qnum": 1,
+  "points": null,
+  "stem": "Which of the following architecture can unify multi-modal data such as images, texts, videos, and audios?",
+  "options": [
+   "CNN",
+   "RNN",
+   "Transformer",
+   "GAN"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Transformer"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133021.png",
+  "type": "single",
+  "qnum": 2,
+  "points": null,
+  "stem": "In the context of financial management in a company, employees often pay for business travel expenses such as airfare and hotel accommodation, and then seek reimbursement based on the invoices issued. However, filling out reimbursement forms and printing and pasting invoices can often consume employees' normal work hours. As a digitalization engineer for the company's financial processes, which Huawei Cloud AI service can be used to optimize the financial reimbursement process?",
+  "options": [
+   "Image Recognition",
+   "Image Search",
+   "Optical Character Recognition (OCR)",
+   "Speech Interaction Service (SIS)"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Optical Character Recognition (OCR)"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133026.png",
+  "type": "single",
+  "qnum": 3,
+  "points": 3,
+  "stem": "Which of the following is the direct function of a trainable copy in ControlNet?",
+  "options": [
+   "Replacing the original model for inference",
+   "Dynamically adjusting the input data distribution",
+   "Learning the condition control signal and generating an adjustment vector",
+   "Reducing the number of model parameters"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Learning the condition control signal and generating an adjustment vector"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133030.png",
+  "type": "single",
+  "qnum": 4,
+  "points": null,
+  "stem": "John believes that in terms of knowledge representation, the concept of a cat can be represented by a \"cat node\" or a group of nodes that represent the attributes of cats, for example, \"two eyes\", \"four legs\", and \"fluffy\". Which of the following AI schools does John most likely belong to?",
+  "options": [
+   "Symbolism",
+   "Connectionism",
+   "Behaviorism",
+   "Cognitivism"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Symbolism"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133036.png",
+  "type": "single",
+  "qnum": 5,
+  "points": null,
+  "stem": "What is the main function of timestep guidance during denoising?",
+  "options": [
+   "Adding noise",
+   "Reducing noise",
+   "Adding and reducing noise at the same time",
+   "Providing timestep information to optimize denoising"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Providing timestep information to optimize denoising"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133042.png",
+  "type": "single",
+  "qnum": 6,
+  "points": null,
+  "stem": "ModelArts is a one-stop development platform for AI developers. It supports major open-source AI development frameworks such as TensorFlow, PyTorch, and MindSpore, and allows developers to use self-developed algorithm frameworks. Which of the following Huawei-developed AI frameworks is supported by ModelArts?",
+  "options": [
+   "PyTorch",
+   "TensorFlow",
+   "MindSpore",
+   "PaddlePaddle"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "MindSpore"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133049.png",
+  "type": "single",
+  "qnum": 7,
+  "points": null,
+  "stem": "If constraints cannot be set during the inference phase, we need to try to cover as many feature factors and use cases as possible during the training phase, so that we can identify all factors that may impact model performance while still in the training phase. For this purpose, which of the following can be used to improve the robustness and generalization performance of a model?",
+  "options": [
+   "Scenario (use case) analysis",
+   "Evaluation metrics",
+   "Data/dataset construction",
+   "Solution development"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Data/dataset construction"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133053.png",
+  "type": "single",
+  "qnum": 8,
+  "points": null,
+  "stem": "Which of the following capabilities is beyond the scope of today's state-of-the-art AI foundation models?",
+  "options": [
+   "Text understanding",
+   "Text generation",
+   "Protein structure prediction",
+   "Replacing 90% of human work"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Replacing 90% of human work"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133058.png",
+  "type": "single",
+  "qnum": 9,
+  "points": null,
+  "stem": "Dirty data refers to data in a dataset that does not comply with pre-defined formats or is misleading in some way. Examples of dirty data include incorrect, missing, or duplicate values, which may have a negative impact on the results of data analysis and modeling. For example, duplicate records in a subscriber database may lead to the incorrect interpretation of subscriber data. Which of the following methods can be used to handle dirty data?",
+  "options": [
+   "Model parameter tuning",
+   "Data cleaning",
+   "Feature extraction",
+   "Feature selection"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Data cleaning"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133103.png",
+  "type": "single",
+  "qnum": 10,
+  "points": null,
+  "stem": "Which of the following is the key component for the fusion of image and text features?",
+  "options": [
+   "Convolutional layer",
+   "Cross-attention layer",
+   "Pooling layer",
+   "Fully connected layer"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Cross-attention layer"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133108.png",
+  "type": "single",
+  "qnum": 11,
+  "points": 3,
+  "stem": "Which of the following is not a benefit of AI for creative industries?",
+  "options": [
+   "New job types",
+   "Less cross-domain cooperation opportunities",
+   "Faster content iteration",
+   "Reduced repetitive work"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Less cross-domain cooperation opportunities"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133113.png",
+  "type": "single",
+  "qnum": 12,
+  "points": null,
+  "stem": "Computer vision technologies can be used to fix blurry old photos. Which of the following computer vision technologies is used in this scenario?",
+  "options": [
+   "Super-resolution reconstruction",
+   "Image repair",
+   "Object detection",
+   "Image segmentation"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Super-resolution reconstruction"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133119.png",
+  "type": "multi",
+  "qnum": 13,
+  "points": null,
+  "stem": "Which of the following components are part of Huawei's full-stack AI solution?",
+  "options": [
+   "ModelArts",
+   "MindSpore",
+   "CANN",
+   "Kunpeng"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "ModelArts",
+   "MindSpore",
+   "CANN"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133128.png",
+  "type": "multi",
+  "qnum": 14,
+  "points": 4,
+  "stem": "Which of the following are advantages of diffusion models over generative adversarial networks (GANs)?",
+  "options": [
+   "Higher diversity of generated samples",
+   "More stable training processes",
+   "Faster generation",
+   "Lower video memory usage"
+  ],
+  "answer_letters": "AB",
+  "answer_texts": [
+   "Higher diversity of generated samples",
+   "More stable training processes"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133133.png",
+  "type": "multi",
+  "qnum": 15,
+  "points": null,
+  "stem": "Which of the following are key factors that affect the quality of generated images?",
+  "options": [
+   "Resolution of sampling in the latent space",
+   "Step size of the denoising scheduler",
+   "UI design of the prompt text box",
+   "Prompt content"
+  ],
+  "answer_letters": "ABD",
+  "answer_texts": [
+   "Resolution of sampling in the latent space",
+   "Step size of the denoising scheduler",
+   "Prompt content"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133144.png",
+  "type": "multi",
+  "qnum": 16,
+  "points": 4,
+  "stem": "Huawei Pangu models have created a novel business model for industrial-scale AI development. They are both versatile and adaptable to a wide array of industries and scenarios. Which of the following layers are included in the hierarchical architecture of Pangu models?",
+  "options": [
+   "L0 foundation models",
+   "L1 industry-specific models",
+   "L2 scenario-specific models",
+   "L3 domain-specific models"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "L0 foundation models",
+   "L1 industry-specific models",
+   "L2 scenario-specific models"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133153.png",
+  "type": "multi",
+  "qnum": 17,
+  "points": 4,
+  "stem": "Which of the following can be used to manage training jobs in ModelArts?",
+  "options": [
+   "Console",
+   "Jupyter notebook",
+   "Command line tool",
+   "DevEco Studio"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Console",
+   "Jupyter notebook",
+   "Command line tool"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133158.png",
+  "type": "multi",
+  "qnum": 18,
+  "points": null,
+  "stem": "In formal conferences and lectures, Natural Language Processing (NLP) and speech recognition technologies can be used to automatically convert speeches into text and generate an abstract containing key meeting information. Which of the following AI technologies are used in this scenario?",
+  "options": [
+   "Speech synthesis",
+   "Text abstract",
+   "Speech recognition",
+   "Public opinion analysis"
+  ],
+  "answer_letters": "BC",
+  "answer_texts": [
+   "Text abstract",
+   "Speech recognition"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133202.png",
+  "type": "multi",
+  "qnum": 19,
+  "points": null,
+  "stem": "Which of the following technologies can be used for edge model optimization?",
+  "options": [
+   "Selection of a more appropriate optimizer",
+   "Network distillation",
+   "Model pruning",
+   "Model quantization"
+  ],
+  "answer_letters": "BCD",
+  "answer_texts": [
+   "Network distillation",
+   "Model pruning",
+   "Model quantization"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133207.png",
+  "type": "multi",
+  "qnum": 20,
+  "points": 4,
+  "stem": "A company intends to adopt the AI development framework MindSpore for its development needs. Consequently, the company requires suitable computing devices. Which of the following options would be appropriate for purchase?",
+  "options": [
+   "Ascend NPU",
+   "CPU",
+   "GPU",
+   "TPU"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Ascend NPU",
+   "CPU",
+   "GPU"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133212.png",
+  "type": "multi",
+  "qnum": 21,
+  "points": null,
+  "stem": "The self-attention mechanism is a core component of the Transformer architecture. Which of the following statements about this mechanism are true?",
+  "options": [
+   "It enables the model to capture dependencies between different positions in a sequence, regardless of distance.",
+   "It works by computing attention weights that determine how strongly each element in a sequence relates to every other element.",
+   "It can reduce model complexity.",
+   "It cannot capture long-range dependencies in the input."
+  ],
+  "answer_letters": "AB",
+  "answer_texts": [
+   "It enables the model to capture dependencies between different positions in a sequence, regardless of distance.",
+   "It works by computing attention weights that determine how strongly each element in a sequence relates to every other element."
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133216.png",
+  "type": "tf",
+  "qnum": 22,
+  "points": null,
+  "stem": "Huawei Cloud Smart Document Analysis can extract key-value pairs, recognize tables, and analyze layouts from any document image containing structured information, and return analysis results in parallel. This function is mainly built on Huawei Cloud Optical Character Recognition (OCR).",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133220.png",
+  "type": "tf",
+  "qnum": 23,
+  "points": 3,
+  "stem": "The core innovation of the zero convolution layer is the initialized random values for parameters.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133225.png",
+  "type": "tf",
+  "qnum": 24,
+  "points": 3,
+  "stem": "An L2 scenario-specific model is a fine-tuned version of a domain-specific model, adapted for a specific task using a curated, labeled dataset.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133230.png",
+  "type": "tf",
+  "qnum": 25,
+  "points": 3,
+  "stem": "The problem abstraction in the requirement analysis prior to AI application development refers to abstracting, modeling, and converting real-world problems into problems that can be solved by AI.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133236.png",
+  "type": "tf",
+  "qnum": 26,
+  "points": 3,
+  "stem": "After data cleaning is complete, further analysis and understanding of the data are needed in order to select the appropriate data for model training and iteration. This is an important step in AI application development. Understanding data can be divided into two tasks: sample distribution analysis and negative sample analysis.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133240.png",
+  "type": "tf",
+  "qnum": 27,
+  "points": null,
+  "stem": "Machine learning and deep learning are two independent branches of AI. They use different theories to implement AI.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133246.png",
+  "type": "tf",
+  "qnum": 28,
+  "points": null,
+  "stem": "AI will completely replace humans in creative industries.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133255.png",
+  "type": "tf",
+  "qnum": 29,
+  "points": 3,
+  "stem": "Huawei's all-scenario AI solution can be deployed in all kinds of environments, including public cloud, private clouds, various forms of edge computing, industrial IoT devices, and consumer devices.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-29 133259.png",
+  "type": "tf",
+  "qnum": 30,
+  "points": 3,
+  "stem": "ModelArts is a one-stop AI development platform that supports AI lifecycle development, including data processing and model training, management, and deployment. ModelArts also provides AI Gallery, which allows developers to share their models with others, promoting cooperation and knowledge sharing.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-30 120612.png",
+  "type": "unknown",
+  "qnum": null,
+  "points": null,
+  "stem": "",
+  "options": [],
+  "answer_letters": null,
+  "answer_texts": [],
+  "flags": [
+   "not_a_question"
+  ],
+  "figure_note": "Google search results page about Windows 10 Snipping Tool screenshot auto-save; not an exam question."
+ },
+ {
+  "file": "Screenshot 2026-11-30 120702.png",
+  "type": "single",
+  "qnum": 1,
+  "points": null,
+  "stem": "Which of the following is the key component for the fusion of image and text features?",
+  "options": [
+   "Convolutional layer",
+   "Cross-attention layer",
+   "Pooling layer",
+   "Fully connected layer"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Cross-attention layer"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-30 120715.png",
+  "type": "single",
+  "qnum": 2,
+  "points": 3,
+  "stem": "John believes that in terms of knowledge representation, the concept of a cat can be represented by a \"cat node\" or a group of nodes that represent the attributes of cats, for example, \"two eyes\", \"four legs\", and \"fluffy\". Which of the following AI schools does John most likely belong to?",
+  "options": [
+   "Symbolism",
+   "Connectionism",
+   "Behaviorism",
+   "Cognitivism"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Symbolism"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-30 120737.png",
+  "type": "single",
+  "qnum": 3,
+  "points": null,
+  "stem": "Which of the following capabilities is beyond the scope of today's state-of-the-art AI foundation models?",
+  "options": [
+   "Text understanding",
+   "Text generation",
+   "Protein structure prediction",
+   "Replacing 90% of human work"
+  ],
+  "answer_letters": "D",
+  "answer_texts": [
+   "Replacing 90% of human work"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-30 120753.png",
+  "type": "single",
+  "qnum": 4,
+  "points": null,
+  "stem": "Which of the following architecture can unify multi-modal data such as images, texts, videos, and audios?",
+  "options": [
+   "CNN",
+   "RNN",
+   "Transformer",
+   "GAN"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Transformer"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-30 120811.png",
+  "type": "single",
+  "qnum": 5,
+  "points": null,
+  "stem": "If constraints cannot be set during the inference phase, we need to try to cover as many feature factors and use cases as possible during the training phase, so that we can identify all factors that may impact model performance while still in the training phase. For this purpose, which of the following can be used to improve the robustness and generalization performance of a model?",
+  "options": [
+   "Scenario (use case) analysis",
+   "Evaluation metrics",
+   "Data/dataset construction",
+   "Solution development"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Data/dataset construction"
+  ],
+  "flags": [],
+  "figure_note": ""
+ },
+ {
+  "file": "Screenshot 2026-11-30 120824.png",
+  "type": "single",
+  "qnum": 6,
+  "points": null,
+  "stem": "Which of the following is the direct function of a trainable copy in ControlNet?",
+  "options": [
+   "Replacing the original model for inference",
+   "Dynamically adjusting the input data distribution",
+   "Learning the condition control signal and generating an adjustment vector",
+   "Reducing the number of model parameters"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "Learning the condition control signal and generating an adjustment vector"
+  ],
+  "flags": [],
+  "figure_note": ""
+ }
+]
