@@ -119,11 +119,11 @@ def review() -> None:
 def render() -> None:
     s = L.ss()
     if s.get("stage") != "result" or not s.get("exam"):
-        ui.page_header("Results", crumb="Practice Exams")
+        ui.page_header("Results", crumb="Results", art="emoji_events")
         ui.empty_state("emoji_events", "No finished exam yet", "Your score and answer review appear here after an exam.")
         st.button("Go to Practice Exams", key="res_go_practice", type="primary", on_click=go, args=("practice",))
         return
-    ui.page_header("Results", "Your score, breakdown and a full answer review.", crumb="Practice Exams")
+    ui.page_header("Results", "Your score, breakdown and a full answer review.", crumb="Results", art="emoji_events")
     summary()
     review()
     ui.footer()

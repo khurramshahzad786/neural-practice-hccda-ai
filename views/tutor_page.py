@@ -167,7 +167,7 @@ def render() -> None:
     init_tutor_state()
     s = L.ss()
     ui.page_header("AI Tutor", "Your study companion for HCCDA-AI: ask questions, clarify concepts and review "
-                   "practice questions.", crumb="AI Tutor")
+                   "practice questions.", crumb="AI Tutor", art="smart_toy")
     if _mock_running():
         st.info("A mock exam is in progress. The tutor will explain general concepts but will not discuss your "
                 "exam questions until you submit.")

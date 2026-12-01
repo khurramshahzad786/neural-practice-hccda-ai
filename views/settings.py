@@ -29,7 +29,7 @@ def _clear_all() -> None:
 def render() -> None:
     s = L.ss()
     cfg = s.settings
-    ui.page_header("Settings", "Customise your learning experience.", crumb="Settings")
+    ui.page_header("Settings", "Customise your learning experience.", crumb="Settings", art="settings")
     general, appearance, ai, privacy = st.tabs([":material/tune: General", ":material/palette: Appearance",
                                                  ":material/smart_toy: AI Tutor", ":material/lock: Privacy & data"])
 

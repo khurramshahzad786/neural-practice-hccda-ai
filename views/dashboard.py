@@ -20,23 +20,14 @@ def start_default_mock() -> None:
 
 def render() -> None:
     s = L.ss()
-    ui.page_header("Dashboard", "Your HCCDA-AI preparation at a glance.")
+    head = ui.page_header("Huawei HCCDA-AI Practice Portal",
+                          "Free practice for the Huawei HCCDA-AI certification. Instant feedback, explanations, timed "
+                          "mock exams, an AI tutor and a final score at the end.", crumb="Dashboard", logo=True)
     sections = L.section_keys()
-    ui.html_block(f"""
-        <div class="np-hero">
-          <div class="np-hero-copy">
-            <span class="np-pill">HCCDA-AI</span>
-            <h1>Huawei HCCDA-AI Practice Portal</h1>
-            <p>Free practice for the Huawei HCCDA-AI certification. Instant feedback, explanations, timed mock
-            exams, an AI tutor and a final score at the end.</p>
-          </div>
-          <div class="np-hero-art">{ui.mark_img("np-hero-logo")}</div>
-        </div>""")
-    with st.container(key="row_hero_actions"):
-        a, b, _ = st.columns([1, 1, 2])
+    with head, st.container(key="row_hero_actions"):
+        a, b, _ = st.columns([1, 1, 2.2])
         a.button("Start Practice", key="dash_practice", type="primary", width="stretch", icon=":material/play_arrow:",
-                 on_click=go,
-                 args=("practice",))
+                 on_click=go, args=("practice",))
         b.button("Take Mock Exam", key="dash_mock", width="stretch", icon=":material/timer:", on_click=start_default_mock)
 
     best = max((h["pct"] for h in s.history), default=None)
@@ -61,7 +52,7 @@ def render() -> None:
         ("bookmarks", "Bookmarks", f"{len(s.bookmarks)} saved question(s)", "bookmarks"),
         ("smart_toy", "AI Tutor", "Connected · ask anything" if tutor_ok else "Add your API key to start", "tutor"),
     ]
-    cols = st.columns(4)
+    cols = st.container(key="dash_qa").columns(4)
     for col, (icon, title, text, page) in zip(cols, actions):
         with col.container(border=True, key=f"qa_{page}"):
             st.markdown(f'<div class="np-qa"><span class="qa-ic">{ui.icon(icon)}</span><div><b>{title}</b><p>{ui.esc(text)}</p></div>'

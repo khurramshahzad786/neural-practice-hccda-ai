@@ -17,9 +17,10 @@ def _source_cards(state_key: str, include_all: bool) -> str:
     if s.get(state_key) not in keys:
         s[state_key] = s.settings["default_source"] if s.settings["default_source"] in keys else keys[0]
     chosen = s[state_key]
+    grid = st.container(key=f"srcgrid_{state_key}")
     for i, key in enumerate(keys):
         if i % 4 == 0:  # row by row, so phones (where columns stack) keep the same order as desktop
-            cols = st.columns(4)
+            cols = grid.columns(4)
         if key == "all":
             name, desc, n, badge, icon = ("All sources", "Every unique question from every source, mixed.",
                                           len(L.BANK), "", "hub")
@@ -41,7 +42,7 @@ def _source_cards(state_key: str, include_all: bool) -> str:
 def render_practice() -> None:
     s = L.ss()
     ui.page_header("Choose a Question Source", "Select a question bank and an exam mode to start practising.",
-                   crumb="Practice Exams")
+                   crumb="Practice Exams", art="assignment")
     chosen = _source_cards("practice_source", include_all=True)
     sources = None if chosen == "all" else [chosen]
 
@@ -74,7 +75,7 @@ def render_practice() -> None:
 def render_mock() -> None:
     s = L.ss()
     ui.page_header("Mock Exams", "Simulate the real exam: timed, answers revealed only when you finish.",
-                   crumb="Mock Exams")
+                   crumb="Mock Exams", art="timer")
     ui.html_block(f"""<div class="np-callout"><b>Real exam format</b> · 30 questions (12 single, 9 multiple,
         9 true/false) · <b>{s.settings['mock_minutes']} min</b> timer (change in Settings) · change answers and flag
         questions until you submit · pass mark {ui.PASS_PERCENT}%.</div>""")

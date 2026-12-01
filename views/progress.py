@@ -49,7 +49,7 @@ def _merge(key: str) -> dict[str, list[int]]:
 def render_progress() -> None:
     s = L.ss()
     ui.page_header("My Progress", "Track your sessions, scores and mastery. (Kept for this browser session only.)",
-                   crumb="My Progress")
+                   crumb="My Progress", art="insights")
     hist = s.history
     if not hist:
         ui.empty_state("insights", "No finished exams yet", "Complete a practice or mock exam to see your progress here.")
@@ -105,7 +105,7 @@ def _weakest() -> str:
 def render_study_plan() -> None:
     s = L.ss()
     ui.page_header("Study Plan", "A plan built on the official HCCDA-AI exam weighting and your own results.",
-                   crumb="Study Plan")
+                   crumb="Study Plan", art="event_note")
     weak = _weakest()
     tips = []
     if s.mistakes:

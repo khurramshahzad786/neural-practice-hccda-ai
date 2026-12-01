@@ -96,7 +96,7 @@ def _top_search() -> None:
 
 
 def top_bar(section: str = "") -> None:
-    """App header shown on every page: app name and section, search, AI Tutor status, light/dark switch."""
+    """Tools row at the top of the page banner: portal name and section, search, AI Tutor status, light/dark switch."""
     s = L.ss()
     with st.container(key="row_topbar"):
         c1, c2, c3, c4 = st.columns([3.2, 3, 1.6, 1], vertical_alignment="center")
@@ -112,12 +112,19 @@ def top_bar(section: str = "") -> None:
             theme_switch()
 
 
-def page_header(title: str, subtitle: str = "", crumb: str = "") -> None:
-    """Top app header, then the page title and subtitle."""
-    top_bar(crumb or title)
-    with st.container(key="page_head"):
-        sub_html = f'<p class="np-sub">{esc(subtitle)}</p>' if subtitle else ""
-        st.markdown(f'<h2 class="np-title">{esc(title)}</h2>{sub_html}', unsafe_allow_html=True)
+def page_header(title: str, subtitle: str = "", crumb: str = "", art: str = "", logo: bool = False):
+    """Dark banner at the top of every page: the tools row, then the page title, subtitle and an icon or the logo.
+
+    Returns the banner container so a page can add more inside it (e.g. buttons or the exam controls)."""
+    head = st.container(key="page_head")
+    with head:
+        top_bar(crumb or title)
+        if title:
+            sub_html = f'<p class="np-sub">{esc(subtitle)}</p>' if subtitle else ""
+            pic = mark_img("np-head-logo") if logo else (f'<span class="np-head-ic">{icon(art)}</span>' if art else "")
+            html_block(f'<div class="np-headbody"><div class="copy"><h1 class="np-title">{esc(title)}</h1>{sub_html}'
+                       f'</div>{pic}</div>')
+    return head
 
 
 def theme_switch() -> None:

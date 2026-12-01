@@ -47,7 +47,7 @@ def question_list(ids: list[str], key: str, show_answers: bool, note: dict[str, 
 
 def render_bank() -> None:
     ui.page_header("Question Bank", "Search and study every question with its answer and explanation.",
-                   crumb="Question Bank")
+                   crumb="Question Bank", art="quiz")
     with st.container(key="row_bank_filters"):
         c1, c2, c3 = st.columns([2.2, 1.6, 1.2])
         query = c1.text_input("Search", key="bank_q", placeholder="Search questions, options, topics…")
@@ -73,7 +73,7 @@ def render_bank() -> None:
 
 def render_bookmarks() -> None:
     s = L.ss()
-    ui.page_header("Bookmarks", "Questions you saved during exams or in the Question Bank.", crumb="Bookmarks")
+    ui.page_header("Bookmarks", "Questions you saved during exams or in the Question Bank.", crumb="Bookmarks", art="bookmarks")
     ids = [qid for qid in L.BANK if qid in s.bookmarks]
     if not ids:
         ui.empty_state("bookmark", "No bookmarks yet", "Tap Bookmark on any question to save it here. Bookmarks last "
@@ -89,7 +89,7 @@ def render_bookmarks() -> None:
 def render_mistakes() -> None:
     s = L.ss()
     ui.page_header("Mistake Notebook", "Every question you answered wrong. Answer it correctly once to clear it.",
-                   crumb="Mistake Notebook")
+                   crumb="Mistake Notebook", art="edit_note")
     ids = sorted((qid for qid in s.mistakes if qid in L.BANK), key=lambda q: -s.mistakes[q])
     if not ids:
         ui.empty_state("task_alt", "No mistakes recorded", "Finish an exam and any wrong answers will appear here.")

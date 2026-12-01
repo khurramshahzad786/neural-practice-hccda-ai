@@ -137,13 +137,13 @@ def _count(flt: str, total: int) -> int:
 def render() -> None:
     s = L.ss()
     if s.get("stage") != "exam" or not s.get("exam"):
-        ui.page_header("Exam", crumb="Current Exam")
+        ui.page_header("Exam", crumb="Current Exam", art="assignment")
         ui.empty_state("assignment", "No exam in progress", "Start one from Practice Exams or Mock Exams.")
         st.button("Go to Practice Exams", key="exam_go_practice", type="primary", on_click=go, args=("practice",))
         return
     total, pos = len(s.exam), s.idx
-    ui.top_bar("Current Exam")
-    header(pos, total)
+    with ui.page_header("", crumb="Current Exam"):
+        header(pos, total)
     main, side = st.columns([2.3, 1], gap="large")
     with main:
         question_panel(pos, total)
