@@ -6,6 +6,8 @@ cached across users or written to disk, and it is deleted when the provider chan
 
 from __future__ import annotations
 
+import time
+
 import streamlit as st
 
 import logic as L
@@ -21,7 +23,7 @@ PRIVACY = ("Your key is held in this app's server memory for your browser sessio
 def _on_provider_change() -> None:
     s = L.ss()
     s.tutor_provider = s.tutor_provider_sel
-    for k in ("tutor_key", "tutor_models", "tutor_model_pick"):  # a key belongs to one provider: never reuse it
+    for k in ("tutor_key", "tutor_models", "tutor_model_pick", "tutor_test"):  # a key belongs to one provider
         s.pop(k, None)
     s.tutor_key_input = ""  # also forget a key typed but not yet saved
     s.tutor_model = T.DEFAULT_MODEL[s.tutor_provider]
@@ -42,11 +44,12 @@ def _save_key() -> None:
         _load_models()  # checks the key right away and picks a model this key can use
         if s.get("tutor_models"):
             s.tutor_notice = f"Key saved for this session · {len(s.tutor_models)} model(s) available."
+            _test_model()  # a one-word request proves the chosen model really works with this key
 
 
 def remove_key() -> None:
     s = L.ss()
-    for k in ("tutor_key", "tutor_models", "tutor_key_input"):
+    for k in ("tutor_key", "tutor_models", "tutor_key_input", "tutor_test"):
         s.pop(k, None)
     s.tutor_notice = "Key removed."
 
@@ -61,6 +64,33 @@ def _load_models() -> None:
         s.tutor_notice = f"Found {len(s.tutor_models)} model(s) for this key."
     except T.TutorError as err:
         s.tutor_notice = str(err)
+
+
+def _test_model() -> None:
+    """Check that the saved key can use the selected model (costs a few tokens)."""
+    s = L.ss()
+    model = s.get("tutor_model") or T.DEFAULT_MODEL[s.tutor_provider]
+    s.tutor_panel_open = True  # keep the model panel open so the student sees the result and can switch
+    start = time.monotonic()
+    try:
+        T.test_model(s.tutor_provider, s.get("tutor_key", ""), model)
+        s.tutor_test = {"model": model, "ok": True,
+                        "msg": f"{model} works with your key · replied in {time.monotonic() - start:.1f} s"}
+    except T.TutorError as err:
+        s.tutor_test = {"model": model, "ok": False, "msg": f"{model} is not available: {err}"}
+
+
+def _on_model_pick(widget_key: str) -> None:
+    s = L.ss()
+    s.tutor_model_pick = s[widget_key]
+    s.tutor_model = (s.get("tutor_model_custom") or "").strip() or s.tutor_model_pick
+    _test_model()
+
+
+def _on_model_custom() -> None:
+    s = L.ss()
+    s.tutor_model = (s.get("tutor_model_custom") or "").strip() or s.get("tutor_model_pick", s.tutor_model)
+    _test_model()
 
 
 def init_tutor_state() -> None:
@@ -89,10 +119,26 @@ def ai_setup() -> None:
         current = s.get("tutor_model_pick", s.tutor_model)
         if current not in models:
             models = [current] + models
-        pick = st.selectbox("Model", models, index=models.index(current), key=f"tutor_sel_{len(models)}")
+        wkey = f"tutor_sel_{len(models)}"
+        with st.container(key="row_model_pick"):
+            c1, c2 = st.columns([4, 1], vertical_alignment="bottom")
+            pick = c1.selectbox("Model", models, index=models.index(current), key=wkey,
+                                on_change=_on_model_pick, args=(wkey,),
+                                help="Changing the model runs a quick check that it works with your key")
+            c2.button("Test", key="tutor_test_btn", width="stretch", icon=":material/network_check:",
+                      on_click=_test_model, help="Send a one-word request to check this model works with your key")
         s.tutor_model_pick = pick
-        custom = st.text_input("…or type a model id", key="tutor_model_custom", placeholder="e.g. a newer model name")
+        custom = st.text_input("…or type a model id", key="tutor_model_custom", placeholder="e.g. a newer model name",
+                               on_change=_on_model_custom)
         s.tutor_model = custom.strip() or pick
+        test = s.get("tutor_test")
+        if test and test["model"] == s.tutor_model:
+            if test["ok"]:
+                st.success(test["msg"], icon=":material/check_circle:")
+            else:
+                st.error(test["msg"], icon=":material/error:")
+        else:
+            st.caption(f"{s.tutor_model} has not been checked yet · press Test.")
     else:
         with st.container(key="row_key_form"):
             c1, c2 = st.columns([3, 1], vertical_alignment="bottom")
@@ -189,11 +235,17 @@ def render() -> None:
         ui.footer()
         return
 
+    test = s.get("tutor_test")
+    checked = bool(test and test["model"] == s.tutor_model and test["ok"])
     with st.container(key="row_tutor_status"):
         c1, c2 = st.columns([4, 1], vertical_alignment="center")
+        badge = "works with your key" if checked else "not checked yet"
         c1.markdown(f'<div class="np-status"><span class="dot"></span>{ui.esc(T.PROVIDERS[s.tutor_provider])} · '
-                    f'<code>{ui.esc(s.tutor_model)}</code></div>', unsafe_allow_html=True)
+                    f'<code>{ui.esc(s.tutor_model)}</code> · {badge}</div>', unsafe_allow_html=True)
         c2.button("New chat", key="tutor_clear", width="stretch", icon=":material/add_comment:", on_click=_clear_chat)
+    with st.expander("Provider, key and model", icon=":material/tune:",
+                     expanded=bool(s.pop("tutor_panel_open", False)) or not checked):
+        ai_setup()
 
     _context_card()
     if s.get("tutor_prefill"):

@@ -11,7 +11,7 @@
   --np-side:linear-gradient(180deg,#00010a 0%,#04102b 55%,#071a45 100%);
 }
 html, body, .stApp, .stApp *{font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
-.stApp [data-testid="stIconMaterial"], .stApp .material-symbols-rounded{font-family:"Material Symbols Rounded" !important}
+.stApp [data-testid="stIconMaterial"], .stApp [data-testid="stAlertDynamicIcon"], .stApp .material-symbols-rounded{font-family:"Material Symbols Rounded" !important}
 .stApp{background:var(--np-bg)}
 /* keep Streamlit's header (it holds the mobile menu button) but make it invisible and harmless */
 header[data-testid="stHeader"]{background:transparent !important;height:3rem;pointer-events:none}

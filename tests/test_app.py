@@ -21,18 +21,26 @@ SECTIONS = [k for k, s in SOURCES.items() if s["count"] or s["also_count"]]
 MENU = ["dashboard", "practice", "mock", "bank", "progress", "bookmarks", "mistakes", "tutor", "plan", "settings"]
 SECRET = "AIza-test-DO-NOT-SHOW-7f3a9c"  # Gemini-shaped fake key
 REAL_LIST_MODELS = T.list_models
+REAL_TEST_MODEL = T.test_model
+
+
+class ModelCalls(list):
+    """Recorded list_models calls; .tested holds the models checked with test_model."""
 
 
 @pytest.fixture(autouse=True)
 def offline_models(monkeypatch):
     """Saving a key loads the model list; keep every test offline."""
-    calls = []
+    calls = ModelCalls()
 
     def fake(provider, api_key):
         calls.append((provider, api_key))
         return ["model-a", "model-b"]
 
     monkeypatch.setattr(T, "list_models", fake)
+    monkeypatch.setattr(T, "test_model", lambda provider, api_key, model: tested.append(model) or "OK")
+    tested: list[str] = []
+    calls.tested = tested
     return calls
 
 
@@ -562,3 +570,42 @@ def test_reload_guard_refreshes_a_module_changed_after_import(tmp_path, monkeypa
         assert reload_guard.refresh(["np_guard_demo"]) == []  # once only
     finally:
         sys.modules.pop("np_guard_demo", None)
+
+
+# --------------------------------------------------------------------------- model check
+def test_saving_a_key_checks_the_model_and_changing_model_rechecks(offline_models):
+    at = app("tutor")
+    save_key(at)
+    assert offline_models.tested == ["model-a"]
+    assert any("model-a works with your key" in e.value for e in at.success)
+    sel = next(w for w in at.selectbox if w.key and w.key.startswith("tutor_sel_"))
+    stay(at)
+    sel.set_value("model-b").run()
+    assert offline_models.tested == ["model-a", "model-b"] and at.session_state.tutor_model == "model-b"
+    click(at, "tutor_test_btn")
+    assert offline_models.tested[-1] == "model-b" and SECRET not in page_text(at)
+
+
+def test_unavailable_model_is_reported_without_the_key(monkeypatch):
+    def refuse(provider, api_key, model):
+        raise T.TutorError("This model is not available for your key.")
+
+    monkeypatch.setattr(T, "test_model", refuse)
+    at = app("tutor")
+    save_key(at)
+    assert any("model-a is not available" in e.value for e in at.error) and SECRET not in page_text(at)
+
+
+def test_model_check_reads_only_the_first_words(monkeypatch):
+    sent = []
+
+    def fake(provider, api_key, model, system, history):
+        sent.append(model)
+        yield "OK"
+        raise AssertionError("the check must stop after the first words")
+
+    monkeypatch.setattr(T, "stream_reply", fake)
+    assert REAL_TEST_MODEL("gemini", SECRET, "model-x") == "OK" and sent == ["model-x"]
+    monkeypatch.setattr(T, "stream_reply", lambda *a: iter(["", " "]))
+    with pytest.raises(T.TutorError):
+        REAL_TEST_MODEL("gemini", SECRET, "model-x")

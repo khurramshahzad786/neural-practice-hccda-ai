@@ -161,6 +161,26 @@ def stream_reply(provider: str, api_key: str, model: str, system: str, history: 
         raise _friendly(provider, exc) from None
 
 
+def test_model(provider: str, api_key: str, model: str) -> str:
+    """Send a one-word request to check that this key can use this model. Returns the start of the reply.
+
+    Stops reading after the first words, so the check costs only a few tokens. Raises TutorError (key-free)."""
+    reply = ""
+    chunks = stream_reply(provider, api_key, model, "Reply with the single word OK.", [Message("user", "Say OK.")])
+    try:
+        for chunk in chunks:
+            reply += chunk
+            if reply.strip():
+                break
+    finally:
+        close = getattr(chunks, "close", None)  # stop the stream: the check needs only the first words
+        if close:
+            close()
+    if not reply.strip():
+        raise TutorError(f"{model} sent an empty reply. Try another model.")
+    return reply.strip()[:40]
+
+
 def _anthropic(api_key: str, model: str, system: str, turns: list[Message]) -> Iterator[str]:
     import anthropic
 
