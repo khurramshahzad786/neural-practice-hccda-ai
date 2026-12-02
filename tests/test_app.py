@@ -535,3 +535,30 @@ def test_history_is_trimmed_and_starts_with_user():
 def test_stream_reply_requires_a_key():
     with pytest.raises(T.TutorError):
         list(T.stream_reply("gemini", "", "m", "s", [T.Message("user", "hi")]))
+
+
+# --------------------------------------------------------------------------- deploy safety
+def test_reload_guard_refreshes_a_module_changed_after_import(tmp_path, monkeypatch):
+    """Streamlit Cloud can pull new code without restarting Python: stale modules must be re-imported."""
+    import importlib
+    import os
+    import sys
+
+    import reload_guard
+
+    monkeypatch.setattr(sys, "dont_write_bytecode", False)
+    monkeypatch.syspath_prepend(str(tmp_path))
+    src = tmp_path / "np_guard_demo.py"
+    src.write_text("VALUE = 1\n", encoding="utf-8")
+    old = os.path.getmtime(src) - 100
+    os.utime(src, (old, old))
+    importlib.invalidate_caches()
+    mod = importlib.import_module("np_guard_demo")
+    try:
+        assert reload_guard.refresh(["np_guard_demo"]) == []  # freshly imported: nothing to do
+        src.write_text("VALUE = 2\n", encoding="utf-8")  # a new commit arrives
+        os.utime(src, (old + 50, old + 50))
+        assert reload_guard.refresh(["np_guard_demo"]) == ["np_guard_demo"] and mod.VALUE == 2
+        assert reload_guard.refresh(["np_guard_demo"]) == []  # once only
+    finally:
+        sys.modules.pop("np_guard_demo", None)
