@@ -10,7 +10,7 @@ import streamlit as st
 
 import logic as L
 import ui
-from views import bank, dashboard, exam, practice, progress, results, settings, tutor_page
+from views import bank, dashboard, exam, practice, progress, results, settings, tutor_dock, tutor_page
 
 st.set_page_config(
     page_title="HCCDA-AI Practice Portal · Neural ThinkPad",
@@ -67,3 +67,4 @@ with st.sidebar:
     ui.html_block(f'<div class="np-side-note">{ui.icon("lock")} Session-only: progress and your AI key are deleted when you close '
                   "or refresh this tab.</div>")
 nav.run()
+tutor_dock.render(current)  # floating AI Tutor chat (button bottom-right) on every page but the Tutor page

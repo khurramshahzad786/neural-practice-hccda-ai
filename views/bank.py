@@ -8,6 +8,7 @@ import streamlit as st
 
 import logic as L
 import ui
+from views import tutor_dock, tutor_page
 
 PAGE_SIZE = 15
 
@@ -22,6 +23,7 @@ def question_list(ids: list[str], key: str, show_answers: bool, note: dict[str, 
     page = st.session_state.get(f"{key}_page", 1)
     page = min(max(page, 1), pages)
     chunk = ids[(page - 1) * PAGE_SIZE: page * PAGE_SIZE]
+    locked = tutor_page._mock_running()  # no tutor help on questions while a mock exam is running
     for qid in chunk:
         q = L.BANK[qid]
         with st.container(border=True, key=f"{key}_card_{qid}"):
@@ -32,8 +34,13 @@ def question_list(ids: list[str], key: str, show_answers: bool, note: dict[str, 
                                       "Correct" if i in q["answer"] else "") for i, o in enumerate(q["options"])]
                 ui.html_block("".join(rows) + ui.explanation_block(q))
             saved = qid in L.ss().bookmarks
-            st.button("Remove bookmark" if saved else "Bookmark", key=f"{key}_bm_{qid}", icon=":material/bookmark:",
-                      on_click=L.toggle_bookmark, args=(qid,))
+            with st.container(horizontal=True, key=f"row_{key}_acts_{qid}"):
+                st.button("Remove bookmark" if saved else "Bookmark", key=f"{key}_bm_{qid}", icon=":material/bookmark:",
+                          on_click=L.toggle_bookmark, args=(qid,))
+                st.button("Explain with AI Tutor", key=f"{key}_ai_{qid}", icon=":material/smart_toy:",
+                          on_click=tutor_dock.explain, args=(qid,), disabled=locked,
+                          help="Available after you submit your mock exam" if locked else
+                          "Get an explanation in the AI Tutor chat without leaving this page")
     if pages > 1:
         with st.container(key=f"row_{key}_pager"):
             c1, c2, c3 = st.columns([1, 2, 1], vertical_alignment="center")

@@ -6,6 +6,7 @@ import streamlit as st
 
 import logic as L
 import ui
+from views import tutor_dock
 
 REVIEW = {"all": "All", "correct": "Correct", "wrong": "Incorrect", "open": "Unanswered"}
 
@@ -15,10 +16,8 @@ def go(page: str) -> None:
 
 
 def ask_tutor(pos: int) -> None:
-    s = L.ss()
-    item = s.exam[pos]
-    s.tutor_ask = {"qid": item["qid"], "order": item["order"]}
-    s.goto = "tutor"
+    item = L.ss().exam[pos]
+    tutor_dock.explain(item["qid"], item["order"])  # opens the chat window on this screen
 
 
 def _status(p: int) -> str:
@@ -111,7 +110,8 @@ def review() -> None:
             c1, c2, c3 = st.columns(3)
             c1.button("← Previous", key=f"rv_prev_{s.run}", width="stretch", disabled=i == 0,
                       on_click=_set_review, args=(shown[max(i - 1, 0)],))
-            c2.button("Ask AI Tutor", key=f"rv_ask_{s.run}_{pos}", width="stretch", icon=":material/smart_toy:", on_click=ask_tutor, args=(pos,))
+            c2.button("Explain with AI Tutor", key=f"rv_ask_{s.run}_{pos}", width="stretch", icon=":material/smart_toy:",
+                      on_click=ask_tutor, args=(pos,))
             c3.button("Next →", key=f"rv_next_{s.run}", type="primary", width="stretch", disabled=i == len(shown) - 1,
                       on_click=_set_review, args=(shown[min(i + 1, len(shown) - 1)],))
 

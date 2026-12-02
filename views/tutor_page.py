@@ -119,15 +119,23 @@ def _clear_chat() -> None:
     L.ss().pop("tutor_ask", None)
 
 
-def _context_card() -> str | None:
-    """Context for the question the student asked about (never during a running mock exam)."""
-    s = L.ss()
-    ask = s.get("tutor_ask")
+def ask_context() -> str | None:
+    """Context block for the question the student asked about (never during a running mock exam)."""
+    ask = L.ss().get("tutor_ask")
     if not ask or ask["qid"] not in L.BANK or _mock_running():
         return None
     q = L.BANK[ask["qid"]]
     src = L.SOURCE_BY_KEY[q["source"]]
-    ctx = T.question_context(q, src["name"], q["source"] in L.OFFICIAL_SOURCES, ask.get("order"))
+    return T.question_context(q, src["name"], q["source"] in L.OFFICIAL_SOURCES, ask.get("order"))
+
+
+def _context_card() -> str | None:
+    """The 'Asking about' card with quick follow-up buttons."""
+    s = L.ss()
+    ctx = ask_context()
+    if not ctx:
+        return None
+    q = L.BANK[s.tutor_ask["qid"]]
     with st.container(border=True, key="tutor_ctx"):
         c1, c2 = st.columns([5, 1], vertical_alignment="center")
         c1.markdown(f"**Asking about:** {ui.esc(q['question'][:160])}{'…' if len(q['question']) > 160 else ''}")
@@ -149,18 +157,20 @@ def _system() -> str:
 
 
 def _respond(display: str, content: str) -> None:
+    """Send one message and stream the reply. Used by the AI Tutor page and the floating chat window."""
     s = L.ss()
-    s.tutor_msgs.append({"role": "user", "display": display, "content": content})
     with st.chat_message("user", avatar=":material/person:"):
         st.markdown(display)
-    history = [T.Message(m["role"], m["content"]) for m in s.tutor_msgs]
+    history = [T.Message(m["role"], m["content"]) for m in s.tutor_msgs] + [T.Message("user", content)]
     with st.chat_message("assistant", avatar=":material/smart_toy:"):
         try:
             reply = st.write_stream(T.stream_reply(s.tutor_provider, s.tutor_key, s.tutor_model, _system(), history))
-            s.tutor_msgs.append({"role": "assistant", "display": reply, "content": reply})
         except T.TutorError as err:
             st.error(str(err))
-            s.tutor_msgs.pop()  # keep history valid (no unanswered user turn)
+            return
+    # saved only once the reply is complete, so an interrupted reply never leaves an unanswered turn behind
+    s.tutor_msgs.extend([{"role": "user", "display": display, "content": content},
+                         {"role": "assistant", "display": reply, "content": reply}])
 
 
 def render() -> None:

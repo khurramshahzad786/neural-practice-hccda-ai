@@ -6,6 +6,7 @@ import streamlit as st
 
 import logic as L
 import ui
+from views import tutor_dock
 
 FILTERS = {"all": "All", "answered": "Done", "flagged": "Flag", "open": "Left"}
 
@@ -15,10 +16,8 @@ def go(page: str) -> None:
 
 
 def ask_tutor(pos: int) -> None:
-    s = L.ss()
-    item = s.exam[pos]
-    s.tutor_ask = {"qid": item["qid"], "order": item["order"]}
-    s.goto = "tutor"
+    item = L.ss().exam[pos]
+    tutor_dock.explain(item["qid"], item["order"])  # opens the chat window on this screen
 
 
 def toggle_big() -> None:
@@ -96,8 +95,8 @@ def question_panel(pos: int, total: int) -> None:
                       on_click=L.finish)
 
     can_ask = L.reveal(pos)
-    st.button("Ask AI Tutor about this question", key=f"ask_{s.run}_{pos}", width="stretch", icon=":material/smart_toy:",
-              disabled=not can_ask, on_click=ask_tutor, args=(pos,),
+    st.button("Explain with AI Tutor", key=f"ask_{s.run}_{pos}", width="stretch", icon=":material/smart_toy:",
+              type="primary" if can_ask else "secondary", disabled=not can_ask, on_click=ask_tutor, args=(pos,),
               help="Available after you answer (practice) or after you submit (mock exam)")
 
 

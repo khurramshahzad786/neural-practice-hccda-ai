@@ -371,15 +371,73 @@ def test_tutor_errors_are_friendly(monkeypatch):
     assert at.session_state.tutor_msgs == [] and SECRET not in page_text(at)
 
 
-def test_question_context_reaches_tutor_after_answering(fake_llm):
+def test_explain_opens_the_chat_on_the_same_screen_and_history_is_kept(fake_llm):
     at = start_practice()
     answer_current(at, False)
     at.session_state["tutor_key"] = SECRET
-    click(at, f"ask_{at.session_state.run}_0")
-    assert "Asking about" in page_text(at)
-    click(at, next(b.key for b in at.button if b.key and b.key.startswith("tq_")))
+    run = at.session_state.run
+    click(at, f"ask_{run}_0")
     qid = at.session_state.exam[0]["qid"]
+    assert at.session_state["_page"] == "exam" and at.session_state.tutor_dock_open  # stays on the exam
     assert BANK[qid]["question"] in fake_llm[-1]["history"][-1].content
+    assert "Correct answer:" in fake_llm[-1]["history"][-1].content
+    assert len(at.session_state.tutor_msgs) == 2 and SECRET not in page_text(at)
+    click(at, next(b.key for b in at.button if b.key and b.key.startswith("dq_0")))  # quick follow-up
+    assert len(at.session_state.tutor_msgs) == 4
+    click(at, f"next_{run}")  # carry on with the exam: the chat stays open with its history
+    assert at.session_state.idx == 1 and len(at.session_state.tutor_msgs) == 4
+    assert "here is the explanation." in page_text(at)
+    click(at, "dock_min")
+    assert at.button(key="dock_fab") and len(at.session_state.tutor_msgs) == 4
+    at.session_state["goto"] = "bank"
+    at.run()
+    click(at, "dock_fab")
+    assert "here is the explanation." in page_text(at)  # history follows the student to other pages
+
+
+def test_explain_from_question_bank_and_results_review(fake_llm):
+    at = app("bank", tutor_key=SECRET)
+    qid = next(iter(BANK))
+    click(at, f"bank_ai_{qid}")
+    assert at.session_state["_page"] == "bank" and BANK[qid]["question"] in fake_llm[-1]["history"][-1].content
+    at = start_practice()
+    answer_current(at, False)
+    finish(at)
+    at.session_state["tutor_key"] = SECRET
+    rerun(at)
+    click(at, next(b.key for b in at.button if b.key and b.key.startswith("rv_ask_")))
+    qid = at.session_state.exam[at.session_state.review_pos]["qid"]
+    assert at.session_state["_page"] == "results" and BANK[qid]["question"] in fake_llm[-1]["history"][-1].content
+
+
+def test_explain_without_a_key_is_sent_after_connecting(fake_llm):
+    at = start_practice()
+    answer_current(at, True)
+    click(at, f"ask_{at.session_state.run}_0")
+    assert not fake_llm and at.button(key="dock_connect")
+    click(at, "dock_connect")
+    assert at.session_state["_page"] == "tutor"
+    save_key(at)
+    assert BANK[at.session_state.exam[0]["qid"]]["question"] in fake_llm[-1]["history"][-1].content
+    assert SECRET not in page_text(at)
+
+
+def test_chat_window_is_not_drawn_on_the_tutor_page():
+    at = app("tutor")
+    assert not [b for b in at.button if b.key in ("dock_fab", "dock_min")]
+
+
+def test_explain_is_locked_during_a_running_mock(fake_llm):
+    at = app("mock", mock_source="huawei", tutor_key=SECRET)
+    click(at, "start_mock")
+    at.session_state["goto"] = "bank"
+    at.run()
+    qid = next(iter(BANK))
+    assert at.button(key=f"bank_ai_{qid}").disabled
+    click(at, "dock_fab")
+    assert "Mock exam in progress" in page_text(at)
+    stay(at).chat_input(key="dock_input").set_value("hint for question 1?").run()
+    assert T.MOCK_LOCK_NOTE in fake_llm[-1]["system"] and len(fake_llm[-1]["history"]) == 1
 
 
 def test_mock_running_locks_tutor_system_prompt(fake_llm):
@@ -417,8 +475,7 @@ def test_mock_start_clears_earlier_tutor_context(fake_llm):
     at = start_practice()
     answer_current(at, False)
     at.session_state["tutor_key"] = SECRET
-    click(at, f"ask_{at.session_state.run}_0")
-    click(at, next(b.key for b in at.button if b.key and b.key.startswith("tq_")))
+    click(at, f"ask_{at.session_state.run}_0")  # sent straight from the chat window
     assert any("Correct answer:" in m.content for m in fake_llm[-1]["history"])
     at.session_state["goto"] = "mock"
     at.session_state["mock_source"] = "huawei"
