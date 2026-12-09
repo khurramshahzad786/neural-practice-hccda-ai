@@ -582,6 +582,38 @@ def test_reload_guard_refreshes_a_module_changed_after_import(tmp_path, monkeypa
         sys.modules.pop("np_guard_demo", None)
 
 
+def test_reload_guard_refreshes_a_module_whose_data_file_changed(tmp_path, monkeypatch):
+    """A commit that changes only questions.json must still reach the bank that logic loaded at import time."""
+    import importlib
+    import sys
+
+    import reload_guard
+
+    monkeypatch.syspath_prepend(str(tmp_path))
+    data = tmp_path / "np_data_demo.json"
+    data.write_text("[1]", encoding="utf-8")
+    (tmp_path / "np_data_demo.py").write_text(
+        "import json, os\n"
+        f"FILE = {str(data)!r}\n"
+        "def data_stamp():\n    s = os.stat(FILE)\n    return s.st_mtime_ns, s.st_size\n"
+        "DATA_STAMP = data_stamp()\n"
+        "ITEMS = json.load(open(FILE))\n", encoding="utf-8")
+    importlib.invalidate_caches()
+    mod = importlib.import_module("np_data_demo")
+    try:
+        assert reload_guard.refresh(["np_data_demo"]) == []
+        data.write_text("[1, 2, 3]", encoding="utf-8")  # only the data changes
+        assert reload_guard.refresh(["np_data_demo"]) == ["np_data_demo"] and mod.ITEMS == [1, 2, 3]
+        assert reload_guard.refresh(["np_data_demo"]) == []
+    finally:
+        sys.modules.pop("np_data_demo", None)
+
+
+def test_logic_exposes_the_data_stamp_the_bank_was_loaded_from():
+    import logic as L
+    assert L.DATA_STAMP == L.data_stamp() and len(L.BANK) == DATA["count"]
+
+
 # --------------------------------------------------------------------------- model check
 def test_saving_a_key_checks_the_model_and_changing_model_rechecks(offline_models):
     at = app("tutor")

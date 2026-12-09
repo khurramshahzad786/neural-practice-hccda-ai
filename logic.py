@@ -37,11 +37,17 @@ def _load_data(file_version: tuple[int, int]) -> tuple[dict[str, dict], list[dic
     return {q["id"]: q for q in data["questions"]}, data["sources"]
 
 
-def load_data() -> tuple[dict[str, dict], list[dict]]:
+def data_stamp() -> tuple[int, int]:
+    """Version of questions.json on disk (reload_guard re-imports this module when it changes)."""
     stat = DATA_FILE.stat()
-    return _load_data((stat.st_mtime_ns, stat.st_size))
+    return stat.st_mtime_ns, stat.st_size
 
 
+def load_data() -> tuple[dict[str, dict], list[dict]]:
+    return _load_data(data_stamp())
+
+
+DATA_STAMP = data_stamp()
 BANK, SOURCES = load_data()
 SOURCE_BY_KEY = {s["key"]: s for s in SOURCES}
 OFFICIAL_SOURCES = {"huawei", "teacher"}  # teacher questions use the official Huawei answers
