@@ -1,0 +1,1330 @@
+[
+ {
+  "file": "institute-AI-001",
+  "type": "single",
+  "qnum": 1,
+  "stem": "In which year was the term \"artificial intelligence\" proposed at the Dartmouth workshop, generally taken as the founding of AI as a field?",
+  "options": [
+   "1950",
+   "1956",
+   "1969",
+   "1997"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "1956"
+  ],
+  "explanation": "John McCarthy and colleagues proposed the term at the Dartmouth Summer Research Project in 1956. Why not the others: 1950 is the year Turing published 'Computing Machinery and Intelligence' (the Turing test), before the term existed. 1969 is associated with Minsky and Papert's 'Perceptrons', which contributed to the first AI winter. 1997 is when IBM Deep Blue beat Garry Kasparov at chess.",
+  "ref": "Corvit AI-001 · A Brief Introduction to AI",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-002",
+  "type": "tf",
+  "qnum": 2,
+  "stem": "The Turing test judges whether a machine is intelligent by checking whether a human evaluator can reliably tell its text responses apart from a human's.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "Turing's 1950 'imitation game' asks whether an interrogator can distinguish the machine from a human through conversation alone.",
+  "ref": "Corvit AI-002 · A Brief Introduction to AI",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-003",
+  "type": "single",
+  "qnum": 3,
+  "stem": "Which school of AI holds that intelligence comes from networks of simple connected units whose connection weights are learned from data?",
+  "options": [
+   "Symbolism",
+   "Connectionism",
+   "Behaviourism",
+   "Expert systems"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Connectionism"
+  ],
+  "explanation": "Connectionism models intelligence with neural networks; deep learning is its modern form. Why not the others: Symbolism represents knowledge as symbols and logical rules. Behaviourism focuses on perception-action control loops (e.g. robotics) rather than learned weights. Expert systems are a symbolist application built from hand-written rules.",
+  "ref": "Corvit AI-003 · A Brief Introduction to AI",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-004",
+  "type": "multi",
+  "qnum": 4,
+  "stem": "Which of the following are major application fields of AI? (Select all that apply.)",
+  "options": [
+   "Computer vision",
+   "Natural language processing",
+   "Speech processing",
+   "Relational database normalisation"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Computer vision",
+   "Natural language processing",
+   "Speech processing"
+  ],
+  "explanation": "Vision, language and speech are the three classic perception-oriented AI fields covered in the course. Why not the others: Database normalisation is a data-modelling technique, not an AI field.",
+  "ref": "Corvit AI-004 · A Brief Introduction to AI",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-005",
+  "type": "single",
+  "qnum": 5,
+  "stem": "What is the correct relationship between AI, machine learning (ML) and deep learning (DL)?",
+  "options": [
+   "DL ⊂ ML ⊂ AI",
+   "AI ⊂ ML ⊂ DL",
+   "ML ⊂ DL ⊂ AI",
+   "They are three unrelated disciplines"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "DL ⊂ ML ⊂ AI"
+  ],
+  "explanation": "Deep learning is a subset of machine learning (neural networks with many layers), and machine learning is one approach to achieving AI. Why not the others: This reverses the nesting. Machine learning is broader than deep learning, not a subset of it. They are nested, not unrelated.",
+  "ref": "Corvit AI-005 · A Brief Introduction to AI",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-006",
+  "type": "multi",
+  "qnum": 6,
+  "stem": "Which are commonly cited challenges in enterprise AI adoption? (Select all that apply.)",
+  "options": [
+   "Shortage of high-quality labelled data",
+   "High cost of computing power",
+   "Lack of model interpretability",
+   "AI models never need retraining once deployed"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Shortage of high-quality labelled data",
+   "High cost of computing power",
+   "Lack of model interpretability"
+  ],
+  "explanation": "Data quality, compute cost, explainability, talent and security/privacy are the standard adoption challenges. Why not the others: This is false: data drift means deployed models usually need monitoring and retraining.",
+  "ref": "Corvit AI-006 · A Brief Introduction to AI",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-007",
+  "type": "tf",
+  "qnum": 7,
+  "stem": "Data privacy and algorithmic bias are ethical and governance issues that organisations must address when adopting AI.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "Trustworthy AI covers privacy, fairness, transparency and security; these are part of AI adoption challenges.",
+  "ref": "Corvit AI-007 · A Brief Introduction to AI",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-008",
+  "type": "single",
+  "qnum": 8,
+  "stem": "In Huawei's full-stack AI portfolio, which component is the open-source deep learning framework?",
+  "options": [
+   "Ascend",
+   "CANN",
+   "MindSpore",
+   "ModelArts"
+  ],
+  "answer_letters": "C",
+  "answer_texts": [
+   "MindSpore"
+  ],
+  "explanation": "MindSpore is Huawei's all-scenario deep learning framework. Why not the others: Ascend is the AI processor (chip) series. CANN (Compute Architecture for Neural Networks) is the heterogeneous computing architecture/operator layer above the chip. ModelArts is the one-stop AI development platform on Huawei Cloud.",
+  "ref": "Corvit AI-008 · A Brief Introduction to AI",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-009",
+  "type": "single",
+  "qnum": 9,
+  "stem": "Order Huawei's AI full stack from the bottom (hardware) to the top (development platform).",
+  "options": [
+   "Ascend → CANN → MindSpore → ModelArts",
+   "CANN → Ascend → ModelArts → MindSpore",
+   "ModelArts → MindSpore → CANN → Ascend",
+   "Ascend → MindSpore → CANN → ModelArts"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Ascend → CANN → MindSpore → ModelArts"
+  ],
+  "explanation": "Chips (Ascend) sit at the bottom, CANN enables them, MindSpore runs on CANN, and ModelArts provides the development platform on top. Why not the others: CANN runs on Ascend chips, so it cannot be below them. This is top-to-bottom, not bottom-to-top. CANN must sit between the chip and the framework.",
+  "ref": "Corvit AI-009 · A Brief Introduction to AI",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-010",
+  "type": "multi",
+  "qnum": 10,
+  "stem": "Which of the following are Huawei Cloud EI capabilities available to developers? (Select all that apply.)",
+  "options": [
+   "Optical Character Recognition (OCR) APIs",
+   "ModelArts AI development platform",
+   "Pangu models",
+   "Elastic Volume Service (EVS)"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Optical Character Recognition (OCR) APIs",
+   "ModelArts AI development platform",
+   "Pangu models"
+  ],
+  "explanation": "OCR, ModelArts and Pangu are part of Huawei Cloud's AI/EI offering. Why not the others: EVS is block storage, an infrastructure service rather than an AI capability.",
+  "ref": "Corvit AI-010 · A Brief Introduction to AI",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-011",
+  "type": "single",
+  "qnum": 11,
+  "stem": "A retailer wants to count shoppers entering each store from CCTV images. Which AI field is the primary fit?",
+  "options": [
+   "Natural language processing",
+   "Computer vision",
+   "Speech recognition",
+   "Knowledge graphs"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Computer vision"
+  ],
+  "explanation": "Detecting and counting people in images is an object detection task in computer vision. Why not the others: NLP processes text, not images. Speech recognition processes audio. Knowledge graphs model entity relationships, not image content.",
+  "ref": "Corvit AI-011 · A Brief Introduction to AI",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-012",
+  "type": "tf",
+  "qnum": 12,
+  "stem": "AlphaGo's 2016 victory over Lee Sedol used only hand-written rules and no machine learning.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "explanation": "AlphaGo combined deep neural networks, reinforcement learning and Monte Carlo tree search.",
+  "ref": "Corvit AI-012 · A Brief Introduction to AI",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-013",
+  "type": "single",
+  "qnum": 13,
+  "stem": "A hospital says 'we want to use AI for our documents'. What should the requirement analyst do first?",
+  "options": [
+   "Choose a large model and start fine-tuning",
+   "Clarify the business goal, users, inputs/outputs and success criteria",
+   "Buy GPU servers",
+   "Write the test plan"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Clarify the business goal, users, inputs/outputs and success criteria"
+  ],
+  "explanation": "Requirement analysis starts by turning a vague business wish into a defined problem with measurable success criteria. Why not the others: Selecting a model before the problem is defined risks solving the wrong problem. Resource purchase comes after the solution is chosen. Testing is planned once requirements are defined.",
+  "ref": "Corvit AI-013 · AI Application Integration Requirement Analysis",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-014",
+  "type": "single",
+  "qnum": 14,
+  "stem": "A bank wants to automatically read amounts from scanned cheques and needs a working pilot in two weeks with no ML team. What is the most suitable approach?",
+  "options": [
+   "Train a custom OCR model from scratch",
+   "Call a ready-made Huawei Cloud OCR API",
+   "Build a rule-based expert system",
+   "Use a speech recognition service"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Call a ready-made Huawei Cloud OCR API"
+  ],
+  "explanation": "When a general API covers the need and time/skills are limited, calling an existing AI service is the fastest, lowest-risk option. Why not the others: Training from scratch needs data, skills and time the bank does not have. Rules cannot read handwriting or varied layouts reliably. The input is an image, not audio.",
+  "ref": "Corvit AI-014 · AI Application Integration Requirement Analysis",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-015",
+  "type": "multi",
+  "qnum": 15,
+  "stem": "Which items belong in a well-formed AI application requirement? (Select all that apply.)",
+  "options": [
+   "Measurable accuracy or latency target",
+   "Description of input data and its source",
+   "Expected output format",
+   "The colour scheme of the vendor's logo"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Measurable accuracy or latency target",
+   "Description of input data and its source",
+   "Expected output format"
+  ],
+  "explanation": "Good AI requirements specify data, outputs and measurable acceptance criteria. Why not the others: Branding is irrelevant to the AI requirement.",
+  "ref": "Corvit AI-015 · AI Application Integration Requirement Analysis",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-016",
+  "type": "tf",
+  "qnum": 16,
+  "stem": "Translating a business need into an AI technical problem includes deciding whether it is, for example, a classification, detection, regression or generation task.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "Framing the task type drives the choice of models, data and services.",
+  "ref": "Corvit AI-016 · AI Application Integration Requirement Analysis",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-017",
+  "type": "single",
+  "qnum": 17,
+  "stem": "A company wants to predict next month's sales value for each store from historical data. Which task type is this?",
+  "options": [
+   "Image classification",
+   "Regression",
+   "Object detection",
+   "Text generation"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Regression"
+  ],
+  "explanation": "Predicting a continuous numeric value is a regression task (in ModelArts ExeML, a predictive analytics project). Why not the others: No images are involved. No objects are being located in images. The output is a number, not text.",
+  "ref": "Corvit AI-017 · AI Application Integration Requirement Analysis",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-018",
+  "type": "single",
+  "qnum": 18,
+  "stem": "What does OCR do?",
+  "options": [
+   "Converts speech to text",
+   "Detects and extracts text from images and converts it into structured or editable data",
+   "Translates text between languages",
+   "Classifies images into categories"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Detects and extracts text from images and converts it into structured or editable data"
+  ],
+  "explanation": "Optical Character Recognition finds and reads text in images or scanned documents. Why not the others: That is automatic speech recognition (ASR). That is machine translation. That is image classification.",
+  "ref": "Corvit AI-018 · Huawei Cloud EI - OCR API Services",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-019",
+  "type": "single",
+  "qnum": 19,
+  "stem": "When calling a Huawei Cloud OCR API with token authentication, which request header carries the token?",
+  "options": [
+   "Authorization: Basic",
+   "X-Auth-Token",
+   "X-Subject-Token",
+   "X-Project-Id"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "X-Auth-Token"
+  ],
+  "explanation": "The token returned by IAM is sent to OCR in the X-Auth-Token request header. Why not the others: Basic auth is not used by Huawei Cloud APIs. X-Subject-Token is the IAM response header in which the token is returned, not the header used to call OCR. The project ID goes in the URI path, not this header.",
+  "ref": "Corvit AI-019 · Huawei Cloud EI - OCR API Services",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-020",
+  "type": "multi",
+  "qnum": 20,
+  "stem": "Which items do you need before calling the General Table OCR API with the Python SDK using AK/SK? (Select all that apply.)",
+  "options": [
+   "Access Key (AK) and Secret Key (SK)",
+   "Project ID of the target region",
+   "An active OCR service subscription in that region",
+   "A ModelArts real-time service"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Access Key (AK) and Secret Key (SK)",
+   "Project ID of the target region",
+   "An active OCR service subscription in that region"
+  ],
+  "explanation": "The SDK signs requests with AK/SK, needs the project ID, and the API must be subscribed in the same region where it is called. Why not the others: OCR is a ready-made API; no ModelArts deployment is needed. Note: this is lab-specific (from Corvit's lab guide) and is not covered in the course chapters; check it against the current Huawei Cloud SDK documentation.",
+  "ref": "Corvit AI-020 · Huawei Cloud EI - OCR API Services",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-021",
+  "type": "single",
+  "qnum": 21,
+  "stem": "A student subscribed to General Table OCR in AP-Singapore, but the SDK call fails with a 'service not subscribed' style error. The code builds the client with OcrRegion.value_of(\"ap-southeast-2\"). What is the most likely fix?",
+  "options": [
+   "Regenerate the AK/SK",
+   "Change the region to ap-southeast-3 (AP-Singapore)",
+   "Reinstall huaweicloudsdkcore",
+   "Increase the ECS flavor"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Change the region to ap-southeast-3 (AP-Singapore)"
+  ],
+  "explanation": "ap-southeast-2 is AP-Bangkok. The subscription is region-specific, so the client must use ap-southeast-3, AP-Singapore. Why not the others: Credentials are global to the account; the region mismatch is the problem. The SDK is installed (the call reached the service). Compute size does not affect API subscription.",
+  "ref": "Corvit AI-021 · Huawei Cloud EI - OCR API Services",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-022",
+  "type": "multi",
+  "qnum": 22,
+  "stem": "Which are typical OCR application scenarios? (Select all that apply.)",
+  "options": [
+   "Extracting fields from ID cards and passports",
+   "Digitising tables in scanned forms",
+   "Recognising text on invoices and receipts",
+   "Generating background music for videos"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Extracting fields from ID cards and passports",
+   "Digitising tables in scanned forms",
+   "Recognising text on invoices and receipts"
+  ],
+  "explanation": "Card, form, invoice and general text recognition are standard OCR scenarios. Why not the others: Music generation is unrelated to text recognition.",
+  "ref": "Corvit AI-022 · Huawei Cloud EI - OCR API Services",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-023",
+  "type": "tf",
+  "qnum": 23,
+  "stem": "On the OCR console, 'Online Debugging' lets you test an OCR API with an image URL without writing any code.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "Lab 3's closing note shows Service Calling > Online Debugging as a code-free way to test RecognizeGeneralTable. Note: this is lab-specific (from Corvit's lab guide) and is not covered in the course chapters; check it against the current Huawei Cloud console.",
+  "ref": "Corvit AI-023 · Huawei Cloud EI - OCR API Services",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-024",
+  "type": "single",
+  "qnum": 24,
+  "stem": "What is ModelArts?",
+  "options": [
+   "A Huawei Cloud block storage service",
+   "A one-stop AI development platform covering data processing, training, model management and deployment",
+   "An image-hosting website",
+   "A database migration tool"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "A one-stop AI development platform covering data processing, training, model management and deployment"
+  ],
+  "explanation": "ModelArts provides the full AI lifecycle: data, development, training, model management and inference deployment. Why not the others: That is EVS. Not related. That is DRS.",
+  "ref": "Corvit AI-024 · Introduction to Huawei Cloud ModelArts",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-025",
+  "type": "single",
+  "qnum": 25,
+  "stem": "In the ModelArts notebook labs, which Python library is used to copy a folder from the notebook to an OBS bucket?",
+  "options": [
+   "boto3",
+   "moxing (mox.file.copy_parallel)",
+   "shutil.copytree",
+   "requests"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "moxing (mox.file.copy_parallel)"
+  ],
+  "explanation": "MoXing is Huawei's file API; mox.file.copy_parallel copies directories between local paths and obs:// paths. Why not the others: boto3 is the AWS SDK. shutil works only on local file systems, not obs:// paths. requests is an HTTP client.",
+  "ref": "Corvit AI-025 · Introduction to Huawei Cloud ModelArts",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-026",
+  "type": "single",
+  "qnum": 26,
+  "stem": "Put the Goods Recognition lab in the correct order.",
+  "options": [
+   "Create OBS bucket → notebook downloads code/data and copies to OBS → create model from OBS → deploy real-time service → predict",
+   "Deploy real-time service → create OBS bucket → create model → predict",
+   "Create model → create notebook → deploy → create bucket",
+   "Predict → deploy → create model → create bucket"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Create OBS bucket → notebook downloads code/data and copies to OBS → create model from OBS → deploy real-time service → predict"
+  ],
+  "explanation": "A model must exist in OBS before it can be imported, and a service must be deployed before it can predict. Why not the others: A service cannot be deployed before the model exists. The model source (OBS) must exist first. This is fully reversed. Note: this is lab-specific (from Corvit's lab guide) and is not covered in the course chapters.",
+  "ref": "Corvit AI-026 · Introduction to Huawei Cloud ModelArts",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-027",
+  "type": "multi",
+  "qnum": 27,
+  "stem": "Which project types can ModelArts ExeML create? (Select all that apply.)",
+  "options": [
+   "Image classification",
+   "Object detection",
+   "Predictive analytics",
+   "Operating system patching"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Image classification",
+   "Object detection",
+   "Predictive analytics"
+  ],
+  "explanation": "ExeML provides zero-code projects such as image classification, object detection, predictive analytics and others. Why not the others: OS patching is not an AI project type.",
+  "ref": "Corvit AI-027 · Introduction to Huawei Cloud ModelArts",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-028",
+  "type": "single",
+  "qnum": 28,
+  "stem": "After testing a ModelArts real-time service in the lab exam, what is the correct post-processing step?",
+  "options": [
+   "Leave it running in case the examiner needs it later",
+   "Stop or delete the service and other billable resources as instructed",
+   "Delete your IAM user",
+   "Change the region"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Stop or delete the service and other billable resources as instructed"
+  ],
+  "explanation": "Cleaning up after testing is part of the lab task: stop or delete the service and any other billable resources as the instructions say, so nothing keeps running or charging. Why not the others: Running services keep billing and may breach task instructions. You need your IAM user to finish the exam. Changing region does not stop the service.",
+  "ref": "Corvit AI-028 · Lab exam skills",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-029",
+  "type": "tf",
+  "qnum": 29,
+  "stem": "In Lab 1, mounting an OBS parallel file system to /data/input lets the notebook save files with np.save directly into OBS through that path.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "The storage mount maps the OBS path into the notebook file system, so np.save('/data/input/...') writes to OBS. Note: this is lab-specific (from Corvit's lab guide) and is not covered in the course chapters; check it against the current ModelArts documentation.",
+  "ref": "Corvit AI-029 · Introduction to Huawei Cloud ModelArts",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-030",
+  "type": "single",
+  "qnum": 30,
+  "stem": "A real-time service stays in 'Deploying' and then fails. The model was created from OBS path /bucket/Superstore_Recognition/. What should you check first?",
+  "options": [
+   "That the meta model path points to the folder containing the model files and config (e.g. .../Superstore_Recognition/model/)",
+   "The notebook's Python version",
+   "The browser zoom level",
+   "Whether NumPy is installed locally"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "That the meta model path points to the folder containing the model files and config (e.g. .../Superstore_Recognition/model/)"
+  ],
+  "explanation": "Model import needs the directory with the model package and its configuration; pointing at the parent folder is a common cause of failed deployment. Why not the others: The notebook is not used by the deployed service. Not related. Local packages do not affect cloud deployment.",
+  "ref": "Corvit AI-030 · Introduction to Huawei Cloud ModelArts",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-031",
+  "type": "single",
+  "qnum": 31,
+  "stem": "Which description best fits a foundation model?",
+  "options": [
+   "A small model trained for one narrow task",
+   "A large model pre-trained on broad data that can be adapted to many downstream tasks",
+   "A rule-based expert system",
+   "A database index"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "A large model pre-trained on broad data that can be adapted to many downstream tasks"
+  ],
+  "explanation": "Foundation models are pre-trained at scale and adapted (fine-tuning, prompting) to many tasks. Why not the others: That describes a traditional task-specific model. Expert systems are rule-based, not pre-trained. Not related.",
+  "ref": "Corvit AI-031 · Introduction to Large Models",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-032",
+  "type": "single",
+  "qnum": 32,
+  "stem": "Which neural network architecture underlies most modern large language models?",
+  "options": [
+   "Convolutional neural network (CNN)",
+   "Transformer",
+   "Decision tree",
+   "Support vector machine"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Transformer"
+  ],
+  "explanation": "The Transformer (Vaswani et al., 2017), built on self-attention, is the backbone of GPT-style and Pangu NLP models. Why not the others: CNNs are mainly used for images. Decision trees are classical ML, not used for LLMs. SVMs are classical ML classifiers.",
+  "ref": "Corvit AI-032 · Introduction to Large Models",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-033",
+  "type": "multi",
+  "qnum": 33,
+  "stem": "Which are key technologies used to build and adapt large models? (Select all that apply.)",
+  "options": [
+   "Self-supervised pre-training",
+   "Fine-tuning (including parameter-efficient methods such as LoRA)",
+   "Reinforcement learning from human feedback (RLHF)",
+   "Normalising a relational schema to 3NF"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Self-supervised pre-training",
+   "Fine-tuning (including parameter-efficient methods such as LoRA)",
+   "Reinforcement learning from human feedback (RLHF)"
+  ],
+  "explanation": "Pre-training, fine-tuning and alignment (RLHF) are the core large-model techniques. Why not the others: Database normalisation is unrelated.",
+  "ref": "Corvit AI-033 · Introduction to Large Models",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-034",
+  "type": "single",
+  "qnum": 34,
+  "stem": "Huawei's Pangu models follow a hierarchical approach. Which layer provides general-purpose foundation models?",
+  "options": [
+   "L0",
+   "L1",
+   "L2",
+   "L3"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "L0"
+  ],
+  "explanation": "L0 holds foundation models (NLP, CV, multimodal, prediction, scientific computing); L1 adds industry models; L2 adds scenario-specific models. Why not the others: L1 is industry models built on L0. L2 is scenario models for specific tasks. There is no L3 layer in this scheme.",
+  "ref": "Corvit AI-034 · Introduction to Large Models",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-035",
+  "type": "tf",
+  "qnum": 35,
+  "stem": "Large language models can produce fluent but factually wrong answers ('hallucinations'), so outputs used in production should be verified or grounded.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "Hallucination is a known limitation; retrieval grounding, guardrails and human review are common mitigations.",
+  "ref": "Corvit AI-035 · Introduction to Large Models",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-036",
+  "type": "single",
+  "qnum": 36,
+  "stem": "How does a diffusion model generate an image?",
+  "options": [
+   "It starts from random noise and removes noise step by step with a learned denoiser",
+   "It retrieves the closest image from a database",
+   "It uses a single discriminator to judge real versus fake",
+   "It traces edges with a Sobel filter"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "It starts from random noise and removes noise step by step with a learned denoiser"
+  ],
+  "explanation": "Training learns to reverse a forward noising process; generation runs the reverse (denoising) process from noise. Why not the others: Diffusion models generate new images; they do not retrieve them. A discriminator is the GAN approach. Sobel is a classical edge detector.",
+  "ref": "Corvit AI-036 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-037",
+  "type": "multi",
+  "qnum": 37,
+  "stem": "Which are main components of Stable Diffusion? (Select all that apply.)",
+  "options": [
+   "A VAE that encodes images to latent space and decodes them back",
+   "A U-Net that predicts noise in latent space",
+   "A text encoder (CLIP) that turns the prompt into conditioning vectors",
+   "A recurrent speech decoder"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "A VAE that encodes images to latent space and decodes them back",
+   "A U-Net that predicts noise in latent space",
+   "A text encoder (CLIP) that turns the prompt into conditioning vectors"
+  ],
+  "explanation": "Stable Diffusion is a latent diffusion model: VAE + U-Net denoiser + CLIP text encoder, with cross-attention linking text to the U-Net. Why not the others: No speech decoder is involved.",
+  "ref": "Corvit AI-037 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-038",
+  "type": "single",
+  "qnum": 38,
+  "stem": "Why does Stable Diffusion run the diffusion process in latent space rather than pixel space?",
+  "options": [
+   "Latent space is smaller, which greatly reduces compute and memory while keeping quality",
+   "Pixel space cannot represent colour",
+   "Latent space removes the need for a text prompt",
+   "It makes the model deterministic"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Latent space is smaller, which greatly reduces compute and memory while keeping quality"
+  ],
+  "explanation": "Compressing images with the VAE (e.g. 512×512×3 to 64×64×4) makes denoising far cheaper. Why not the others: Pixel space represents colour fine; it is just expensive. Text conditioning is still used. Sampling remains stochastic unless the seed is fixed.",
+  "ref": "Corvit AI-038 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-039",
+  "type": "single",
+  "qnum": 39,
+  "stem": "Which Stable Diffusion mode takes an existing picture plus a prompt and produces a modified version of it?",
+  "options": [
+   "Text-to-image",
+   "Image-to-image",
+   "Speech-to-text",
+   "Text classification"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "Image-to-image"
+  ],
+  "explanation": "img2img adds noise to the input image and denoises it under the prompt; 'denoising strength' controls how far it departs from the original. Why not the others: Text-to-image starts from pure noise, not an input image. Not a Stable Diffusion mode. Not a generation mode.",
+  "ref": "Corvit AI-039 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-040",
+  "type": "multi",
+  "qnum": 40,
+  "stem": "Which generation parameters commonly control Stable Diffusion output? (Select all that apply.)",
+  "options": [
+   "Negative prompt",
+   "Sampling steps",
+   "CFG (classifier-free guidance) scale",
+   "The output image file format (PNG or JPEG)"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Negative prompt",
+   "Sampling steps",
+   "CFG (classifier-free guidance) scale"
+  ],
+  "explanation": "Negative prompts exclude content, sampling steps set the number of denoising iterations and the CFG scale sets how closely the image follows the prompt. The file format only changes how the finished image is saved, not what is generated.",
+  "ref": "Corvit AI-040 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-041",
+  "type": "single",
+  "qnum": 41,
+  "stem": "What does ControlNet add to Stable Diffusion?",
+  "options": [
+   "Spatial control from condition images such as edge maps, human pose or depth",
+   "A faster VAE",
+   "Speech input",
+   "Automatic copyright clearance"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Spatial control from condition images such as edge maps, human pose or depth"
+  ],
+  "explanation": "ControlNet attaches a trainable copy of the encoder that injects structural conditions (Canny, OpenPose, depth, etc.) into generation. Why not the others: It does not change the VAE. It does not handle audio. It has nothing to do with licensing.",
+  "ref": "Corvit AI-041 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-042",
+  "type": "single",
+  "qnum": 42,
+  "stem": "What is IP-Adapter mainly used for?",
+  "options": [
+   "Using a reference image as a prompt to transfer its style or subject into generated images",
+   "Assigning IP addresses to GPU nodes",
+   "Compressing model weights",
+   "Upscaling video frame rates"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Using a reference image as a prompt to transfer its style or subject into generated images"
+  ],
+  "explanation": "IP-Adapter ('image prompt adapter') adds decoupled cross-attention so image features condition generation alongside the text prompt. Why not the others: Despite the name, it has nothing to do with networking. It is not a compression method. It is not a video tool.",
+  "ref": "Corvit AI-042 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-043",
+  "type": "single",
+  "qnum": 43,
+  "stem": "A designer must keep the exact outline of a company logo while changing its texture to 'gold metal'. Which combination is most suitable?",
+  "options": [
+   "Text-to-image with a longer prompt only",
+   "ControlNet with an edge (e.g. Canny) map of the logo plus a texture prompt",
+   "IP-Adapter alone with a random photo",
+   "Reduce sampling steps to 1"
+  ],
+  "answer_letters": "B",
+  "answer_texts": [
+   "ControlNet with an edge (e.g. Canny) map of the logo plus a texture prompt"
+  ],
+  "explanation": "An edge-conditioned ControlNet preserves the shape while the prompt changes material and style. Why not the others: Text alone cannot guarantee the exact outline. A random reference image transfers style, not the logo's exact shape. One step produces noise-like, low-quality output.",
+  "ref": "Corvit AI-043 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-044",
+  "type": "single",
+  "qnum": 44,
+  "stem": "In a styled logo poster workflow, what is the usual first step?",
+  "options": [
+   "Prepare the logo/control image and decide the style and prompt",
+   "Publish the poster",
+   "Train a new base model from scratch",
+   "Delete the VAE"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Prepare the logo/control image and decide the style and prompt"
+  ],
+  "explanation": "The procedure starts by preparing inputs (logo, control image, style reference, prompt), then generating, refining and post-processing. Why not the others: Publishing is the last step. A base model is reused, not trained from scratch. The VAE is required.",
+  "ref": "Corvit AI-044 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-045",
+  "type": "multi",
+  "qnum": 45,
+  "stem": "How is AIGC changing the content industry? (Select all that apply.)",
+  "options": [
+   "Lower cost and faster production of draft visual content",
+   "Personalised content at scale",
+   "New concerns over copyright and deepfakes",
+   "It removes all need for human review"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Lower cost and faster production of draft visual content",
+   "Personalised content at scale",
+   "New concerns over copyright and deepfakes"
+  ],
+  "explanation": "AIGC speeds up production and personalisation but raises IP, authenticity and ethics issues that still need human oversight. Why not the others: Human review remains necessary for quality, accuracy and compliance.",
+  "ref": "Corvit AI-045 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-046",
+  "type": "tf",
+  "qnum": 46,
+  "stem": "AIGC stands for AI-Generated Content.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "AIGC refers to text, images, audio, video or code generated by AI models.",
+  "ref": "Corvit AI-046 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-047",
+  "type": "single",
+  "qnum": 47,
+  "stem": "Why is testing AI applications harder than testing traditional software?",
+  "options": [
+   "AI outputs are probabilistic and data-dependent, so there is often no single exact expected output (the test oracle problem)",
+   "AI applications cannot be tested at all",
+   "AI applications never contain bugs",
+   "Unit tests are not allowed for AI code"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "AI outputs are probabilistic and data-dependent, so there is often no single exact expected output (the test oracle problem)"
+  ],
+  "explanation": "Behaviour depends on data and is statistical, so testing relies on metrics, datasets and properties rather than exact expected values. Why not the others: They can be tested, with different methods. They can contain both code and model defects. Unit tests remain useful for the surrounding code.",
+  "ref": "Corvit AI-047 · AI Application Integration Product Testing",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-048",
+  "type": "multi",
+  "qnum": 48,
+  "stem": "Which metrics are commonly used to evaluate a classification model? (Select all that apply.)",
+  "options": [
+   "Precision",
+   "Recall",
+   "F1 score",
+   "Mean time between failures of the disk"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Precision",
+   "Recall",
+   "F1 score"
+  ],
+  "explanation": "Precision, recall, F1 and accuracy (plus confusion matrices) are standard classification metrics. Why not the others: MTBF is a hardware reliability metric.",
+  "ref": "Corvit AI-048 · AI Application Integration Product Testing",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-049",
+  "type": "single",
+  "qnum": 49,
+  "stem": "A fraud detector flags 100 transactions; 80 are real fraud. There were 200 fraud cases in total. What are its precision and recall?",
+  "options": [
+   "Precision 0.8, recall 0.4",
+   "Precision 0.4, recall 0.8",
+   "Precision 0.8, recall 0.8",
+   "Precision 0.5, recall 0.4"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Precision 0.8, recall 0.4"
+  ],
+  "explanation": "Precision = TP/(TP+FP) = 80/100 = 0.8. Recall = TP/(TP+FN) = 80/200 = 0.4. Why not the others: Precision and recall are swapped. Recall uses all 200 fraud cases as the denominator. Precision is 80/100, not 0.5.",
+  "ref": "Corvit AI-049 · AI Application Integration Product Testing",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-050",
+  "type": "single",
+  "qnum": 50,
+  "stem": "Testing shows a goods-recognition model often confuses two similar bottle brands. What is the best next step in the iteration loop?",
+  "options": [
+   "Collect and label more examples of both brands, retrain and re-evaluate",
+   "Ship it anyway",
+   "Turn off the camera",
+   "Reduce the test set size until accuracy looks better"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Collect and label more examples of both brands, retrain and re-evaluate"
+  ],
+  "explanation": "Testing findings feed back into data and model improvement; targeted data collection and retraining is the standard loop. Why not the others: Shipping a known defect harms users. Not a solution. Shrinking the test set hides the problem instead of fixing it.",
+  "ref": "Corvit AI-050 · AI Application Integration Product Testing",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-051",
+  "type": "tf",
+  "qnum": 51,
+  "stem": "Robustness testing checks how a model behaves when inputs are noisy, distorted or slightly changed (for example blurred or rotated images).",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "Robustness testing perturbs inputs to see whether predictions stay stable.",
+  "ref": "Corvit AI-051 · AI Application Integration Product Testing",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-052",
+  "type": "single",
+  "qnum": 52,
+  "stem": "In the API lab task, where do you create an Access Key for SDK authentication?",
+  "options": [
+   "My Credentials > Access Keys",
+   "ModelArts > Notebook",
+   "OBS > Buckets",
+   "ECS > Security Groups"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "My Credentials > Access Keys"
+  ],
+  "explanation": "Hover over the username, choose My Credentials, then Access Keys > Create Access Key and download credentials.csv. Why not the others: Notebooks do not issue credentials. OBS stores data, not account credentials. Security groups control network traffic.",
+  "ref": "Corvit AI-052 · Lab exam skills",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-053",
+  "type": "tf",
+  "qnum": 53,
+  "stem": "Hard-coding AK/SK values directly in source code that is shared or committed is the recommended practice.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "explanation": "Keep credentials in environment variables or a secrets store; the lab code itself reads them from environment variables.",
+  "ref": "Corvit AI-053 · Lab exam skills",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-054",
+  "type": "multi",
+  "qnum": 54,
+  "stem": "Which are typical AIGC applications in business? (Select all that apply.)",
+  "options": [
+   "Drafting marketing banners and posters",
+   "Generating product images in different backgrounds",
+   "Producing concept art for games and films",
+   "Replacing a database's backup schedule"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Drafting marketing banners and posters",
+   "Generating product images in different backgrounds",
+   "Producing concept art for games and films"
+  ],
+  "explanation": "Visual content creation for marketing, e-commerce and entertainment is a core AIGC use case. Why not the others: Backup scheduling is an IT operations task, not content generation.",
+  "ref": "Corvit AI-054 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-055",
+  "type": "single",
+  "qnum": 55,
+  "stem": "An online store wants to show the same handbag on a beach, in an office and in a café without new photo shoots. Which AIGC technique fits best?",
+  "options": [
+   "Inpainting/img2img to regenerate the background while keeping the product",
+   "Speech synthesis",
+   "OCR on the product label",
+   "Training a fraud model"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Inpainting/img2img to regenerate the background while keeping the product"
+  ],
+  "explanation": "Masking the product and regenerating only the background keeps the item consistent while changing the scene. Why not the others: Speech synthesis produces audio. OCR reads text; it does not create images. Not related to image creation.",
+  "ref": "Corvit AI-055 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-056",
+  "type": "single",
+  "qnum": 56,
+  "stem": "Which generative approach trains a generator against a discriminator, and was the dominant image-generation method before diffusion models?",
+  "options": [
+   "GAN (generative adversarial network)",
+   "Decision tree",
+   "K-means clustering",
+   "Linear regression"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "GAN (generative adversarial network)"
+  ],
+  "explanation": "GANs pit a generator against a discriminator; diffusion models later overtook them for stability and diversity. Why not the others: Decision trees are classifiers. K-means groups data; it does not generate images. Linear regression predicts numbers.",
+  "ref": "Corvit AI-056 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-057",
+  "type": "tf",
+  "qnum": 57,
+  "stem": "Because AIGC tools generate content automatically, brand, legal and factual review of AI-generated marketing material is no longer necessary.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "False",
+  "answer_texts": [
+   "False"
+  ],
+  "explanation": "AIGC speeds production, but copyright, brand consistency, bias and accuracy still need human review.",
+  "ref": "Corvit AI-057 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-058",
+  "type": "tf",
+  "qnum": 58,
+  "stem": "In a diffusion model, the forward process (adding noise) is fixed, and the neural network is trained to perform the reverse (denoising) process.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "The forward noising schedule is predefined; the model learns to predict and remove noise.",
+  "ref": "Corvit AI-058 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-059",
+  "type": "tf",
+  "qnum": 59,
+  "stem": "IP-Adapter and ControlNet can be used together: ControlNet to fix the layout or shape, and IP-Adapter to carry style from a reference image.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "They condition different aspects of generation and are commonly combined.",
+  "ref": "Corvit AI-059 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-060",
+  "type": "single",
+  "qnum": 60,
+  "stem": "In a logo poster run, the generated logo shape is distorted although the style looks right. ControlNet (Canny) is enabled. What should you adjust first?",
+  "options": [
+   "Increase the ControlNet weight/control strength (and check the edge map quality)",
+   "Remove the negative prompt",
+   "Lower the resolution to 64×64",
+   "Switch to a speech model"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Increase the ControlNet weight/control strength (and check the edge map quality)"
+  ],
+  "explanation": "ControlNet weight controls how strictly the structure is followed; a clean, high-contrast edge map also matters. Why not the others: The negative prompt is not what keeps the shape. Very low resolution worsens detail. Unrelated.",
+  "ref": "Corvit AI-060 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-061",
+  "type": "single",
+  "qnum": 61,
+  "stem": "What does increasing the number of sampling steps usually do in diffusion image generation?",
+  "options": [
+   "Adds detail but takes longer, with diminishing returns",
+   "Always makes images worse",
+   "Changes the text encoder",
+   "Removes the need for a seed"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Adds detail but takes longer, with diminishing returns"
+  ],
+  "explanation": "More denoising iterations refine the image but cost time; beyond a point quality gains are small. Why not the others: Too few steps hurt quality; more steps generally help up to a point. Steps do not change the text encoder. Seeds still control randomness.",
+  "ref": "Corvit AI-061 · Large Model Application - AI Painting",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-062",
+  "type": "single",
+  "qnum": 62,
+  "stem": "What does Huawei Cloud OCR typically return after recognising an image?",
+  "options": [
+   "Structured JSON with recognised text, positions and, for documents, field or cell values",
+   "An edited image file",
+   "An audio file",
+   "A trained model package"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Structured JSON with recognised text, positions and, for documents, field or cell values"
+  ],
+  "explanation": "OCR APIs return JSON results that downstream systems post-process. Why not the others: OCR does not edit images. OCR does not produce audio. OCR is a ready-made service; it does not hand you a model.",
+  "ref": "Corvit AI-062 · Huawei Cloud EI - OCR API Services",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-063",
+  "type": "single",
+  "qnum": 63,
+  "stem": "An HR team needs to digitise thousands of scanned attendance sheets laid out as grids of rows and columns. Which OCR API type fits best?",
+  "options": [
+   "General Table",
+   "Passport",
+   "Web Image",
+   "Speech recognition"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "General Table"
+  ],
+  "explanation": "General Table OCR keeps row/column structure, which suits grid-style forms. Why not the others: Passport OCR is for passports. Web Image targets text in web pictures, not table structure. Not an OCR API.",
+  "ref": "Corvit AI-063 · Huawei Cloud EI - OCR API Services",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-064",
+  "type": "multi",
+  "qnum": 64,
+  "stem": "Which stages of the AI lifecycle does ModelArts cover? (Select all that apply.)",
+  "options": [
+   "Data processing and labelling",
+   "Model development and training",
+   "Model management and deployment as services",
+   "Physical data-centre cooling"
+  ],
+  "answer_letters": "ABC",
+  "answer_texts": [
+   "Data processing and labelling",
+   "Model development and training",
+   "Model management and deployment as services"
+  ],
+  "explanation": "ModelArts is a one-stop platform from data to deployment. Why not the others: Facility management is not a ModelArts function.",
+  "ref": "Corvit AI-064 · Introduction to Huawei Cloud ModelArts",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-065",
+  "type": "tf",
+  "qnum": 65,
+  "stem": "ModelArts ExeML lets users build, train and deploy common model types without writing code.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "ExeML (automated ML) is the zero-code path in ModelArts.",
+  "ref": "Corvit AI-065 · Introduction to Huawei Cloud ModelArts",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-066",
+  "type": "single",
+  "qnum": 66,
+  "stem": "A mining company builds a model on top of a Pangu industry model to detect a specific conveyor-belt fault. In the hierarchical approach this model is:",
+  "options": [
+   "An L2 scenario model",
+   "An L0 foundation model",
+   "An L1 foundation model",
+   "Not a large model at all"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "An L2 scenario model"
+  ],
+  "explanation": "Scenario-specific models fine-tuned from industry (L1) or foundation (L0) models sit at L2. Why not the others: L0 is the general foundation layer. L1 is the industry layer, not foundation. It is derived from a large model.",
+  "ref": "Corvit AI-066 · Introduction to Large Models",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-067",
+  "type": "tf",
+  "qnum": 67,
+  "stem": "Monitoring a deployed model for data drift and feeding new labelled data back into training is part of the AI application iteration cycle.",
+  "options": [
+   "True",
+   "False"
+  ],
+  "answer_letters": "True",
+  "answer_texts": [
+   "True"
+  ],
+  "explanation": "Post-deployment monitoring and retraining close the loop between testing and optimisation.",
+  "ref": "Corvit AI-067 · AI Application Integration Product Testing",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-068",
+  "type": "single",
+  "qnum": 68,
+  "stem": "In the lab exam's ModelArts task, after the real-time service shows 'Running', how do you test it from the console?",
+  "options": [
+   "Open the service details, go to the Prediction tab, upload the test input and click Predict",
+   "Restart the notebook",
+   "Delete the OBS bucket",
+   "Create a new IAM user"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Open the service details, go to the Prediction tab, upload the test input and click Predict"
+  ],
+  "explanation": "The service's Prediction tab sends a test request and shows the JSON response. Why not the others: The notebook is not used to test the deployed service from the console. Deleting the bucket would break later steps. Not needed.",
+  "ref": "Corvit AI-068 · Lab exam skills",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-069",
+  "type": "single",
+  "qnum": 69,
+  "stem": "In an ExeML image classification project, what must you do before training can start?",
+  "options": [
+   "Label the images (assign a class to each) in the dataset",
+   "Deploy a real-time service",
+   "Create a VPC peering connection",
+   "Write a custom training script"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Label the images (assign a class to each) in the dataset"
+  ],
+  "explanation": "ExeML trains from labelled data; unlabelled images must be labelled first. Why not the others: Deployment comes after training. Networking is not needed for ExeML training. ExeML is zero-code.",
+  "ref": "Corvit AI-069 · Lab exam skills",
+  "flags": []
+ },
+ {
+  "file": "institute-AI-070",
+  "type": "single",
+  "qnum": 70,
+  "stem": "An ExeML project must predict whether a customer will churn from a CSV of customer attributes. Which ExeML project type should you create?",
+  "options": [
+   "Predictive analytics",
+   "Object detection",
+   "Image classification",
+   "Sound classification"
+  ],
+  "answer_letters": "A",
+  "answer_texts": [
+   "Predictive analytics"
+  ],
+  "explanation": "Tabular data with a target column is a predictive analytics project. Why not the others: Object detection works on images. Image classification works on images. Sound classification works on audio.",
+  "ref": "Corvit AI-070 · Lab exam skills",
+  "flags": []
+ }
+]

@@ -18,9 +18,10 @@ def _source_cards(state_key: str, include_all: bool) -> str:
         s[state_key] = s.settings["default_source"] if s.settings["default_source"] in keys else keys[0]
     chosen = s[state_key]
     grid = st.container(key=f"srcgrid_{state_key}")
+    per_row = 3 if len(keys) % 4 == 1 else 4  # never leave a single card alone on the last row
     for i, key in enumerate(keys):
-        if i % 4 == 0:  # row by row, so phones (where columns stack) keep the same order as desktop
-            cols = grid.columns(4)
+        if i % per_row == 0:  # row by row, so phones (where columns stack) keep the same order as desktop
+            cols = grid.columns(per_row)
         if key == "all":
             name, desc, n, badge, icon = ("All sources", "Every unique question from every source, mixed.",
                                           len(L.BANK), "", "hub")
@@ -29,7 +30,7 @@ def _source_cards(state_key: str, include_all: bool) -> str:
             name, desc, n, badge = src["name"], src["description"], len(L.select_ids([key])), ui.source_badge(key)
             icon = ui.SOURCE_ICON.get(key, "description")
         on = key == chosen
-        with cols[i % 4].container(border=True, key=f"srccard_{'on' if on else 'off'}_{state_key}_{key}"):
+        with cols[i % per_row].container(border=True, key=f"srccard_{'on' if on else 'off'}_{state_key}_{key}"):
             st.markdown(f'<div class="np-srccard"><div class="top"><span class="ic">{ui.icon(icon)}</span><b>{ui.esc(name)}</b>'
                         f'{ui.icon("check_circle", "check") if on else ""}</div><p>{ui.esc(desc)}</p>'
                         f'<div class="meta">{n} questions {badge}</div></div>', unsafe_allow_html=True)

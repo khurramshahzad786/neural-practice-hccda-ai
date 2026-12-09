@@ -18,7 +18,8 @@ DATA = json.loads((ROOT / "questions.json").read_text(encoding="utf-8"))
 BANK = {q["id"]: q for q in DATA["questions"]}
 SOURCES = {s["key"]: s for s in DATA["sources"]}
 SECTIONS = [k for k, s in SOURCES.items() if s["count"] or s["also_count"]]
-MENU = ["dashboard", "practice", "mock", "bank", "progress", "bookmarks", "mistakes", "tutor", "plan", "settings"]
+MENU = ["dashboard", "practice", "mock", "bank", "progress", "bookmarks", "mistakes", "tutor", "revision", "plan",
+        "settings"]
 SECRET = "AIza-test-DO-NOT-SHOW-7f3a9c"  # Gemini-shaped fake key
 REAL_LIST_MODELS = T.list_models
 REAL_TEST_MODEL = T.test_model
@@ -155,6 +156,25 @@ def test_course_material_questions_name_their_chapter_and_are_not_official():
     assert all(q["ref"].startswith("Course: ") and q["explanation"].strip() for q in course)
     assert all(len(q["answer"]) < len(q["options"]) for q in course if q["type"] == "multi")
     assert "material" not in L.OFFICIAL_SOURCES
+
+
+def test_corvit_questions_are_labelled_and_never_cite_the_confidential_outline():
+    import logic as L
+    corvit = [q for q in BANK.values() if q["source"] == "institute"]
+    assert len(corvit) == SOURCES["institute"]["count"] == 70
+    assert SOURCES["institute"]["name"] == "Corvit Shared Question Bank" and "institute" not in L.OFFICIAL_SOURCES
+    assert all(q["ref"].startswith("Corvit AI-") and q["explanation"].strip() for q in corvit)
+    quotes_outline = re.compile(r"exam outline|the outline (lists|says|states)|§", re.I)
+    assert not [q["id"] for q in corvit if quotes_outline.search(q["ref"] + " " + q["explanation"])]
+    assert all(len(q["answer"]) < len(q["options"]) for q in corvit if q["type"] == "multi")
+
+
+def test_quick_revision_page_shows_the_cheat_sheet_and_links_to_practice():
+    at = app("revision")
+    text = page_text(at)
+    assert "Quick Revision" in text and "Cheat sheet" in text and "ap-southeast-3" in text and "Corvit" in text
+    click(at, "rev_practice")
+    assert at.session_state["_page"] == "practice"
 
 
 def test_official_huawei_section_totals_100_points():

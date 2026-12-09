@@ -1,6 +1,6 @@
 # HCCDA-AI Practice Portal: Question Bank
 
-443 unique questions from 6 sources. Each section names where its questions come from and how the answers were obtained.
+513 unique questions from 7 sources. Each section names where its questions come from and how the answers were obtained.
 
 ## Huawei Practice Exam (30 questions)
 
@@ -4438,3 +4438,709 @@
 **Answer:** True
 
 > This is the stated outcome of the intelligent planning platform.
+
+## Corvit Shared Question Bank (70 questions)
+
+*Exam-preparation questions shared by Corvit, a training institute, covering all seven HCCDA-AI course modules and the lab exam. Each question has Corvit's explanation and, where given, why the other options are wrong.*  
+**Answers:** Corvit's answers (unofficial), checked by a blind reviewer; anything that could not be confirmed is flagged
+
+### Single answer
+
+**I001.** A bank wants to automatically read amounts from scanned cheques and needs a working pilot in two weeks with no ML team. What is the most suitable approach?
+
+- A. Train a custom OCR model from scratch
+- B. Call a ready-made Huawei Cloud OCR API ✅
+- C. Build a rule-based expert system
+- D. Use a speech recognition service
+
+**Answer:** B
+
+> When a general API covers the need and time/skills are limited, calling an existing AI service is the fastest, lowest-risk option. Why not the others: Training from scratch needs data, skills and time the bank does not have. Rules cannot read handwriting or varied layouts reliably. The input is an image, not audio.
+
+**I002.** A company wants to predict next month's sales value for each store from historical data. Which task type is this?
+
+- A. Image classification
+- B. Regression ✅
+- C. Object detection
+- D. Text generation
+
+**Answer:** B
+
+> Predicting a continuous numeric value is a regression task (in ModelArts ExeML, a predictive analytics project). Why not the others: No images are involved. No objects are being located in images. The output is a number, not text.
+
+**I003.** A designer must keep the exact outline of a company logo while changing its texture to 'gold metal'. Which combination is most suitable?
+
+- A. Text-to-image with a longer prompt only
+- B. ControlNet with an edge (e.g. Canny) map of the logo plus a texture prompt ✅
+- C. IP-Adapter alone with a random photo
+- D. Reduce sampling steps to 1
+
+**Answer:** B
+
+> An edge-conditioned ControlNet preserves the shape while the prompt changes material and style. Why not the others: Text alone cannot guarantee the exact outline. A random reference image transfers style, not the logo's exact shape. One step produces noise-like, low-quality output.
+
+**I004.** A fraud detector flags 100 transactions; 80 are real fraud. There were 200 fraud cases in total. What are its precision and recall?
+
+- A. Precision 0.8, recall 0.4 ✅
+- B. Precision 0.4, recall 0.8
+- C. Precision 0.8, recall 0.8
+- D. Precision 0.5, recall 0.4
+
+**Answer:** A
+
+> Precision = TP/(TP+FP) = 80/100 = 0.8. Recall = TP/(TP+FN) = 80/200 = 0.4. Why not the others: Precision and recall are swapped. Recall uses all 200 fraud cases as the denominator. Precision is 80/100, not 0.5.
+
+**I005.** A hospital says 'we want to use AI for our documents'. What should the requirement analyst do first?
+
+- A. Choose a large model and start fine-tuning
+- B. Clarify the business goal, users, inputs/outputs and success criteria ✅
+- C. Buy GPU servers
+- D. Write the test plan
+
+**Answer:** B
+
+> Requirement analysis starts by turning a vague business wish into a defined problem with measurable success criteria. Why not the others: Selecting a model before the problem is defined risks solving the wrong problem. Resource purchase comes after the solution is chosen. Testing is planned once requirements are defined.
+
+**I006.** A mining company builds a model on top of a Pangu industry model to detect a specific conveyor-belt fault. In the hierarchical approach this model is:
+
+- A. An L2 scenario model ✅
+- B. An L0 foundation model
+- C. An L1 foundation model
+- D. Not a large model at all
+
+**Answer:** A
+
+> Scenario-specific models fine-tuned from industry (L1) or foundation (L0) models sit at L2. Why not the others: L0 is the general foundation layer. L1 is the industry layer, not foundation. It is derived from a large model.
+
+**I007.** A real-time service stays in 'Deploying' and then fails. The model was created from OBS path /bucket/Superstore_Recognition/. What should you check first?
+
+- A. That the meta model path points to the folder containing the model files and config (e.g. .../Superstore_Recognition/model/) ✅
+- B. The notebook's Python version
+- C. The browser zoom level
+- D. Whether NumPy is installed locally
+
+**Answer:** A
+
+> Model import needs the directory with the model package and its configuration; pointing at the parent folder is a common cause of failed deployment. Why not the others: The notebook is not used by the deployed service. Not related. Local packages do not affect cloud deployment.
+
+**I008.** A retailer wants to count shoppers entering each store from CCTV images. Which AI field is the primary fit?
+
+- A. Natural language processing
+- B. Computer vision ✅
+- C. Speech recognition
+- D. Knowledge graphs
+
+**Answer:** B
+
+> Detecting and counting people in images is an object detection task in computer vision. Why not the others: NLP processes text, not images. Speech recognition processes audio. Knowledge graphs model entity relationships, not image content.
+
+**I009.** A student subscribed to General Table OCR in AP-Singapore, but the SDK call fails with a 'service not subscribed' style error. The code builds the client with OcrRegion.value_of("ap-southeast-2"). What is the most likely fix?
+
+- A. Regenerate the AK/SK
+- B. Change the region to ap-southeast-3 (AP-Singapore) ✅
+- C. Reinstall huaweicloudsdkcore
+- D. Increase the ECS flavor
+
+**Answer:** B
+
+> ap-southeast-2 is AP-Bangkok. The subscription is region-specific, so the client must use ap-southeast-3, AP-Singapore. Why not the others: Credentials are global to the account; the region mismatch is the problem. The SDK is installed (the call reached the service). Compute size does not affect API subscription.
+
+**I010.** After testing a ModelArts real-time service in the lab exam, what is the correct post-processing step?
+
+- A. Leave it running in case the examiner needs it later
+- B. Stop or delete the service and other billable resources as instructed ✅
+- C. Delete your IAM user
+- D. Change the region
+
+**Answer:** B
+
+> Cleaning up after testing is part of the lab task: stop or delete the service and any other billable resources as the instructions say, so nothing keeps running or charging. Why not the others: Running services keep billing and may breach task instructions. You need your IAM user to finish the exam. Changing region does not stop the service.
+
+**I011.** An ExeML project must predict whether a customer will churn from a CSV of customer attributes. Which ExeML project type should you create?
+
+- A. Predictive analytics ✅
+- B. Object detection
+- C. Image classification
+- D. Sound classification
+
+**Answer:** A
+
+> Tabular data with a target column is a predictive analytics project. Why not the others: Object detection works on images. Image classification works on images. Sound classification works on audio.
+
+**I012.** An HR team needs to digitise thousands of scanned attendance sheets laid out as grids of rows and columns. Which OCR API type fits best?
+
+- A. General Table ✅
+- B. Passport
+- C. Web Image
+- D. Speech recognition
+
+**Answer:** A
+
+> General Table OCR keeps row/column structure, which suits grid-style forms. Why not the others: Passport OCR is for passports. Web Image targets text in web pictures, not table structure. Not an OCR API.
+
+**I013.** An online store wants to show the same handbag on a beach, in an office and in a café without new photo shoots. Which AIGC technique fits best?
+
+- A. Inpainting/img2img to regenerate the background while keeping the product ✅
+- B. Speech synthesis
+- C. OCR on the product label
+- D. Training a fraud model
+
+**Answer:** A
+
+> Masking the product and regenerating only the background keeps the item consistent while changing the scene. Why not the others: Speech synthesis produces audio. OCR reads text; it does not create images. Not related to image creation.
+
+**I014.** How does a diffusion model generate an image?
+
+- A. It starts from random noise and removes noise step by step with a learned denoiser ✅
+- B. It retrieves the closest image from a database
+- C. It uses a single discriminator to judge real versus fake
+- D. It traces edges with a Sobel filter
+
+**Answer:** A
+
+> Training learns to reverse a forward noising process; generation runs the reverse (denoising) process from noise. Why not the others: Diffusion models generate new images; they do not retrieve them. A discriminator is the GAN approach. Sobel is a classical edge detector.
+
+**I015.** Huawei's Pangu models follow a hierarchical approach. Which layer provides general-purpose foundation models?
+
+- A. L0 ✅
+- B. L1
+- C. L2
+- D. L3
+
+**Answer:** A
+
+> L0 holds foundation models (NLP, CV, multimodal, prediction, scientific computing); L1 adds industry models; L2 adds scenario-specific models. Why not the others: L1 is industry models built on L0. L2 is scenario models for specific tasks. There is no L3 layer in this scheme.
+
+**I016.** In a logo poster run, the generated logo shape is distorted although the style looks right. ControlNet (Canny) is enabled. What should you adjust first?
+
+- A. Increase the ControlNet weight/control strength (and check the edge map quality) ✅
+- B. Remove the negative prompt
+- C. Lower the resolution to 64×64
+- D. Switch to a speech model
+
+**Answer:** A
+
+> ControlNet weight controls how strictly the structure is followed; a clean, high-contrast edge map also matters. Why not the others: The negative prompt is not what keeps the shape. Very low resolution worsens detail. Unrelated.
+
+**I017.** In a styled logo poster workflow, what is the usual first step?
+
+- A. Prepare the logo/control image and decide the style and prompt ✅
+- B. Publish the poster
+- C. Train a new base model from scratch
+- D. Delete the VAE
+
+**Answer:** A
+
+> The procedure starts by preparing inputs (logo, control image, style reference, prompt), then generating, refining and post-processing. Why not the others: Publishing is the last step. A base model is reused, not trained from scratch. The VAE is required.
+
+**I018.** In an ExeML image classification project, what must you do before training can start?
+
+- A. Label the images (assign a class to each) in the dataset ✅
+- B. Deploy a real-time service
+- C. Create a VPC peering connection
+- D. Write a custom training script
+
+**Answer:** A
+
+> ExeML trains from labelled data; unlabelled images must be labelled first. Why not the others: Deployment comes after training. Networking is not needed for ExeML training. ExeML is zero-code.
+
+**I019.** In Huawei's full-stack AI portfolio, which component is the open-source deep learning framework?
+
+- A. Ascend
+- B. CANN
+- C. MindSpore ✅
+- D. ModelArts
+
+**Answer:** C
+
+> MindSpore is Huawei's all-scenario deep learning framework. Why not the others: Ascend is the AI processor (chip) series. CANN (Compute Architecture for Neural Networks) is the heterogeneous computing architecture/operator layer above the chip. ModelArts is the one-stop AI development platform on Huawei Cloud.
+
+**I020.** In the API lab task, where do you create an Access Key for SDK authentication?
+
+- A. My Credentials > Access Keys ✅
+- B. ModelArts > Notebook
+- C. OBS > Buckets
+- D. ECS > Security Groups
+
+**Answer:** A
+
+> Hover over the username, choose My Credentials, then Access Keys > Create Access Key and download credentials.csv. Why not the others: Notebooks do not issue credentials. OBS stores data, not account credentials. Security groups control network traffic.
+
+**I021.** In the lab exam's ModelArts task, after the real-time service shows 'Running', how do you test it from the console?
+
+- A. Open the service details, go to the Prediction tab, upload the test input and click Predict ✅
+- B. Restart the notebook
+- C. Delete the OBS bucket
+- D. Create a new IAM user
+
+**Answer:** A
+
+> The service's Prediction tab sends a test request and shows the JSON response. Why not the others: The notebook is not used to test the deployed service from the console. Deleting the bucket would break later steps. Not needed.
+
+**I022.** In the ModelArts notebook labs, which Python library is used to copy a folder from the notebook to an OBS bucket?
+
+- A. boto3
+- B. moxing (mox.file.copy_parallel) ✅
+- C. shutil.copytree
+- D. requests
+
+**Answer:** B
+
+> MoXing is Huawei's file API; mox.file.copy_parallel copies directories between local paths and obs:// paths. Why not the others: boto3 is the AWS SDK. shutil works only on local file systems, not obs:// paths. requests is an HTTP client.
+
+**I023.** In which year was the term "artificial intelligence" proposed at the Dartmouth workshop, generally taken as the founding of AI as a field?
+
+- A. 1950
+- B. 1956 ✅
+- C. 1969
+- D. 1997
+
+**Answer:** B
+
+> John McCarthy and colleagues proposed the term at the Dartmouth Summer Research Project in 1956. Why not the others: 1950 is the year Turing published 'Computing Machinery and Intelligence' (the Turing test), before the term existed. 1969 is associated with Minsky and Papert's 'Perceptrons', which contributed to the first AI winter. 1997 is when IBM Deep Blue beat Garry Kasparov at chess.
+
+**I024.** Order Huawei's AI full stack from the bottom (hardware) to the top (development platform).
+
+- A. Ascend → CANN → MindSpore → ModelArts ✅
+- B. CANN → Ascend → ModelArts → MindSpore
+- C. ModelArts → MindSpore → CANN → Ascend
+- D. Ascend → MindSpore → CANN → ModelArts
+
+**Answer:** A
+
+> Chips (Ascend) sit at the bottom, CANN enables them, MindSpore runs on CANN, and ModelArts provides the development platform on top. Why not the others: CANN runs on Ascend chips, so it cannot be below them. This is top-to-bottom, not bottom-to-top. CANN must sit between the chip and the framework.
+
+**I025.** Put the Goods Recognition lab in the correct order.
+
+- A. Create OBS bucket → notebook downloads code/data and copies to OBS → create model from OBS → deploy real-time service → predict ✅
+- B. Deploy real-time service → create OBS bucket → create model → predict
+- C. Create model → create notebook → deploy → create bucket
+- D. Predict → deploy → create model → create bucket
+
+**Answer:** A
+
+> A model must exist in OBS before it can be imported, and a service must be deployed before it can predict. Why not the others: A service cannot be deployed before the model exists. The model source (OBS) must exist first. This is fully reversed. Note: this is lab-specific (from Corvit's lab guide) and is not covered in the course chapters.
+
+**I026.** Testing shows a goods-recognition model often confuses two similar bottle brands. What is the best next step in the iteration loop?
+
+- A. Collect and label more examples of both brands, retrain and re-evaluate ✅
+- B. Ship it anyway
+- C. Turn off the camera
+- D. Reduce the test set size until accuracy looks better
+
+**Answer:** A
+
+> Testing findings feed back into data and model improvement; targeted data collection and retraining is the standard loop. Why not the others: Shipping a known defect harms users. Not a solution. Shrinking the test set hides the problem instead of fixing it.
+
+**I027.** What does ControlNet add to Stable Diffusion?
+
+- A. Spatial control from condition images such as edge maps, human pose or depth ✅
+- B. A faster VAE
+- C. Speech input
+- D. Automatic copyright clearance
+
+**Answer:** A
+
+> ControlNet attaches a trainable copy of the encoder that injects structural conditions (Canny, OpenPose, depth, etc.) into generation. Why not the others: It does not change the VAE. It does not handle audio. It has nothing to do with licensing.
+
+**I028.** What does Huawei Cloud OCR typically return after recognising an image?
+
+- A. Structured JSON with recognised text, positions and, for documents, field or cell values ✅
+- B. An edited image file
+- C. An audio file
+- D. A trained model package
+
+**Answer:** A
+
+> OCR APIs return JSON results that downstream systems post-process. Why not the others: OCR does not edit images. OCR does not produce audio. OCR is a ready-made service; it does not hand you a model.
+
+**I029.** What does increasing the number of sampling steps usually do in diffusion image generation?
+
+- A. Adds detail but takes longer, with diminishing returns ✅
+- B. Always makes images worse
+- C. Changes the text encoder
+- D. Removes the need for a seed
+
+**Answer:** A
+
+> More denoising iterations refine the image but cost time; beyond a point quality gains are small. Why not the others: Too few steps hurt quality; more steps generally help up to a point. Steps do not change the text encoder. Seeds still control randomness.
+
+**I030.** What does OCR do?
+
+- A. Converts speech to text
+- B. Detects and extracts text from images and converts it into structured or editable data ✅
+- C. Translates text between languages
+- D. Classifies images into categories
+
+**Answer:** B
+
+> Optical Character Recognition finds and reads text in images or scanned documents. Why not the others: That is automatic speech recognition (ASR). That is machine translation. That is image classification.
+
+**I031.** What is IP-Adapter mainly used for?
+
+- A. Using a reference image as a prompt to transfer its style or subject into generated images ✅
+- B. Assigning IP addresses to GPU nodes
+- C. Compressing model weights
+- D. Upscaling video frame rates
+
+**Answer:** A
+
+> IP-Adapter ('image prompt adapter') adds decoupled cross-attention so image features condition generation alongside the text prompt. Why not the others: Despite the name, it has nothing to do with networking. It is not a compression method. It is not a video tool.
+
+**I032.** What is ModelArts?
+
+- A. A Huawei Cloud block storage service
+- B. A one-stop AI development platform covering data processing, training, model management and deployment ✅
+- C. An image-hosting website
+- D. A database migration tool
+
+**Answer:** B
+
+> ModelArts provides the full AI lifecycle: data, development, training, model management and inference deployment. Why not the others: That is EVS. Not related. That is DRS.
+
+**I033.** What is the correct relationship between AI, machine learning (ML) and deep learning (DL)?
+
+- A. DL ⊂ ML ⊂ AI ✅
+- B. AI ⊂ ML ⊂ DL
+- C. ML ⊂ DL ⊂ AI
+- D. They are three unrelated disciplines
+
+**Answer:** A
+
+> Deep learning is a subset of machine learning (neural networks with many layers), and machine learning is one approach to achieving AI. Why not the others: This reverses the nesting. Machine learning is broader than deep learning, not a subset of it. They are nested, not unrelated.
+
+**I034.** When calling a Huawei Cloud OCR API with token authentication, which request header carries the token?
+
+- A. Authorization: Basic
+- B. X-Auth-Token ✅
+- C. X-Subject-Token
+- D. X-Project-Id
+
+**Answer:** B
+
+> The token returned by IAM is sent to OCR in the X-Auth-Token request header. Why not the others: Basic auth is not used by Huawei Cloud APIs. X-Subject-Token is the IAM response header in which the token is returned, not the header used to call OCR. The project ID goes in the URI path, not this header.
+
+**I035.** Which description best fits a foundation model?
+
+- A. A small model trained for one narrow task
+- B. A large model pre-trained on broad data that can be adapted to many downstream tasks ✅
+- C. A rule-based expert system
+- D. A database index
+
+**Answer:** B
+
+> Foundation models are pre-trained at scale and adapted (fine-tuning, prompting) to many tasks. Why not the others: That describes a traditional task-specific model. Expert systems are rule-based, not pre-trained. Not related.
+
+**I036.** Which generative approach trains a generator against a discriminator, and was the dominant image-generation method before diffusion models?
+
+- A. GAN (generative adversarial network) ✅
+- B. Decision tree
+- C. K-means clustering
+- D. Linear regression
+
+**Answer:** A
+
+> GANs pit a generator against a discriminator; diffusion models later overtook them for stability and diversity. Why not the others: Decision trees are classifiers. K-means groups data; it does not generate images. Linear regression predicts numbers.
+
+**I037.** Which neural network architecture underlies most modern large language models?
+
+- A. Convolutional neural network (CNN)
+- B. Transformer ✅
+- C. Decision tree
+- D. Support vector machine
+
+**Answer:** B
+
+> The Transformer (Vaswani et al., 2017), built on self-attention, is the backbone of GPT-style and Pangu NLP models. Why not the others: CNNs are mainly used for images. Decision trees are classical ML, not used for LLMs. SVMs are classical ML classifiers.
+
+**I038.** Which school of AI holds that intelligence comes from networks of simple connected units whose connection weights are learned from data?
+
+- A. Symbolism
+- B. Connectionism ✅
+- C. Behaviourism
+- D. Expert systems
+
+**Answer:** B
+
+> Connectionism models intelligence with neural networks; deep learning is its modern form. Why not the others: Symbolism represents knowledge as symbols and logical rules. Behaviourism focuses on perception-action control loops (e.g. robotics) rather than learned weights. Expert systems are a symbolist application built from hand-written rules.
+
+**I039.** Which Stable Diffusion mode takes an existing picture plus a prompt and produces a modified version of it?
+
+- A. Text-to-image
+- B. Image-to-image ✅
+- C. Speech-to-text
+- D. Text classification
+
+**Answer:** B
+
+> img2img adds noise to the input image and denoises it under the prompt; 'denoising strength' controls how far it departs from the original. Why not the others: Text-to-image starts from pure noise, not an input image. Not a Stable Diffusion mode. Not a generation mode.
+
+**I040.** Why does Stable Diffusion run the diffusion process in latent space rather than pixel space?
+
+- A. Latent space is smaller, which greatly reduces compute and memory while keeping quality ✅
+- B. Pixel space cannot represent colour
+- C. Latent space removes the need for a text prompt
+- D. It makes the model deterministic
+
+**Answer:** A
+
+> Compressing images with the VAE (e.g. 512×512×3 to 64×64×4) makes denoising far cheaper. Why not the others: Pixel space represents colour fine; it is just expensive. Text conditioning is still used. Sampling remains stochastic unless the seed is fixed.
+
+**I041.** Why is testing AI applications harder than testing traditional software?
+
+- A. AI outputs are probabilistic and data-dependent, so there is often no single exact expected output (the test oracle problem) ✅
+- B. AI applications cannot be tested at all
+- C. AI applications never contain bugs
+- D. Unit tests are not allowed for AI code
+
+**Answer:** A
+
+> Behaviour depends on data and is statistical, so testing relies on metrics, datasets and properties rather than exact expected values. Why not the others: They can be tested, with different methods. They can contain both code and model defects. Unit tests remain useful for the surrounding code.
+
+### Multiple answer
+
+**I042.** How is AIGC changing the content industry? (Select all that apply.)
+
+- A. Lower cost and faster production of draft visual content ✅
+- B. Personalised content at scale ✅
+- C. New concerns over copyright and deepfakes ✅
+- D. It removes all need for human review
+
+**Answer:** ABC
+
+> AIGC speeds up production and personalisation but raises IP, authenticity and ethics issues that still need human oversight. Why not the others: Human review remains necessary for quality, accuracy and compliance.
+
+**I043.** Which are commonly cited challenges in enterprise AI adoption? (Select all that apply.)
+
+- A. Shortage of high-quality labelled data ✅
+- B. High cost of computing power ✅
+- C. Lack of model interpretability ✅
+- D. AI models never need retraining once deployed
+
+**Answer:** ABC
+
+> Data quality, compute cost, explainability, talent and security/privacy are the standard adoption challenges. Why not the others: This is false: data drift means deployed models usually need monitoring and retraining.
+
+**I044.** Which are key technologies used to build and adapt large models? (Select all that apply.)
+
+- A. Self-supervised pre-training ✅
+- B. Fine-tuning (including parameter-efficient methods such as LoRA) ✅
+- C. Reinforcement learning from human feedback (RLHF) ✅
+- D. Normalising a relational schema to 3NF
+
+**Answer:** ABC
+
+> Pre-training, fine-tuning and alignment (RLHF) are the core large-model techniques. Why not the others: Database normalisation is unrelated.
+
+**I045.** Which are main components of Stable Diffusion? (Select all that apply.)
+
+- A. A VAE that encodes images to latent space and decodes them back ✅
+- B. A U-Net that predicts noise in latent space ✅
+- C. A text encoder (CLIP) that turns the prompt into conditioning vectors ✅
+- D. A recurrent speech decoder
+
+**Answer:** ABC
+
+> Stable Diffusion is a latent diffusion model: VAE + U-Net denoiser + CLIP text encoder, with cross-attention linking text to the U-Net. Why not the others: No speech decoder is involved.
+
+**I046.** Which are typical AIGC applications in business? (Select all that apply.)
+
+- A. Drafting marketing banners and posters ✅
+- B. Generating product images in different backgrounds ✅
+- C. Producing concept art for games and films ✅
+- D. Replacing a database's backup schedule
+
+**Answer:** ABC
+
+> Visual content creation for marketing, e-commerce and entertainment is a core AIGC use case. Why not the others: Backup scheduling is an IT operations task, not content generation.
+
+**I047.** Which are typical OCR application scenarios? (Select all that apply.)
+
+- A. Extracting fields from ID cards and passports ✅
+- B. Digitising tables in scanned forms ✅
+- C. Recognising text on invoices and receipts ✅
+- D. Generating background music for videos
+
+**Answer:** ABC
+
+> Card, form, invoice and general text recognition are standard OCR scenarios. Why not the others: Music generation is unrelated to text recognition.
+
+**I048.** Which generation parameters commonly control Stable Diffusion output? (Select all that apply.)
+
+- A. Negative prompt ✅
+- B. Sampling steps ✅
+- C. CFG (classifier-free guidance) scale ✅
+- D. The output image file format (PNG or JPEG)
+
+**Answer:** ABC
+
+> Negative prompts exclude content, sampling steps set the number of denoising iterations and the CFG scale sets how closely the image follows the prompt. The file format only changes how the finished image is saved, not what is generated.
+
+**I049.** Which items belong in a well-formed AI application requirement? (Select all that apply.)
+
+- A. Measurable accuracy or latency target ✅
+- B. Description of input data and its source ✅
+- C. Expected output format ✅
+- D. The colour scheme of the vendor's logo
+
+**Answer:** ABC
+
+> Good AI requirements specify data, outputs and measurable acceptance criteria. Why not the others: Branding is irrelevant to the AI requirement.
+
+**I050.** Which items do you need before calling the General Table OCR API with the Python SDK using AK/SK? (Select all that apply.)
+
+- A. Access Key (AK) and Secret Key (SK) ✅
+- B. Project ID of the target region ✅
+- C. An active OCR service subscription in that region ✅
+- D. A ModelArts real-time service
+
+**Answer:** ABC
+
+> The SDK signs requests with AK/SK, needs the project ID, and the API must be subscribed in the same region where it is called. Why not the others: OCR is a ready-made API; no ModelArts deployment is needed. Note: this is lab-specific (from Corvit's lab guide) and is not covered in the course chapters; check it against the current Huawei Cloud SDK documentation.
+
+**I051.** Which metrics are commonly used to evaluate a classification model? (Select all that apply.)
+
+- A. Precision ✅
+- B. Recall ✅
+- C. F1 score ✅
+- D. Mean time between failures of the disk
+
+**Answer:** ABC
+
+> Precision, recall, F1 and accuracy (plus confusion matrices) are standard classification metrics. Why not the others: MTBF is a hardware reliability metric.
+
+**I052.** Which of the following are Huawei Cloud EI capabilities available to developers? (Select all that apply.)
+
+- A. Optical Character Recognition (OCR) APIs ✅
+- B. ModelArts AI development platform ✅
+- C. Pangu models ✅
+- D. Elastic Volume Service (EVS)
+
+**Answer:** ABC
+
+> OCR, ModelArts and Pangu are part of Huawei Cloud's AI/EI offering. Why not the others: EVS is block storage, an infrastructure service rather than an AI capability.
+
+**I053.** Which of the following are major application fields of AI? (Select all that apply.)
+
+- A. Computer vision ✅
+- B. Natural language processing ✅
+- C. Speech processing ✅
+- D. Relational database normalisation
+
+**Answer:** ABC
+
+> Vision, language and speech are the three classic perception-oriented AI fields covered in the course. Why not the others: Database normalisation is a data-modelling technique, not an AI field.
+
+**I054.** Which project types can ModelArts ExeML create? (Select all that apply.)
+
+- A. Image classification ✅
+- B. Object detection ✅
+- C. Predictive analytics ✅
+- D. Operating system patching
+
+**Answer:** ABC
+
+> ExeML provides zero-code projects such as image classification, object detection, predictive analytics and others. Why not the others: OS patching is not an AI project type.
+
+**I055.** Which stages of the AI lifecycle does ModelArts cover? (Select all that apply.)
+
+- A. Data processing and labelling ✅
+- B. Model development and training ✅
+- C. Model management and deployment as services ✅
+- D. Physical data-centre cooling
+
+**Answer:** ABC
+
+> ModelArts is a one-stop platform from data to deployment. Why not the others: Facility management is not a ModelArts function.
+
+### True or False
+
+**I056.** AIGC stands for AI-Generated Content.
+
+**Answer:** True
+
+> AIGC refers to text, images, audio, video or code generated by AI models.
+
+**I057.** AlphaGo's 2016 victory over Lee Sedol used only hand-written rules and no machine learning.
+
+**Answer:** False
+
+> AlphaGo combined deep neural networks, reinforcement learning and Monte Carlo tree search.
+
+**I058.** Because AIGC tools generate content automatically, brand, legal and factual review of AI-generated marketing material is no longer necessary.
+
+**Answer:** False
+
+> AIGC speeds production, but copyright, brand consistency, bias and accuracy still need human review.
+
+**I059.** Data privacy and algorithmic bias are ethical and governance issues that organisations must address when adopting AI.
+
+**Answer:** True
+
+> Trustworthy AI covers privacy, fairness, transparency and security; these are part of AI adoption challenges.
+
+**I060.** Hard-coding AK/SK values directly in source code that is shared or committed is the recommended practice.
+
+**Answer:** False
+
+> Keep credentials in environment variables or a secrets store; the lab code itself reads them from environment variables.
+
+**I061.** In a diffusion model, the forward process (adding noise) is fixed, and the neural network is trained to perform the reverse (denoising) process.
+
+**Answer:** True
+
+> The forward noising schedule is predefined; the model learns to predict and remove noise.
+
+**I062.** In Lab 1, mounting an OBS parallel file system to /data/input lets the notebook save files with np.save directly into OBS through that path.
+
+**Answer:** True
+
+> The storage mount maps the OBS path into the notebook file system, so np.save('/data/input/...') writes to OBS. Note: this is lab-specific (from Corvit's lab guide) and is not covered in the course chapters; check it against the current ModelArts documentation.
+
+**I063.** IP-Adapter and ControlNet can be used together: ControlNet to fix the layout or shape, and IP-Adapter to carry style from a reference image.
+
+**Answer:** True
+
+> They condition different aspects of generation and are commonly combined.
+
+**I064.** Large language models can produce fluent but factually wrong answers ('hallucinations'), so outputs used in production should be verified or grounded.
+
+**Answer:** True
+
+> Hallucination is a known limitation; retrieval grounding, guardrails and human review are common mitigations.
+
+**I065.** ModelArts ExeML lets users build, train and deploy common model types without writing code.
+
+**Answer:** True
+
+> ExeML (automated ML) is the zero-code path in ModelArts.
+
+**I066.** Monitoring a deployed model for data drift and feeding new labelled data back into training is part of the AI application iteration cycle.
+
+**Answer:** True
+
+> Post-deployment monitoring and retraining close the loop between testing and optimisation.
+
+**I067.** On the OCR console, 'Online Debugging' lets you test an OCR API with an image URL without writing any code.
+
+**Answer:** True
+
+> Lab 3's closing note shows Service Calling > Online Debugging as a code-free way to test RecognizeGeneralTable. Note: this is lab-specific (from Corvit's lab guide) and is not covered in the course chapters; check it against the current Huawei Cloud console.
+
+**I068.** Robustness testing checks how a model behaves when inputs are noisy, distorted or slightly changed (for example blurred or rotated images).
+
+**Answer:** True
+
+> Robustness testing perturbs inputs to see whether predictions stay stable.
+
+**I069.** The Turing test judges whether a machine is intelligent by checking whether a human evaluator can reliably tell its text responses apart from a human's.
+
+**Answer:** True
+
+> Turing's 1950 'imitation game' asks whether an interrogator can distinguish the machine from a human through conversation alone.
+
+**I070.** Translating a business need into an AI technical problem includes deciding whether it is, for example, a classification, detection, regression or generation task.
+
+**Answer:** True
+
+> Framing the task type drives the choice of models, data and services.

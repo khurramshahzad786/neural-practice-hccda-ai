@@ -1,0 +1,38 @@
+{
+  "_about": "Review decisions for the Corvit bank (tools/parse_institute.py). A blind reviewer agreed with all 70 answers; the four lab items below could not be confirmed from the course chapters, and AI-040 had every option correct. AI-028's explanation quoted the confidential exam outline, so it is reworded.",
+  "AI-040": {
+    "options": [
+      "Negative prompt",
+      "Sampling steps",
+      "CFG (classifier-free guidance) scale",
+      "The output image file format (PNG or JPEG)"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "exp": "Negative prompts exclude content, sampling steps set the number of denoising iterations and the CFG scale sets how closely the image follows the prompt. The file format only changes how the finished image is saved, not what is generated.",
+    "wrong": [
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  "AI-020": {
+    "append_exp": "Note: this is lab-specific (from Corvit's lab guide) and is not covered in the course chapters; check it against the current Huawei Cloud SDK documentation."
+  },
+  "AI-023": {
+    "append_exp": "Note: this is lab-specific (from Corvit's lab guide) and is not covered in the course chapters; check it against the current Huawei Cloud console."
+  },
+  "AI-026": {
+    "append_exp": "Note: this is lab-specific (from Corvit's lab guide) and is not covered in the course chapters."
+  },
+  "AI-029": {
+    "append_exp": "Note: this is lab-specific (from Corvit's lab guide) and is not covered in the course chapters; check it against the current ModelArts documentation."
+  },
+  "AI-028": {
+    "exp": "Cleaning up after testing is part of the lab task: stop or delete the service and any other billable resources as the instructions say, so nothing keeps running or charging."
+  }
+}

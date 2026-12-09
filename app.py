@@ -10,12 +10,13 @@ import streamlit as st
 
 import logic as L
 import ui
-from views import bank, dashboard, exam, practice, progress, results, settings, tutor_dock, tutor_page
+from views import bank, dashboard, exam, practice, progress, results, revision, settings, tutor_dock, tutor_page
 import reload_guard
 
 # After a new commit is pulled into a running app, bring already-imported modules up to date (dependencies first).
 reload_guard.refresh(["tutor", "logic", "ui", "views.tutor_page", "views.tutor_dock", "views.bank", "views.dashboard",
-                      "views.exam", "views.practice", "views.progress", "views.results", "views.settings"])
+                      "views.exam", "views.practice", "views.progress", "views.revision", "views.results",
+                      "views.settings"])
 
 st.set_page_config(
     page_title="HCCDA-AI Practice Portal · Neural ThinkPad",
@@ -39,12 +40,14 @@ PAGES = {
     "mistakes": st.Page(bank.render_mistakes, title="Mistake Notebook", icon=":material/edit_note:",
                         url_path="mistakes"),
     "tutor": st.Page(tutor_page.render, title="AI Tutor", icon=":material/smart_toy:", url_path="tutor"),
+    "revision": st.Page(revision.render, title="Quick Revision", icon=":material/bolt:", url_path="revision"),
     "plan": st.Page(progress.render_study_plan, title="Study Plan", icon=":material/calendar_month:", url_path="plan"),
     "settings": st.Page(settings.render, title="Settings", icon=":material/settings:", url_path="settings"),
     "exam": st.Page(exam.render, title="Current Exam", icon=":material/play_circle:", url_path="exam"),
     "results": st.Page(results.render, title="Results", icon=":material/emoji_events:", url_path="results"),
 }
-MENU = ["dashboard", "practice", "mock", "bank", "progress", "bookmarks", "mistakes", "tutor", "plan", "settings"]
+MENU = ["dashboard", "practice", "mock", "bank", "progress", "bookmarks", "mistakes", "tutor", "revision", "plan",
+        "settings"]
 
 stage = L.ss().get("stage")
 session = ["exam"] if stage == "exam" else ["results"] if stage == "result" else []

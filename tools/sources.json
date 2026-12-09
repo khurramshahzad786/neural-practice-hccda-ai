@@ -49,6 +49,13 @@
       "description": "Exam-style questions written by Neural ThinkPad from the 12 HCCDA-AI course chapters on the Huawei course portal: AI basics, Huawei AI solutions, requirement analysis, OCR API services, ModelArts, foundation models and LLMs, product testing, and AI painting (Stable Diffusion, IP-Adapter, ControlNet). Each question names its chapter.",
       "answers": "Answers taken from the course chapter text and checked by a second reviewer (unofficial)",
       "trust": 7
+    },
+    {
+      "key": "institute",
+      "name": "Corvit Shared Question Bank",
+      "description": "Exam-preparation questions shared by Corvit, a training institute, covering all seven HCCDA-AI course modules and the lab exam. Each question has Corvit's explanation and, where given, why the other options are wrong.",
+      "answers": "Corvit's answers (unofficial), checked by a blind reviewer; anything that could not be confirmed is flagged",
+      "trust": 8
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 A free practice app for the Huawei **HCCDA-AI** certification, by **Neural ThinkPad**. Built with Streamlit.
 
-- **443 unique questions in labelled sections.** Every question shows where it comes from:
+- **513 unique questions in labelled sections.** Every question shows where it comes from:
 
   | Section | Questions | Answers |
   |---|---|---|
@@ -13,6 +13,7 @@ A free practice app for the Huawei **HCCDA-AI** certification, by **Neural Think
   | CSDN Community Question Bank | 43 (+1 shared with Huawei) | Unofficial: from two public CSDN posts, translated from Chinese; one clear error corrected and flagged |
   | Teacher Practice Set | 30 (its own section; the same questions as the Huawei exam) | Official Huawei answers. The teacher key matched on 29 of 30 |
   | Huawei Course Material | 152 (62 single, 47 multiple, 43 true/false) | Unofficial: written by Neural ThinkPad from the 12 HCCDA-AI course chapters; every answer comes from the chapter text and was confirmed by a second, blind reviewer. Each question names its chapter |
+  | Corvit Shared Question Bank | 70 (41 single, 14 multiple, 15 true/false) | Unofficial: shared by Corvit (training institute) with explanations and why the other options are wrong. A blind reviewer agreed with all 70 answers; four lab-specific items carry a note that the course chapters do not cover them |
 
 ## Features
 
@@ -29,6 +30,7 @@ A free practice app for the Huawei **HCCDA-AI** certification, by **Neural Think
 - **My Progress** has a score trend chart and mastery by source and by question type.
 - **Mistake Notebook** and **Bookmarks** let you practise just those questions.
 - **Question Bank** lets you search every question, with its answer and explanation.
+- **Quick Revision**: the whole exam on one page (cheat sheet, exam weighting, common traps, lab exam drill and a final-week plan), based on Corvit's revision guide.
 - **Study Plan** uses the official exam weighting, your weakest areas and a 7-day plan.
 - **AI Tutor** is a study chat that works with Google Gemini, OpenAI or Anthropic Claude, using the student's own API key.
   - "Ask AI Tutor about this question" is available after you answer, or after you submit a mock exam.
