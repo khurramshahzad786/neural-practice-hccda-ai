@@ -11,12 +11,16 @@ import streamlit as st
 import logic as L
 import ui
 from views import bank, dashboard, exam, practice, progress, results, revision, settings, tutor_dock, tutor_page
+import importlib
+
 import reload_guard
 
-# After a new commit is pulled into a running app, bring already-imported modules up to date (dependencies first).
+# After a new commit is pulled into a running app, bring already-imported modules (and the question bank) up to
+# date, dependencies first. app.py itself runs fresh each time, so it reloads the guard too.
+importlib.reload(reload_guard)
 reload_guard.refresh(["tutor", "logic", "ui", "views.tutor_page", "views.tutor_dock", "views.bank", "views.dashboard",
                       "views.exam", "views.practice", "views.progress", "views.revision", "views.results",
-                      "views.settings"])
+                      "views.settings"], data_files=[L.DATA_FILE])
 
 st.set_page_config(
     page_title="HCCDA-AI Practice Portal · Neural ThinkPad",

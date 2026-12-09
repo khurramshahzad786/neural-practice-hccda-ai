@@ -576,62 +576,62 @@ def test_stream_reply_requires_a_key():
 
 
 # --------------------------------------------------------------------------- deploy safety
-def test_reload_guard_refreshes_a_module_changed_after_import(tmp_path, monkeypatch):
-    """Streamlit Cloud can pull new code without restarting Python: stale modules must be re-imported."""
+def _demo_module(tmp_path, monkeypatch, name: str, data: Path):
     import importlib
+
+    monkeypatch.syspath_prepend(str(tmp_path))
+    (tmp_path / f"{name}.py").write_text(f"import json\nITEMS = json.load(open({str(data)!r}))\n", encoding="utf-8")
+    importlib.invalidate_caches()
+    return importlib.import_module(name)
+
+
+def test_reload_guard_reimports_once_per_process_then_only_after_a_change(tmp_path, monkeypatch):
+    """Streamlit Cloud can pull new code without restarting Python, so stale modules must be re-imported.
+    No .pyc files are needed: the guard compares file fingerprints it keeps for this Python process."""
     import os
     import sys
 
     import reload_guard
 
-    monkeypatch.setattr(sys, "dont_write_bytecode", False)
-    monkeypatch.syspath_prepend(str(tmp_path))
+    data = tmp_path / "items.json"
+    data.write_text("[1]", encoding="utf-8")
+    mod = _demo_module(tmp_path, monkeypatch, "np_guard_demo", data)
     src = tmp_path / "np_guard_demo.py"
-    src.write_text("VALUE = 1\n", encoding="utf-8")
-    old = os.path.getmtime(src) - 100
-    os.utime(src, (old, old))
-    importlib.invalidate_caches()
-    mod = importlib.import_module("np_guard_demo")
     try:
-        assert reload_guard.refresh(["np_guard_demo"]) == []  # freshly imported: nothing to do
-        src.write_text("VALUE = 2\n", encoding="utf-8")  # a new commit arrives
-        os.utime(src, (old + 50, old + 50))
-        assert reload_guard.refresh(["np_guard_demo"]) == ["np_guard_demo"] and mod.VALUE == 2
+        # a process that was already running when the commit arrived cannot tell what it imported: reload once
+        assert reload_guard.refresh(["np_guard_demo"]) == ["np_guard_demo"]
+        assert reload_guard.refresh(["np_guard_demo"]) == []
+        src.write_text("import json\nITEMS = ['new code']\n", encoding="utf-8")  # a new commit arrives
+        os.utime(src, ns=(os.stat(src).st_mtime_ns + 10**9,) * 2)
+        assert reload_guard.refresh(["np_guard_demo"]) == ["np_guard_demo"] and mod.ITEMS == ["new code"]
         assert reload_guard.refresh(["np_guard_demo"]) == []  # once only
     finally:
         sys.modules.pop("np_guard_demo", None)
 
 
-def test_reload_guard_refreshes_a_module_whose_data_file_changed(tmp_path, monkeypatch):
+def test_reload_guard_reimports_when_only_the_question_file_changes(tmp_path, monkeypatch):
     """A commit that changes only questions.json must still reach the bank that logic loaded at import time."""
-    import importlib
     import sys
 
     import reload_guard
 
-    monkeypatch.syspath_prepend(str(tmp_path))
-    data = tmp_path / "np_data_demo.json"
+    data = tmp_path / "items.json"
     data.write_text("[1]", encoding="utf-8")
-    (tmp_path / "np_data_demo.py").write_text(
-        "import json, os\n"
-        f"FILE = {str(data)!r}\n"
-        "def data_stamp():\n    s = os.stat(FILE)\n    return s.st_mtime_ns, s.st_size\n"
-        "DATA_STAMP = data_stamp()\n"
-        "ITEMS = json.load(open(FILE))\n", encoding="utf-8")
-    importlib.invalidate_caches()
-    mod = importlib.import_module("np_data_demo")
+    mod = _demo_module(tmp_path, monkeypatch, "np_data_demo", data)
     try:
-        assert reload_guard.refresh(["np_data_demo"]) == []
+        reload_guard.refresh(["np_data_demo"], data_files=[data])
+        assert reload_guard.refresh(["np_data_demo"], data_files=[data]) == []
         data.write_text("[1, 2, 3]", encoding="utf-8")  # only the data changes
-        assert reload_guard.refresh(["np_data_demo"]) == ["np_data_demo"] and mod.ITEMS == [1, 2, 3]
-        assert reload_guard.refresh(["np_data_demo"]) == []
+        assert reload_guard.refresh(["np_data_demo"], data_files=[data]) == ["np_data_demo"] and mod.ITEMS == [1, 2, 3]
+        assert reload_guard.refresh(["np_data_demo"], data_files=[data]) == []
     finally:
         sys.modules.pop("np_data_demo", None)
 
 
-def test_logic_exposes_the_data_stamp_the_bank_was_loaded_from():
-    import logic as L
-    assert L.DATA_STAMP == L.data_stamp() and len(L.BANK) == DATA["count"]
+def test_app_watches_the_question_file_and_reloads_its_guard():
+    source = Path(APP).read_text(encoding="utf-8")
+    assert "importlib.reload(reload_guard)" in source and "data_files=[L.DATA_FILE]" in source
+
 
 
 # --------------------------------------------------------------------------- model check
