@@ -42,6 +42,13 @@
       "description": "The teacher's 30-question practice set (9 true/false, 12 single, 9 multiple choice). These are the same questions as the Huawei Practice Exam. The teacher's answer key matched the official answers on 29 of 30; the one difference (the 'cat node' knowledge-representation question) uses the official answer, Symbolism.",
       "answers": "Official Huawei answers (teacher key checked against them)",
       "trust": 6
+    },
+    {
+      "key": "material",
+      "name": "Huawei Course Material",
+      "description": "Exam-style questions written by Neural ThinkPad from the 12 HCCDA-AI course chapters on the Huawei course portal: AI basics, Huawei AI solutions, requirement analysis, OCR API services, ModelArts, foundation models and LLMs, product testing, and AI painting (Stable Diffusion, IP-Adapter, ControlNet). Each question names its chapter.",
+      "answers": "Answers taken from the course chapter text and checked by a second reviewer (unofficial)",
+      "trust": 7
     }
   ]
 }

@@ -1,6 +1,6 @@
 # HCCDA-AI Practice Portal: Question Bank
 
-291 unique questions from 5 sources. Each section names where its questions come from and how the answers were obtained.
+443 unique questions from 6 sources. Each section names where its questions come from and how the answers were obtained.
 
 ## Huawei Practice Exam (30 questions)
 
@@ -2963,3 +2963,1478 @@
 **C043.** Visual tracking is a mid-level computer vision task.
 
 **Answer:** False
+
+## Huawei Course Material (152 questions)
+
+*Exam-style questions written by Neural ThinkPad from the 12 HCCDA-AI course chapters on the Huawei course portal: AI basics, Huawei AI solutions, requirement analysis, OCR API services, ModelArts, foundation models and LLMs, product testing, and AI painting (Stable Diffusion, IP-Adapter, ControlNet). Each question names its chapter.*  
+**Answers:** Answers taken from the course chapter text and checked by a second reviewer (unofficial)
+
+### Single answer
+
+**M001.** A company bought an OCR package in the AP-Bangkok region but its application calls the service in another region. What is the result?
+
+- A. The package works in any region once the account is verified
+- B. The package can only be used in the region where it was purchased ✅
+- C. The package works in all regions of the same continent
+- D. The package is converted automatically to the new region
+
+**Answer:** B
+
+> A package is bound to one region; a package for AP-Bangkok can only be used in AP-Bangkok, so choose the region carefully before buying.
+
+**M002.** A company without AI expertise wants to build a model through a wizard-based, no-code process on Huawei Cloud. Which capability fits best?
+
+- A. ExeML in ModelArts ✅
+- B. CityCore
+- C. OptVerse AI Solver
+- D. HiLens Studio
+
+**Answer:** A
+
+> ExeML provides zero-code, wizard-based model development for users without AI expertise.
+
+**M003.** A designer wants generated images to share the visual style of a reference image and wants to adjust how strongly the style is applied. What should be used?
+
+- A. The IP-Adapter node with an adjusted weight parameter ✅
+- B. A VAE decoder with a higher batch size
+- C. A negative prompt only
+- D. A depth map
+
+**Answer:** A
+
+> IP-Adapter captures style and theme of a reference image, and its weight controls the degree of style migration.
+
+**M004.** A designer wants to reproduce the posture of a person from a photo while changing clothing, hairstyle and background. Which ControlNet model fits best?
+
+- A. Canny
+- B. OpenPose ✅
+- C. NormalMap
+- D. SoftEdge
+
+**Answer:** B
+
+> OpenPose detects key body parts and ignores clothing, hairstyle and background.
+
+**M005.** A developer has subscribed to the OCR service and wants to call it through the SDK. Where are the AK and SK obtained?
+
+- A. On the My Credentials > Access Keys page ✅
+- B. In the OCR package purchase page
+- C. In the API Explorer sample code
+- D. In the API Gateway log
+
+**Answer:** A
+
+> The access key pair (AK/SK) used to authenticate SDK calls is created on the My Credentials > Access Keys page.
+
+**M006.** A logistics company wants to automatically extract the waybill number, sender name, phone number and address from electronic waybills. Which type of Huawei Cloud OCR is the best fit?
+
+- A. General text OCR
+- B. Card OCR
+- C. Domain OCR ✅
+- D. Web image OCR
+
+**Answer:** C
+
+> Electronic waybill recognition belongs to Domain OCR (structured, industry-specific documents); Card OCR covers identity-type cards.
+
+**M007.** A port needs to speed up berth allocation and container yard planning through decision optimization. Which Huawei Cloud service should it use?
+
+- A. OptVerse AI Solver ✅
+- B. EIHealth
+- C. HiLens
+- D. TrafficGo
+
+**Answer:** A
+
+> OptVerse AI Solver handles operations optimization; at Tianjin Port it cut plan development from 24 hours to 10 minutes.
+
+**M008.** A service will run on a device with very limited memory. Which evaluation focus is most relevant?
+
+- A. Model size ✅
+- B. Recall only
+- C. Sentence error rate
+- D. Number of shooting angles
+
+**Answer:** A
+
+> Memory-sensitive services focus on model size.
+
+**M009.** A team wants to bring a third-party algorithm into the ModelArts model repository by packaging their model in a Docker image. Which import method applies?
+
+- A. Importing a model from a training job
+- B. Importing a model from a template
+- C. Importing a model from a custom image ✅
+- D. Importing a model from a dataset
+
+**Answer:** C
+
+> Custom images let you build a Docker image with your model, or upload the model to OBS, and import it as a model package.
+
+**M010.** According to the ModelArts introduction, how often does the compute power needed for model training double?
+
+- A. Every 3.5 months ✅
+- B. Every 12 months
+- C. Every 2 years
+- D. Every 5 years
+
+**Answer:** A
+
+> AI compute requirements for model training grow very quickly, doubling about every 3.5 months, which is why compute is scarce and costly.
+
+**M011.** After an AI application is published, data is collected from real application scenarios in the service backend, in compliance with laws. What is this approach called?
+
+- A. Cold start data collection
+- B. Online data backflow ✅
+- C. Data cleansing
+- D. Negative sample analysis
+
+**Answer:** B
+
+> Online data backflow collects real-scenario data after release; cold start covers offline history, crawlers and purchased data.
+
+**M012.** An online application needs a ModelArts deployment with high throughput, low latency and automatic scale-in. Which service type fits?
+
+- A. Batch service
+- B. Real-time service ✅
+- C. Model compression service
+- D. Training job
+
+**Answer:** B
+
+> Real-time service targets high throughput and low latency; batch service handles batch data inference tasks.
+
+**M013.** Compared with conventional software development, which extra activity appears in the requirement analysis of AI application development?
+
+- A. Publishing documentation
+- B. Writing and reviewing source code
+- C. Running unit tests on every module
+- D. Analyzing feasibility and deciding whether to introduce AI and what AI to introduce ✅
+
+**Answer:** D
+
+> AI projects must decide whether and which AI to introduce, in addition to clarifying problems and user requirements.
+
+**M014.** Compared with GPUs, which of the following is a disadvantage of NPUs?
+
+- A. Lower energy efficiency on neural network tasks
+- B. Lower flexibility and a less mature software ecosystem ✅
+- C. Fewer parallel compute units
+- D. Inability to run neural network workloads
+
+**Answer:** B
+
+> NPUs are more energy-efficient for specific neural network tasks, but are less flexible, have a less mature software ecosystem and cost more initially.
+
+**M015.** Computing cost grows quickly with input image size. Which Stable Diffusion component addresses this by compressing images into a smaller space?
+
+- A. CLIP text encoder
+- B. U-Net
+- C. VAE ✅
+- D. Scheduler
+
+**Answer:** C
+
+> The VAE maps an image to a smaller latent representation, reducing computation.
+
+**M016.** How are industry-tailored (L1) foundation models typically obtained?
+
+- A. By training a model from scratch without any pre-training
+- B. By further training general foundation models (L0) on industry datasets ✅
+- C. By replacing the training data with rule-based programs
+- D. By removing the Transformer layers from a general model
+
+**Answer:** B
+
+> L1 industry models, such as coal mine or electric power models, come from further training L0 general models on industry data.
+
+**M017.** How does ControlNet treat the original Stable Diffusion model when it is trained?
+
+- A. It retrains all weights of the original model.
+- B. It locks the original model and trains a copy connected through zero convolution layers. ✅
+- C. It discards the U-Net and uses its own decoder.
+- D. It replaces the text encoder with an image encoder.
+
+**Answer:** B
+
+> The original weights stay locked; a trainable copy is added with zero convolution layers.
+
+**M018.** How does IP-Adapter differ from a standard text-to-image diffusion model?
+
+- A. It removes the text cross-attention layer.
+- B. It adds a dedicated image feature cross-attention layer that runs in parallel with the text one. ✅
+- C. It replaces the VAE with an image encoder.
+- D. It locks the model and trains a copy of it.
+
+**Answer:** B
+
+> The image cross-attention layer works alongside text cross-attention so image details are retained.
+
+**M019.** How does pipeline parallelism split a large model across AI chips?
+
+- A. By placing groups of consecutive layers on different chips ✅
+- B. By splitting each layer across all chips
+- C. By copying the whole model to every chip
+- D. By splitting the training data into mini-batches
+
+**Answer:** A
+
+> Pipeline parallelism is a vertical split by layer; splitting within a layer is tensor parallelism.
+
+**M020.** In a depth map, how are points that are close to the lens displayed?
+
+- A. Darker in color
+- B. Lighter in color ✅
+- C. In red
+- D. Not displayed
+
+**Answer:** B
+
+> Shorter distance to the lens gives a lighter color; longer distance gives a darker color.
+
+**M021.** In August 2022, an open-source AI painting tool that was easy to deploy and use was released. Which tool was it?
+
+- A. AARON
+- B. DALL-E
+- C. Stable Diffusion ✅
+- D. GAN
+
+**Answer:** C
+
+> Stable Diffusion was the open-source tool released in August 2022. DALL-E (OpenAI) appeared in early 2021.
+
+**M022.** In data parallelism for distributed training, what does each AI chip do?
+
+- A. Holds a different part of the model and the same data
+- B. Holds a copy of the model and computes gradients on different data ✅
+- C. Holds one layer of the model and passes activations onward
+- D. Holds only the optimizer and no model parameters
+
+**Answer:** B
+
+> Each chip keeps a full model copy and works on a different slice of data; gradients are then synchronized.
+
+**M023.** In Huawei Cloud OCR structured information extraction, in what form are the recognition results returned?
+
+- A. As a single block of unformatted full text
+- B. As key-value pairs such as field name and value ✅
+- C. As a compressed image of the detected region
+- D. As a list of character coordinates only
+
+**Answer:** B
+
+> Structured extraction maps each recognized value to its field (for example Name, Date of Birth), so results are key-value pairs rather than raw full text.
+
+**M024.** In image-to-image generation, which parameter affects how much the generated image differs from the input image?
+
+- A. Time tag
+- B. Denoising strength ✅
+- C. Batch size
+- D. Negative prompt
+
+**Answer:** B
+
+> Denoising strength controls the difference between output and input image.
+
+**M025.** In ModelArts Lite, which acceleration component is responsible for data caching?
+
+- A. InferTurbo
+- B. TrainTurbo
+- C. CANN
+- D. DataTurbo ✅
+
+**Answer:** D
+
+> InferTurbo accelerates inference, TrainTurbo accelerates training and DataTurbo handles data caching.
+
+**M026.** In requirement analysis, in which step does the team check whether data is available, whether an AI algorithm exists, whether precision meets expectations, and whether cost is acceptable?
+
+- A. Benefits analysis
+- B. Feasibility analysis ✅
+- C. Background analysis
+- D. Requirement description
+
+**Answer:** B
+
+> These questions are the content of the feasibility analysis.
+
+**M027.** In the AI application test framework, which role is responsible for data labeling and data quality checks?
+
+- A. AI development engineer
+- B. Data engineer ✅
+- C. Test engineer
+- D. Security engineer
+
+**Answer:** B
+
+> Data engineers handle data collection, cleaning, integration, labeling and quality checks.
+
+**M028.** In the CRISP principle for prompts, which element is illustrated by requiring conclusions to be backed by reliable sources and tagging missing data as 'To be verified'?
+
+- A. Context
+- B. Instruction
+- C. Specificity
+- D. Prevention ✅
+
+**Answer:** D
+
+> Prevention sets boundaries that avoid subjective speculation and unreliable output.
+
+**M029.** In the intelligent body temperature monitoring system, which step of the problem abstraction is handled by non-AI technology?
+
+- A. Calculating the temperature of the selected area using thermal imaging software ✅
+- B. Finding a person in a visible light image
+- C. Selecting the exposed skin area in the visible light image
+- D. Aligning the visible light image with the thermal image
+
+**Answer:** A
+
+> Finding people, selecting skin areas, and aligning images use computer vision. Temperature calculation uses thermal imaging.
+
+**M030.** In the styled logo poster practice, what is IP-Adapter used for?
+
+- A. Image prompts that control the poster style ✅
+- B. Detecting body key points
+- C. Compressing the image into latent space
+- D. Generating the contour image
+
+**Answer:** A
+
+> IP-Adapter provides image prompts; ControlNet provides refined control.
+
+**M031.** In the three levels of computer vision, at which level are objects and scenes (such as a tiger on sand) recognized?
+
+- A. Pixel level: image enhancement
+- B. Advanced level: image understanding ✅
+- C. Middle level: image analysis
+- D. Foundation level: image processing
+
+**Answer:** B
+
+> The advanced level is image understanding (objects and scenes), the middle level analyzes edges, direction, and texture, and the foundation level processes pixels.
+
+**M032.** In the three-layer hierarchy of AI models, how are L1 domain-specific models obtained?
+
+- A. By fine-tuning with manually labeled samples for a specific task
+- B. By incrementally training an L0 foundation model on domain-specific datasets ✅
+- C. By training a small model from scratch on edge nodes
+- D. By applying only prompt engineering to an L0 model
+
+**Answer:** B
+
+> L1 models transfer broad L0 capabilities to an industry using domain data; L2 uses fine-tuning on labeled samples and techniques such as RAG and CoT.
+
+**M033.** Samples that have not been learned by the AI model are called what?
+
+- A. Samples of unknown classes ✅
+- B. Hard samples that people can identify
+- C. Clean samples
+- D. Cold start samples
+
+**Answer:** A
+
+> Samples of unknown classes are those the model has not learned; hard samples are poorly recognized ones.
+
+**M034.** To deploy AI models on edge or mobile devices, smaller models must be obtained from large ones. Which technique is used for this?
+
+- A. Model distillation ✅
+- B. Federated learning
+- C. Adversarial training
+- D. Data labeling
+
+**Answer:** A
+
+> Model distillation extracts smaller models from large models so they can run on the edge or mobile devices. Federated learning addresses data sharing, not model size.
+
+**M035.** What does the CLIP text encoder in Stable Diffusion produce?
+
+- A. A noise image
+- B. A feature vector of the text that can be compared with the image's feature vector ✅
+- C. A compressed latent image
+- D. A time tag for each denoising step
+
+**Answer:** B
+
+> CLIP encodes the prompt into a feature vector comparable with image features.
+
+**M036.** What happens in the forward diffusion phase of a diffusion model?
+
+- A. Noise is gradually added to the data until it is almost random noise. ✅
+- B. A trained network gradually restores clean data from noise.
+- C. The image is compressed into a smaller latent space.
+- D. Text is converted into a feature vector.
+
+**Answer:** A
+
+> Forward diffusion adds noise along a predefined path; reverse diffusion removes it.
+
+**M037.** What is the core technology of IP-Adapter?
+
+- A. Zero convolution
+- B. Decoupled cross-attention ✅
+- C. Edge detection
+- D. Variational autoencoding
+
+**Answer:** B
+
+> IP-Adapter uses decoupled cross-attention with a separate image-feature layer.
+
+**M038.** What is the main benefit of auto parallelism in MindSpore?
+
+- A. It removes the need for GPUs
+- B. The optimal parallel strategy is determined automatically without manually splitting parameters ✅
+- C. It keeps the model on a single chip to avoid communication
+- D. It converts the model into a smaller one
+
+**Answer:** B
+
+> MindSpore models computation and communication overhead to pick a strategy that minimizes training time, so parameters need no manual splitting.
+
+**M039.** What problem does the Model Context Protocol (MCP) mainly solve?
+
+- A. It standardizes how LLMs interact with external tools and data sources ✅
+- B. It compresses LLMs for deployment on edge devices
+- C. It speeds up distributed gradient synchronization
+- D. It labels training data automatically
+
+**Answer:** A
+
+> MCP is an open protocol, likened to a USB-C port for AI, that removes the need to adapt each tool separately.
+
+**M040.** What role does Huawei Cloud AI Gallery play in the AI ecosystem?
+
+- A. It is a chip series used for AI inference
+- B. It is a framework for training models on Ascend
+- C. It is a camera device for edge video analytics
+- D. It connects AI asset publishers with subscribers, bridging supply and demand ✅
+
+**Answer:** D
+
+> Publishers publish AI assets (models, data, algorithms, etc.) and subscribers subscribe to and use them.
+
+**M041.** Where does bias in an AI system mainly come from?
+
+- A. From the hardware accelerator that runs the model
+- B. From the number of parameters in the model
+- C. From the activation functions in the neural network
+- D. From the data the system is trained on ✅
+
+**Answer:** D
+
+> AI bias reflects and perpetuates human biases present in the training data.
+
+**M042.** Which component of Huawei's full-stack AI solution is a chip operator library with highly automated operator development tools?
+
+- A. HiLens
+- B. ModelArts
+- C. MindSpore
+- D. CANN ✅
+
+**Answer:** D
+
+> CANN handles chip enablement. MindSpore is a framework and ModelArts is application enablement.
+
+**M043.** Which distributed training framework was developed by Microsoft and uses ZeRO for data parallelism?
+
+- A. Megatron-LM
+- B. DeepSpeed ✅
+- C. MindSpore
+- D. TensorFlow
+
+**Answer:** B
+
+> DeepSpeed is Microsoft's framework; Megatron-LM is from NVIDIA.
+
+**M044.** Which Huawei Cloud tool is an online platform for retrieving and debugging APIs and generating example code?
+
+- A. API Explorer ✅
+- B. ModelArts CodeLab
+- C. API Gateway
+- D. AI Gallery
+
+**Answer:** A
+
+> API Explorer is the online debugging tool for APIs and it can also generate sample code.
+
+**M045.** Which Huawei framework provides unified training and inference with cloud-edge-device synergy?
+
+- A. CANN
+- B. AI Gallery
+- C. Ascend
+- D. MindSpore ✅
+
+**Answer:** D
+
+> MindSpore is the unified training and inference framework; Ascend is the chip family and CANN the operator layer.
+
+**M046.** Which mechanism allows a Transformer-based LLM to process all input tokens in parallel and capture broader context?
+
+- A. Self-attention ✅
+- B. Backpropagation
+- C. Max pooling
+- D. Recurrent memory
+
+**Answer:** A
+
+> Self-attention lets each token relate to all other tokens in parallel, unlike traditional models that rely on limited information.
+
+**M047.** Which metric is a recognized precision metric for object detection?
+
+- A. mAP (mean average precision) ✅
+- B. BLEU
+- C. Word error rate (WER)
+- D. FPS
+
+**Answer:** A
+
+> mAP is used for object detection; BLEU for machine translation and WER for speech recognition. FPS is a performance metric.
+
+**M048.** Which mid-level computer vision task determines which object or scene each pixel in an image belongs to?
+
+- A. Detection
+- B. Super-resolution
+- C. Classification
+- D. Segmentation ✅
+
+**Answer:** D
+
+> Segmentation works at the pixel level; classification determines object types and detection locates and identifies objects.
+
+**M049.** Which ModelArts capability offers an in-cloud notebook with free compute power for exploring and learning cases such as MindSpore ones?
+
+- A. ModelArts CodeLab ✅
+- B. ModelArts Lite
+- C. AI Gallery
+- D. Model repository
+
+**Answer:** A
+
+> CodeLab is the in-cloud notebook service that gives free compute power and case access for AI exploration and teaching.
+
+**M050.** Which of the following best describes the purpose of federated learning?
+
+- A. Combining CV and NLP models into one multimodal model
+- B. Compressing a large model into a smaller one for edge devices
+- C. Training AI models without pooling data into one centralized location, so data security is protected ✅
+- D. Automatically labeling large volumes of training data at a low cost
+
+**Answer:** C
+
+> Federated learning lets developers use more data for training while the data stays where it is, protecting data security.
+
+**M051.** Which of the following correctly describes the relationship between AI, machine learning (ML), and deep learning (DL)?
+
+- A. DL and ML are unrelated branches that both sit outside AI
+- B. ML is a subset of DL, and DL is the core way to make computers intelligent
+- C. DL is a subset of ML, and ML is the core way to make computers intelligent ✅
+- D. AI is a subset of ML, and ML is a subset of DL
+
+**Answer:** C
+
+> Deep learning is a subset of machine learning, and machine learning is the fundamental way to make computers intelligent within AI.
+
+**M052.** Which of the following is a typical application of generative AI rather than analytical AI?
+
+- A. Identifying a person from facial feature information
+- B. Recognizing text in images that contain text
+- C. Generating complete code based on the context ✅
+- D. Mining associations between users and items for recommendations
+
+**Answer:** C
+
+> Code generation, text creation, and image generation create new content (generative). Face recognition, recommendation, and text recognition classify or predict from data (analytical).
+
+**M053.** Which of the following lists the steps of the poster generation procedure in the correct order?
+
+- A. Control style, define contours, define objects, choose style
+- B. Define contours, choose style, control style, define objects
+- C. Choose style, define contours, define objects, control style ✅
+- D. Choose style, define objects, define contours, control style
+
+**Answer:** C
+
+> Style choice (Stable Diffusion), contours (ControlNet), objects (ControlNet), then style control (IP-Adapter).
+
+**M054.** Which of the following lists the three key steps of RAG in the correct order?
+
+- A. Generation, Retrieval, Augmentation
+- B. Augmentation, Retrieval, Generation
+- C. Retrieval, Augmentation, Generation ✅
+- D. Retrieval, Generation, Augmentation
+
+**Answer:** C
+
+> RAG retrieves related content, augments the LLM input with it as reference documents, and then generates the answer.
+
+**M055.** Which of the following sets lists the three factors that powered deep learning and the explosion of AI?
+
+- A. Algorithm, scenario, and storage
+- B. Data, framework, and chip design
+- C. Compute, data, and algorithm ✅
+- D. Compute, scenario, and framework
+
+**Answer:** C
+
+> Ubiquitous computing power, explosive data growth, and fast model iteration (algorithms) drove the AI explosion.
+
+**M056.** Which pairing of typical model basis and content type is correct for AIGC?
+
+- A. Both image generation and natural language dialog are based only on rule-based algorithms
+- B. Both image generation and natural language dialog are based only on Diffusion models
+- C. Image generation is typically Transformer-based; natural language dialog such as ChatGPT is based on Diffusion models
+- D. Image generation is typically based on Diffusion models; natural language dialog such as ChatGPT is Transformer-based ✅
+
+**Answer:** D
+
+> Typical image generation models use Diffusion, while ChatGPT-style dialog models are Transformer-based.
+
+**M057.** Which sequence correctly lists the stages of the TrafficGo smart traffic solution?
+
+- A. Understand, sense, optimize, diagnose, evaluate
+- B. Sense, diagnose, understand, evaluate, optimize
+- C. Sense, understand, diagnose, optimize, evaluate ✅
+- D. Evaluate, sense, understand, diagnose, optimize
+
+**Answer:** C
+
+> TrafficGo senses traffic data, understands patterns, diagnoses congestion, optimizes signals, then evaluates the results.
+
+**M058.** Which speech interaction challenge is caused by differences in speakers' vocal cord conditions, accents, and speaking styles?
+
+- A. Transport channel quality
+- B. Dirty training data
+- C. Input variation ✅
+- D. Model validity
+
+**Answer:** C
+
+> These speaker differences are described as input variation.
+
+**M059.** Which statement about GPUs and dedicated AI chips such as Ascend is correct?
+
+- A. GPUs are more versatile, while dedicated AI chips have a simpler architecture and more advanced capabilities ✅
+- B. CPUs are replacing both GPUs and dedicated AI chips for AI computing
+- C. GPUs have a simpler architecture, while dedicated AI chips are more versatile
+- D. Dedicated AI chips and GPUs have identical architectures and capabilities
+
+**Answer:** A
+
+> GPUs are more general-purpose, while dedicated AI chips such as Ascend use a simpler, specialised architecture that delivers much higher AI computing power. This is why the industry is moving from CPUs and GPUs to dedicated AI chips.
+
+**M060.** Which technologies did early AI painting applications mainly rely on?
+
+- A. Diffusion models
+- B. Traditional computer graphics such as vector graphics and basic image synthesis ✅
+- C. Text-conditioned latent diffusion
+- D. Generative adversarial networks trained on large image sets
+
+**Answer:** B
+
+> Early applications used traditional computer graphics. Deep learning breakthroughs (CNNs, GANs) came later.
+
+**M061.** Which technology, proposed in 2014, made it possible to generate high-quality images and became a milestone for AI painting?
+
+- A. Convolutional neural network (CNN)
+- B. Generative adversarial network (GAN) ✅
+- C. Vector graphics rendering
+- D. The AARON drawing program
+
+**Answer:** B
+
+> Ian Goodfellow proposed the GAN in 2014 as a powerful model for generating high-quality images. AARON dates from the 1950s.
+
+**M062.** With which container orchestration system is ModelArts Lite fully compatible, enabling zero-cost migration and adaptation?
+
+- A. Docker Swarm
+- B. Apache Mesos
+- C. Kubernetes ✅
+- D. OpenStack
+
+**Answer:** C
+
+> ModelArts Lite supports standard Kubernetes APIs and popular third-party plugins.
+
+### Multiple answer
+
+**M063.** In a facial recognition scenario, which of the following are examples of feature factors that affect recognition performance?
+
+- A. Exposure and shooting angle ✅
+- B. Weather and background ✅
+- C. Age and skin tone of the person ✅
+- D. Learning rate of the optimizer
+
+**Answer:** ABC
+
+> Feature factors cover shooting, environment and attribute factors.
+
+**M064.** Which of the following are advantages of intelligent signal optimization in smart traffic over the old approach based on magnetic sensors?
+
+- A. More complete multi-dimensional data collection at intelligent intersections ✅
+- B. Signal timing that relies mainly on human experience
+- C. Signal timing that considers motor vehicles, non-motor vehicles, and pedestrians ✅
+- D. Adaptive control based on reinforcement learning ✅
+
+**Answer:** ACD
+
+> Reliance on human experience is the weakness of the old approach, not an advantage.
+
+**M065.** Which of the following are advantages of RAG?
+
+- A. It improves factual accuracy and consistency ✅
+- B. It alleviates AI hallucinations ✅
+- C. Responses are grounded in the latest data, not just pre-training datasets ✅
+- D. It removes the need for any external knowledge base
+
+**Answer:** ABC
+
+> RAG grounds answers in retrieved external knowledge, which reduces hallucinations; it depends on a knowledge base.
+
+**M066.** Which of the following are advantages of the Huawei Cloud OCR Lite solution?
+
+- A. High accuracy through deep learning algorithms ✅
+- B. Recognition of certificates with complex backgrounds, distortion and tilt ✅
+- C. Easy integration through RESTful APIs ✅
+- D. Customer data is used to retrain public models
+
+**Answer:** ABC
+
+> Lite stresses accuracy, support for complex scenarios and ease of use; on data security, customer data is used only for identification, not for other purposes.
+
+**M067.** Which of the following are AI development frameworks?
+
+- A. MindSpore ✅
+- B. PyTorch ✅
+- C. Ascend
+- D. TensorFlow ✅
+
+**Answer:** ABD
+
+> MindSpore, TensorFlow, PyTorch, and Caffe are frameworks. Ascend is a chip in the infrastructure layer.
+
+**M068.** Which of the following are challenges faced by computer vision?
+
+- A. Scale variation ✅
+- B. Accent variation
+- C. Background interference ✅
+- D. Illumination change ✅
+
+**Answer:** ACD
+
+> Accent variation is a speech interaction challenge, not a computer vision challenge.
+
+**M069.** Which of the following are characteristics of foundation models?
+
+- A. A vast number of parameters ✅
+- B. Training on massive datasets ✅
+- C. Large compute demand ✅
+- D. They need task-specific retraining for every new task
+- E. They can only handle one task per model
+
+**Answer:** ABC
+
+> Foundation models are large in parameters, data and compute, and generalize across tasks without task-specific retraining.
+
+**M070.** Which of the following are characteristics of ModelArts Lite?
+
+- A. Serverless NPU containers ✅
+- B. Standard Kubernetes APIs with zero-cost migration ✅
+- C. Three-layer acceleration for training and inference on NPUs ✅
+- D. Workloads must be rewritten for a proprietary API
+
+**Answer:** ABC
+
+> ModelArts Lite offers serverless NPU containers, Kubernetes compatibility and three-layer acceleration, so workloads need no proprietary rewrite.
+
+**M071.** Which of the following are components of the Stable Diffusion model structure?
+
+- A. CLIP text encoder ✅
+- B. U-Net with scheduler ✅
+- C. VAE ✅
+- D. GAN discriminator
+
+**Answer:** ABC
+
+> Stable Diffusion consists of a text encoder (CLIP), a diffusion model (U-Net + scheduler) and a VAE image decoder.
+
+**M072.** Which of the following are contour ControlNet models?
+
+- A. Canny ✅
+- B. Lineart_anime ✅
+- C. SoftEdge ✅
+- D. Depth
+- E. OpenPose
+
+**Answer:** ABC
+
+> Depth belongs to the depth models and OpenPose to the object models.
+
+**M073.** Which of the following are core components of an AI agent?
+
+- A. Planning ✅
+- B. Memory ✅
+- C. Tools ✅
+- D. Action ✅
+- E. Quantization
+
+**Answer:** ABCD
+
+> An agent's core components are Planning, Memory, Tools and Action.
+
+**M074.** Which of the following are data-related challenges to operationalizing AI?
+
+- A. Data acquisition ✅
+- B. Data labeling ✅
+- C. Chip fabrication
+- D. Data governance ✅
+
+**Answer:** ABD
+
+> Training data challenges are grouped into acquisition, governance, and labeling. Chip fabrication is not a data challenge.
+
+**M075.** Which of the following are difficulties mentioned for implementing AI in industries?
+
+- A. Fast algorithm updates make algorithm selection and tuning difficult ✅
+- B. AI compute power is scarce and model training is expensive ✅
+- C. There is a severe shortage of AI talent ✅
+- D. Models cannot yet match human accuracy on image classification
+
+**Answer:** ABC
+
+> The listed challenges include algorithm tuning, scarce expensive compute and a talent shortage. Models such as EfficientNet have already surpassed human-level image classification accuracy.
+
+**M076.** Which of the following are disadvantages of Chain-of-Thought prompting?
+
+- A. Factual hallucinations may occur ✅
+- B. If one step goes wrong, later steps cannot auto-correct ✅
+- C. Instructions must be carefully designed ✅
+- D. It cannot be applied to multi-step reasoning tasks
+
+**Answer:** ABC
+
+> CoT is suited to complex multi-step reasoning, but its steps can propagate errors and need careful instruction design.
+
+**M077.** Which of the following are disadvantages of RAG?
+
+- A. It depends heavily on search accuracy and performance ✅
+- B. It depends heavily on the data quality of the knowledge base ✅
+- C. The process is complex and may introduce noise ✅
+- D. It cannot use up-to-date information
+
+**Answer:** ABC
+
+> RAG's weaknesses are dependence on retrieval and knowledge base quality and added complexity; grounding in the latest data is an advantage.
+
+**M078.** Which of the following are done with ControlNet in the practice?
+
+- A. Generating a preview from the contour image ✅
+- B. Generating an image from the object posture control image ✅
+- C. Choosing the poster style by text-to-image
+- D. Providing the reference image as a style prompt
+
+**Answer:** AB
+
+> Style choice uses Stable Diffusion text-to-image and style prompts use IP-Adapter.
+
+**M079.** Which of the following are features of Huawei Cloud invoice OCR?
+
+- A. It can recognize and classify several invoice types combined in a single image ✅
+- B. It can take images from scanners or mobile phones ✅
+- C. It can export location data to an Excel file for statistical analysis ✅
+- D. It supports only VAT special invoices
+
+**Answer:** ABC
+
+> Invoice OCR handles many invoice types, including multiple invoices in one image, accepts several image sources and converts results to Excel. It is not limited to VAT special invoices.
+
+**M080.** Which of the following are features of Huawei Cloud ModelArts?
+
+- A. Built-in models and algorithms to accelerate development ✅
+- B. Model training that is limited to a single local GPU workstation
+- C. Device-edge-cloud deployment ✅
+- D. A distributed cluster that cuts training time from weeks to minutes ✅
+
+**Answer:** ACD
+
+> ModelArts offers built-in models and algorithms, device-edge-cloud deployment and distributed cluster training that cuts training time from weeks to minutes. Training is not limited to one local workstation; it runs on cloud resources.
+
+**M081.** Which of the following are features of the ModelArts IDE and development environment?
+
+- A. Local IDE plus ModelArts plugins for remote development ✅
+- B. A cloud development environment with AI compute resources and cloud storage ✅
+- C. A development environment that can be saved as an image for training and inference ✅
+- D. Development is possible only inside a web browser with no local IDE support
+
+**Answer:** ABC
+
+> ModelArts lets you develop remotely from a local IDE with plugins and save the environment as an image; it does not restrict you to a browser.
+
+**M082.** Which of the following are in the requirement description of the intelligent body temperature monitoring system?
+
+- A. The temperature measurement error must be no more than 0.3 degrees Celsius ✅
+- B. Only thermal cameras are needed, with no visible light cameras
+- C. The location of all people must be identified and temperatures measured within 1 second ✅
+- D. Thermal imaging cameras and common HD cameras are deployed in public places ✅
+
+**Answer:** ACD
+
+> Both thermal imaging cameras and common HD cameras are required.
+
+**M083.** Which of the following are included in the "all-scenario" part of Huawei's full-stack, all-scenario AI solutions?
+
+- A. Application enablement
+- B. Consumer devices ✅
+- C. Cloud ✅
+- D. Edge computing ✅
+
+**Answer:** BCD
+
+> All-scenario covers consumer devices, cloud, edge computing, and industrial IoT devices. Application enablement belongs to the full-stack side.
+
+**M084.** Which of the following are inputs of the U-Net in Stable Diffusion?
+
+- A. A noisy image ✅
+- B. A time tag ✅
+- C. Other condition variables ✅
+- D. The final decoded pixel image
+
+**Answer:** ABC
+
+> U-Net takes a noisy image, a time tag and condition variables, and outputs noise.
+
+**M085.** Which of the following are listed as challenges to operationalizing AI?
+
+- A. AI bias ✅
+- B. Poor explainability ✅
+- C. Privacy issues ✅
+- D. Overly complex development frameworks
+
+**Answer:** ABC
+
+> Explainability, bias, and privacy are listed as challenges, while frameworks are described as becoming easier to use.
+
+**M086.** Which of the following are methods of cold start data collection?
+
+- A. Collecting historical data offline ✅
+- B. Obtaining network data with crawlers in compliance with laws and regulations ✅
+- C. Purchasing data from third-party data companies ✅
+- D. Collecting data from the service backend after release
+
+**Answer:** ABC
+
+> Backend collection after release is online data backflow.
+
+**M087.** Which of the following are methods or techniques for using LLMs?
+
+- A. Prompt ✅
+- B. Chain-of-Thought ✅
+- C. RAG ✅
+- D. Agent ✅
+- E. Gradient synchronization
+
+**Answer:** ABCD
+
+> Prompts, CoT, RAG and agents are ways to use LLMs; gradient synchronization is a training concept.
+
+**M088.** Which of the following are mid-level computer vision tasks?
+
+- A. Segmentation ✅
+- B. Classification ✅
+- C. Detection ✅
+- D. Sentiment analysis
+
+**Answer:** ABC
+
+> Sentiment analysis is an NLP task.
+
+**M089.** Which of the following are ModelArts inference service types?
+
+- A. Real-time service ✅
+- B. Batch service ✅
+- C. Edge service ✅
+- D. Distributed training service
+
+**Answer:** ABC
+
+> Models can be deployed as real-time, batch or edge services; distributed training is part of the training platform, not an inference service type.
+
+**M090.** Which of the following are performance metrics for AI applications?
+
+- A. QPS ✅
+- B. ROUGE
+- C. FLOPs ✅
+- D. F1 score
+
+**Answer:** AC
+
+> ROUGE and F1 are precision metrics; QPS and FLOPs measure performance.
+
+**M091.** Which of the following are recommended when writing the text-to-image prompt used to choose a poster style?
+
+- A. Define a simple solid-color background to highlight style elements. ✅
+- B. Define a simple object for intuitive display. ✅
+- C. Use a complex, crowded background to show more detail.
+- D. Describe many different objects in one prompt.
+
+**Answer:** AB
+
+> Simple backgrounds and objects make the style easier to judge.
+
+**M092.** Which of the following are typical applications of AIGC image generation?
+
+- A. Generating creative ad images based on product features ✅
+- B. Designing maps of virtual worlds in game development ✅
+- C. Generating storyboards and scenes in film and television production ✅
+- D. Replacing network routing decisions in telecom backbones
+
+**Answer:** ABC
+
+> AIGC image generation is used in advertising, games, e-commerce and film/TV. Routing is unrelated.
+
+**M093.** Which of the following are typical applications of analytical AI?
+
+- A. Generating a complete copy from prompt text
+- B. Recommendation systems that mine associations between users and items ✅
+- C. Text recognition from images ✅
+- D. Facial recognition ✅
+
+**Answer:** BCD
+
+> Analytical AI classifies, predicts, and detects from data. Generating copy from a prompt is a generative AI application.
+
+**M094.** Which of the following are typical technologies of generative AI?
+
+- A. Prompting ✅
+- B. Transformer ✅
+- C. Convolutional neural network (CNN)
+- D. Diffusion ✅
+
+**Answer:** ABD
+
+> Transformer, Diffusion, and Prompting are listed for generative AI. CNN is listed for analytical AI.
+
+**M095.** Which of the following belong to Card OCR in Huawei Cloud OCR?
+
+- A. ID card recognition ✅
+- B. Passport recognition ✅
+- C. Bank card recognition ✅
+- D. Electronic waybill recognition
+- E. Financial report recognition
+
+**Answer:** ABC
+
+> ID cards, passports and bank cards are Card OCR. Electronic waybills and financial reports are Domain OCR.
+
+**M096.** Which of the following contributed to the rapid progress of AI painting thanks to deep learning breakthroughs?
+
+- A. Convolutional neural networks (CNNs) ✅
+- B. Generative adversarial networks (GANs) ✅
+- C. Vector graphics
+- D. Basic image synthesis
+
+**Answer:** AB
+
+> CNNs and GANs were the deep learning breakthroughs; vector graphics and basic image synthesis are early traditional techniques.
+
+**M097.** Which of the following function modules does ModelArts provide?
+
+- A. ExeML ✅
+- B. Data management ✅
+- C. Inference platform ✅
+- D. AI Gallery ✅
+- E. Relational database hosting
+
+**Answer:** ABCD
+
+> ModelArts covers ExeML, data management, development environment, training, inference and AI Gallery; database hosting is not one of its modules.
+
+**M098.** Which of the following statements about AI application development compared with conventional software development are true?
+
+- A. The development phase includes preparing data and training and tuning models ✅
+- B. Product design is skipped because the model replaces it
+- C. Maintenance pays special attention to data and models ✅
+- D. Testing covers both systems and models ✅
+
+**Answer:** ACD
+
+> AI development has no step that skips design; it adds data and model work to development, testing, and maintenance.
+
+**M099.** Which of the following statements about ControlNet are true?
+
+- A. It is a neural network that controls pre-trained image diffusion models such as Stable Diffusion. ✅
+- B. It lets users input an adjustment image to control image generation. ✅
+- C. It guides diffusion models in converting text to images. ✅
+- D. It is an independent generator that does not need a diffusion model.
+
+**Answer:** ABC
+
+> ControlNet adds guidance to an existing diffusion model.
+
+**M100.** Which of the following statements about data analysis and understanding are true?
+
+- A. Sample distribution analysis checks whether the dataset covers comprehensive data. ✅
+- B. Negative sample analysis studies samples with poor test performance to find factors for optimizing the model. ✅
+- C. Hard samples include samples that people can identify but AI finds difficult. ✅
+- D. Hard samples are samples from classes the model has never learned.
+
+**Answer:** ABC
+
+> Never-learned classes are samples of unknown classes, a separate category from hard samples.
+
+**M101.** Which of the following statements about depth-type ControlNet models are true?
+
+- A. They restrict image content based on the distance between elements and the lens. ✅
+- B. NormalMap stores surface normal information in the RGB channels, corresponding to the X, Y and Z axes. ✅
+- C. A normal map reflects light and shadow distribution without changing the object structure. ✅
+- D. Canny and MLSD belong to this category.
+
+**Answer:** ABC
+
+> Canny and MLSD are contour models; Depth and NormalMap are depth models.
+
+**M102.** Which of the following statements about diffusion models are true?
+
+- A. Forward diffusion is usually predefined and follows a specified path. ✅
+- B. Reverse diffusion usually requires a trained deep neural network. ✅
+- C. During inference, the input is random noise that follows a Gaussian distribution. ✅
+- D. During inference, the input is a clean, fully denoised image.
+
+**Answer:** ABC
+
+> Inference starts from Gaussian noise, not from a clean image.
+
+**M103.** Which of the following statements about distributed training compared with traditional single-device training are correct?
+
+- A. It uses multiple computing devices with scalable capacity ✅
+- B. It significantly accelerates training of large-scale models through parallel computing ✅
+- C. It requires data to be synchronized between devices, causing high transmission overhead ✅
+- D. It minimizes data transmission overhead because all data stays on one device
+
+**Answer:** ABC
+
+> Distributed training scales across devices but incurs synchronization overhead; keeping data on one device describes traditional training.
+
+**M104.** Which of the following statements about foundation models are true?
+
+- A. They must be trained from scratch separately for every downstream task
+- B. They are pre-trained on broad, diverse datasets ✅
+- C. They are large-scale deep learning models with billions or even trillions of parameters ✅
+- D. They can be adapted to downstream tasks through zero-shot or few-shot learning ✅
+
+**Answer:** BCD
+
+> Foundation models are pre-trained once and then adapted, so retraining from scratch for each task is not required.
+
+**M105.** Which of the following statements about future trends of foundation models are true?
+
+- A. CV and NLP models are expected to converge into multimodal models with a unified architecture ✅
+- B. Model sizes have stopped growing because they already exceed human brain neuron connections
+- C. Industry-tailored models can be obtained by further training general models on industry data ✅
+- D. Some models have reached 500 billion parameters and are still growing ✅
+
+**Answer:** ACD
+
+> Models are approaching or surpassing the number of neuron connections in the human brain yet are still growing, so the last option is false.
+
+**M106.** Which of the following statements about how AI changes content creation are true?
+
+- A. AI can provide design ideas and generate materials for human creators. ✅
+- B. AI can combine steps such as sketch drawing and material collection into one. ✅
+- C. AI significantly shortens the creation period. ✅
+- D. AI requires more manual steps than the traditional creation process.
+
+**Answer:** ABC
+
+> AI merges steps and speeds up creation; it does not add manual steps.
+
+**M107.** Which of the following statements about Huawei Cloud HiLens are true?
+
+- A. It is a multimodal AI application development platform with device-cloud synergy ✅
+- B. HiLens Studio serves as its development environment ✅
+- C. It supports both online and offline deployment ✅
+- D. It can only process text data
+
+**Answer:** ABC
+
+> HiLens handles video, image, speech, and IR data, so it is not limited to text.
+
+**M108.** Which of the following statements about IP-Adapter are true?
+
+- A. It works with the diffusion model to control the style of generated images. ✅
+- B. It can capture the style and theme of a reference image. ✅
+- C. The IP-Adapter node can analyze facial features in an image to generate another image with similar facial features. ✅
+- D. It can generate images independently without a diffusion model.
+
+**Answer:** ABC
+
+> IP-Adapter is an add-on to a diffusion model, not a standalone generator.
+
+**M109.** Which of the following steps are part of the general OCR recognition process?
+
+- A. Identifying the character area ✅
+- B. Dividing the area into individual characters ✅
+- C. Classifying and recognizing the characters ✅
+- D. Post-processing and correcting errors ✅
+- E. Synthesizing speech from the recognized text
+
+**Answer:** ABCD
+
+> OCR locates the text area, splits characters, classifies them and then post-processes errors; speech synthesis is a different capability.
+
+### True or False
+
+**M110.** A foundation model can deliver good performance on many tasks, such as NLP, image recognition and speech recognition, without task-specific retraining.
+
+**Answer:** True
+
+> Generalization across tasks is a defining trait of foundation models.
+
+**M111.** An OCR package purchased in one Huawei Cloud region can also be used in other regions.
+
+**Answer:** False
+
+> Packages are region-specific; for example an AP-Bangkok package is valid only in AP-Bangkok.
+
+**M112.** Analytical AI generates new data samples by learning how data is generated.
+
+**Answer:** False
+
+> That describes generative AI; analytical AI learns the data distribution to classify, predict, group, and detect exceptions.
+
+**M113.** Ascend is Huawei's unified AI training and inference framework.
+
+**Answer:** False
+
+> Ascend is a series of AI IPs and chips; the unified training and inference framework is MindSpore.
+
+**M114.** Bias in an AI system comes from the data it is trained on.
+
+**Answer:** True
+
+> Biased training data leads to biased outputs that reflect social inequality.
+
+**M115.** Compared with dedicated AI chips, GPUs have a simpler architecture and more advanced capabilities.
+
+**Answer:** False
+
+> It is the opposite: GPUs are more versatile, while dedicated AI chips have a simpler architecture and more advanced capabilities.
+
+**M116.** Deep learning is a superset of machine learning that includes machine learning as one of its methods.
+
+**Answer:** False
+
+> Deep learning is a subset of machine learning, not a superset.
+
+**M117.** Early AI painting applications relied mainly on generative adversarial networks.
+
+**Answer:** False
+
+> Early applications used traditional computer graphics; GANs were proposed in 2014.
+
+**M118.** Federated learning requires all data to be pooled in a centralized location before models can be trained.
+
+**Answer:** False
+
+> Federated learning trains models without pooling data centrally.
+
+**M119.** FPS measures the number of requests an AI application API responds to per second.
+
+**Answer:** False
+
+> That is QPS; FPS is the rate at which frames are captured or displayed.
+
+**M120.** Huawei Cloud e-waybill OCR can recognize multiple waybills concurrently.
+
+**Answer:** True
+
+> The e-waybill OCR extracts main information and supports recognizing several waybills at the same time.
+
+**M121.** Huawei Cloud Pangu models require each scenario to be developed separately in silos, with no knowledge shared across scenarios.
+
+**Answer:** False
+
+> Pangu models are pre-trained and generalize across scenarios, replacing siloed AI development.
+
+**M122.** In 2012, researchers trained a deep learning model on a large number of cat face images, and the model could generate blurred cat face images.
+
+**Answer:** True
+
+> This was an early milestone of deep-learning-based image generation.
+
+**M123.** In AI Gallery, AI experts and education institutions can provide AI content such as courses and papers.
+
+**Answer:** True
+
+> AI Gallery connects supply and demand; education providers supply AI content, enterprises and developers supply assets and use cases.
+
+**M124.** In computer vision, classification locates and identifies the objects in an image.
+
+**Answer:** False
+
+> Classification determines the type of objects; detection locates and identifies them.
+
+**M125.** In data parallelism, the total batch size equals the number of AI chips multiplied by the batch size on each chip.
+
+**Answer:** True
+
+> Each chip processes its own batch, so the totals multiply.
+
+**M126.** In diffusion model inference, predicting the noise is easier than directly predicting the denoised image.
+
+**Answer:** True
+
+> This is why the model predicts and removes noise step by step.
+
+**M127.** In facial recognition scenarios, constraints such as no masks and looking straight ahead guide users to take high-quality images and improve the recognition rate.
+
+**Answer:** True
+
+> Constraints based on feature factors improve input quality.
+
+**M128.** In forward diffusion, the amount of noise added at each step is learned by the model during training.
+
+**Answer:** False
+
+> Forward diffusion is usually fixed; the noise per step follows a predefined noise schedule.
+
+**M129.** In Huawei's full-stack AI solutions, "full-stack" covers IPs and chips, chip enablement, frameworks, and application enablement.
+
+**Answer:** True
+
+> These four layers make up the full stack.
+
+**M130.** In IP-Adapter, the image feature cross-attention layer works in parallel with the text feature cross-attention layer.
+
+**Answer:** True
+
+> This decoupled design lets image and text features be handled separately.
+
+**M131.** In the ModelArts model repository, memory for inference specifications is allocated with a granularity of 1 GB.
+
+**Answer:** False
+
+> The memory granularity is 1 MB, while CPU, GPU and Ascend 310 can be set in steps of 0.01.
+
+**M132.** In the requirement analysis process, feasibility analysis is performed before the service problem is abstracted into an AI technical problem.
+
+**Answer:** False
+
+> Problem abstraction comes first; feasibility analysis then checks data, algorithms, precision, and cost.
+
+**M133.** In the temperature monitoring example, no dataset is needed to train the face detection model.
+
+**Answer:** True
+
+> Mature face detection algorithms are available from suppliers and open-source libraries, so no training dataset is needed.
+
+**M134.** IP-Adapter and ControlNet cannot be used at the same time when generating the poster.
+
+**Answer:** False
+
+> The practice combines Stable Diffusion, IP-Adapter and ControlNet.
+
+**M135.** IP-Adapter can generate images independently, without a diffusion model.
+
+**Answer:** False
+
+> It works with a diffusion model such as Stable Diffusion to control style.
+
+**M136.** L2 scenario-specific models are obtained by fine-tuning domain-specific models with manually labeled samples.
+
+**Answer:** True
+
+> L2 adapts domain-specific models to specific tasks and can also be enhanced with prompt engineering, CoT, agents and RAG.
+
+**M137.** Machine learning is the core of AI and the fundamental way to make computers intelligent.
+
+**Answer:** True
+
+> ML is described as the core of AI.
+
+**M138.** ModelArts CodeLab requires users to buy GPU compute power before they can run a notebook.
+
+**Answer:** False
+
+> CodeLab provides free compute power and serverless instance management with automatic resource reclamation.
+
+**M139.** ModelArts is a one-stop AI development platform that covers data preprocessing, training and model deployment on devices, edge devices and the cloud.
+
+**Answer:** True
+
+> This is the platform's core positioning.
+
+**M140.** ModelArts supports GPU and Ascend dual-stack AI computing power for training.
+
+**Answer:** True
+
+> The training platform runs on GPU and Ascend dual-stack compute and manages clusters of up to 10,000 nodes.
+
+**M141.** NPUs can be more energy-efficient than GPUs for specific neural network tasks.
+
+**Answer:** True
+
+> NPUs use a massively parallel architecture inspired by the brain, which makes them more energy-efficient for such tasks.
+
+**M142.** OCR can recognize both printed and handwritten characters.
+
+**Answer:** True
+
+> The OCR process described covers both printed and handwritten text.
+
+**M143.** OpenPose records details such as clothing and hairstyle of a person to restore the image.
+
+**Answer:** False
+
+> OpenPose ignores clothing, hairstyle and background and captures posture.
+
+**M144.** Problem abstraction in requirement analysis converts service problems into AI technical problems through modeling and abstraction.
+
+**Answer:** True
+
+> This is the definition of the problem abstraction step.
+
+**M145.** Stable Diffusion is a text-conditioned latent diffusion model.
+
+**Answer:** True
+
+> It works in latent space and is conditioned on text.
+
+**M146.** Tensor parallelism places groups of consecutive layers on different AI chips.
+
+**Answer:** False
+
+> That describes pipeline parallelism; tensor parallelism splits individual layers across chips.
+
+**M147.** The Canny model is derived from the edge detection algorithm in image processing.
+
+**Answer:** True
+
+> Canny extracts edge features of the source image to keep its layout.
+
+**M148.** The dataset building process includes data collection, data cleansing, and data analysis and understanding.
+
+**Answer:** True
+
+> These are the three stages of data construction.
+
+**M149.** The Model Context Protocol (MCP) was proposed by Google in 2022.
+
+**Answer:** False
+
+> MCP is an open protocol proposed by Anthropic in 2024.
+
+**M150.** When defining the contours of the poster, a contour image is generated by a preprocessing model.
+
+**Answer:** True
+
+> The preprocessing model produces the contour image, which ControlNet then uses.
+
+**M151.** With auto parallelism in MindSpore, developers must still split model parameters manually.
+
+**Answer:** False
+
+> Auto parallelism removes manual parameter splitting; manual splitting is what hybrid parallelism needs in PyTorch.
+
+**M152.** With OptVerse AI Solver, Tianjin Port reduced the time needed to develop a plan from 24 hours to 10 minutes.
+
+**Answer:** True
+
+> This is the stated outcome of the intelligent planning platform.

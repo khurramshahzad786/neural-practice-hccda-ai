@@ -19,11 +19,12 @@ LETTERS = "ABCDEFGHIJ"
 PASS_PERCENT = 60
 TYPE_LABEL = {"single": "Single Answer", "multi": "Multiple Answer", "tf": "True / False"}
 SHORT_NAME = {"huawei": "Huawei Exam", "portal": "Online Portal", "scribd": "Scribd Set", "guide": "Prep Guide",
-              "csdn": "CSDN Bank", "teacher": "Teacher Set"}
+              "csdn": "CSDN Bank", "teacher": "Teacher Set", "material": "Course Material"}
 SOURCE_ICON = {"huawei": "verified", "portal": "language", "scribd": "description", "guide": "menu_book",
-               "csdn": "translate", "teacher": "school", "all": "hub"}  # Material Symbols names
+               "csdn": "translate", "teacher": "school", "material": "auto_stories", "all": "hub"}  # Material Symbols names
 PROVENANCE = {"huawei": ("official", "Official answers"), "teacher": ("official", "Checked vs official"),
               "portal": ("explained", "With explanations"), "guide": ("explained", "Study guide"),
+              "material": ("explained", "From course chapters"),
               "scribd": ("unofficial", "Unofficial answers"), "csdn": ("unofficial", "Translated · unofficial")}
 
 

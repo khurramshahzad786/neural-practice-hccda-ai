@@ -2,7 +2,7 @@
 
 A free practice app for the Huawei **HCCDA-AI** certification, by **Neural ThinkPad**. Built with Streamlit.
 
-- **291 unique questions in labelled sections.** Every question shows where it comes from:
+- **443 unique questions in labelled sections.** Every question shows where it comes from:
 
   | Section | Questions | Answers |
   |---|---|---|
@@ -12,6 +12,7 @@ A free practice app for the Huawei **HCCDA-AI** certification, by **Neural Think
   | HCCDA-AI Preparation Guide | 40 | Unofficial: the guide's own answers and explanations, reviewed by Neural ThinkPad |
   | CSDN Community Question Bank | 43 (+1 shared with Huawei) | Unofficial: from two public CSDN posts, translated from Chinese; one clear error corrected and flagged |
   | Teacher Practice Set | 30 (its own section; the same questions as the Huawei exam) | Official Huawei answers. The teacher key matched on 29 of 30 |
+  | Huawei Course Material | 152 (62 single, 47 multiple, 43 true/false) | Unofficial: written by Neural ThinkPad from the 12 HCCDA-AI course chapters; every answer comes from the chapter text and was confirmed by a second, blind reviewer. Each question names its chapter |
 
 ## Features
 

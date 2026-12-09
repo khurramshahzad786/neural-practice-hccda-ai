@@ -1,6 +1,6 @@
 {
  "exam": "HCCDA-AI",
- "count": 291,
+ "count": 443,
  "sources": [
   {
    "key": "huawei",
@@ -49,6 +49,14 @@
    "answers": "Official Huawei answers (teacher key checked against them)",
    "count": 0,
    "also_count": 30
+  },
+  {
+   "key": "material",
+   "name": "Huawei Course Material",
+   "description": "Exam-style questions written by Neural ThinkPad from the 12 HCCDA-AI course chapters on the Huawei course portal: AI basics, Huawei AI solutions, requirement analysis, OCR API services, ModelArts, foundation models and LLMs, product testing, and AI painting (Stable Diffusion, IP-Adapter, ControlNet). Each question names its chapter.",
+   "answers": "Answers taken from the course chapter text and checked by a second reviewer (unofficial)",
+   "count": 152,
+   "also_count": 0
   }
  ],
  "questions": [
@@ -6820,6 +6828,3517 @@
    "shuffle": false,
    "explanation": "",
    "ref": "CSDN 2023 post, Q1: https://damodev.csdn.net/6a437081662f9a54cb86a544.html",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M001",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A company bought an OCR package in the AP-Bangkok region but its application calls the service in another region. What is the result?",
+   "options": [
+    "The package works in any region once the account is verified",
+    "The package can only be used in the region where it was purchased",
+    "The package works in all regions of the same continent",
+    "The package is converted automatically to the new region"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "A package is bound to one region; a package for AP-Bangkok can only be used in AP-Bangkok, so choose the region carefully before buying.",
+   "ref": "Course: Chapter 3 Huawei Cloud EI - OCR API Services",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M002",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A company without AI expertise wants to build a model through a wizard-based, no-code process on Huawei Cloud. Which capability fits best?",
+   "options": [
+    "ExeML in ModelArts",
+    "CityCore",
+    "OptVerse AI Solver",
+    "HiLens Studio"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "ExeML provides zero-code, wizard-based model development for users without AI expertise.",
+   "ref": "Course: Chapter 1.2 AI Overview - Huawei AI Solutions",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M003",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A designer wants generated images to share the visual style of a reference image and wants to adjust how strongly the style is applied. What should be used?",
+   "options": [
+    "The IP-Adapter node with an adjusted weight parameter",
+    "A VAE decoder with a higher batch size",
+    "A negative prompt only",
+    "A depth map"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "IP-Adapter captures style and theme of a reference image, and its weight controls the degree of style migration.",
+   "ref": "Course: 03 IP-Adapter",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M004",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A designer wants to reproduce the posture of a person from a photo while changing clothing, hairstyle and background. Which ControlNet model fits best?",
+   "options": [
+    "Canny",
+    "OpenPose",
+    "NormalMap",
+    "SoftEdge"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "OpenPose detects key body parts and ignores clothing, hairstyle and background.",
+   "ref": "Course: 04 ControlNet",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M005",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A developer has subscribed to the OCR service and wants to call it through the SDK. Where are the AK and SK obtained?",
+   "options": [
+    "On the My Credentials > Access Keys page",
+    "In the OCR package purchase page",
+    "In the API Explorer sample code",
+    "In the API Gateway log"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "The access key pair (AK/SK) used to authenticate SDK calls is created on the My Credentials > Access Keys page.",
+   "ref": "Course: Chapter 3 Huawei Cloud EI - OCR API Services",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M006",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A logistics company wants to automatically extract the waybill number, sender name, phone number and address from electronic waybills. Which type of Huawei Cloud OCR is the best fit?",
+   "options": [
+    "General text OCR",
+    "Card OCR",
+    "Domain OCR",
+    "Web image OCR"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Electronic waybill recognition belongs to Domain OCR (structured, industry-specific documents); Card OCR covers identity-type cards.",
+   "ref": "Course: Chapter 3 Huawei Cloud EI - OCR API Services",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M007",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A port needs to speed up berth allocation and container yard planning through decision optimization. Which Huawei Cloud service should it use?",
+   "options": [
+    "OptVerse AI Solver",
+    "EIHealth",
+    "HiLens",
+    "TrafficGo"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "OptVerse AI Solver handles operations optimization; at Tianjin Port it cut plan development from 24 hours to 10 minutes.",
+   "ref": "Course: Chapter 1.2 AI Overview - Huawei AI Solutions",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M008",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A service will run on a device with very limited memory. Which evaluation focus is most relevant?",
+   "options": [
+    "Model size",
+    "Recall only",
+    "Sentence error rate",
+    "Number of shooting angles"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Memory-sensitive services focus on model size.",
+   "ref": "Course: Chapter 7 AI Application Integration Product Testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M009",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "A team wants to bring a third-party algorithm into the ModelArts model repository by packaging their model in a Docker image. Which import method applies?",
+   "options": [
+    "Importing a model from a training job",
+    "Importing a model from a template",
+    "Importing a model from a custom image",
+    "Importing a model from a dataset"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Custom images let you build a Docker image with your model, or upload the model to OBS, and import it as a model package.",
+   "ref": "Course: Chapter 4 Introduction to Huawei Cloud ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M010",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "According to the ModelArts introduction, how often does the compute power needed for model training double?",
+   "options": [
+    "Every 3.5 months",
+    "Every 12 months",
+    "Every 2 years",
+    "Every 5 years"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "AI compute requirements for model training grow very quickly, doubling about every 3.5 months, which is why compute is scarce and costly.",
+   "ref": "Course: Chapter 4 Introduction to Huawei Cloud ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M011",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "After an AI application is published, data is collected from real application scenarios in the service backend, in compliance with laws. What is this approach called?",
+   "options": [
+    "Cold start data collection",
+    "Online data backflow",
+    "Data cleansing",
+    "Negative sample analysis"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Online data backflow collects real-scenario data after release; cold start covers offline history, crawlers and purchased data.",
+   "ref": "Course: Chapter 7 AI Application Integration Product Testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M012",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "An online application needs a ModelArts deployment with high throughput, low latency and automatic scale-in. Which service type fits?",
+   "options": [
+    "Batch service",
+    "Real-time service",
+    "Model compression service",
+    "Training job"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Real-time service targets high throughput and low latency; batch service handles batch data inference tasks.",
+   "ref": "Course: Chapter 4 Introduction to Huawei Cloud ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M013",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Compared with conventional software development, which extra activity appears in the requirement analysis of AI application development?",
+   "options": [
+    "Publishing documentation",
+    "Writing and reviewing source code",
+    "Running unit tests on every module",
+    "Analyzing feasibility and deciding whether to introduce AI and what AI to introduce"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "AI projects must decide whether and which AI to introduce, in addition to clarifying problems and user requirements.",
+   "ref": "Course: Chapter 2 AI Application Integration Requirement Analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M014",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Compared with GPUs, which of the following is a disadvantage of NPUs?",
+   "options": [
+    "Lower energy efficiency on neural network tasks",
+    "Lower flexibility and a less mature software ecosystem",
+    "Fewer parallel compute units",
+    "Inability to run neural network workloads"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "NPUs are more energy-efficient for specific neural network tasks, but are less flexible, have a less mature software ecosystem and cost more initially.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M015",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Computing cost grows quickly with input image size. Which Stable Diffusion component addresses this by compressing images into a smaller space?",
+   "options": [
+    "CLIP text encoder",
+    "U-Net",
+    "VAE",
+    "Scheduler"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "The VAE maps an image to a smaller latent representation, reducing computation.",
+   "ref": "Course: 02 Stable Diffusion Basics",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M016",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "How are industry-tailored (L1) foundation models typically obtained?",
+   "options": [
+    "By training a model from scratch without any pre-training",
+    "By further training general foundation models (L0) on industry datasets",
+    "By replacing the training data with rule-based programs",
+    "By removing the Transformer layers from a general model"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "L1 industry models, such as coal mine or electric power models, come from further training L0 general models on industry data.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M017",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "How does ControlNet treat the original Stable Diffusion model when it is trained?",
+   "options": [
+    "It retrains all weights of the original model.",
+    "It locks the original model and trains a copy connected through zero convolution layers.",
+    "It discards the U-Net and uses its own decoder.",
+    "It replaces the text encoder with an image encoder."
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "The original weights stay locked; a trainable copy is added with zero convolution layers.",
+   "ref": "Course: 04 ControlNet",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M018",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "How does IP-Adapter differ from a standard text-to-image diffusion model?",
+   "options": [
+    "It removes the text cross-attention layer.",
+    "It adds a dedicated image feature cross-attention layer that runs in parallel with the text one.",
+    "It replaces the VAE with an image encoder.",
+    "It locks the model and trains a copy of it."
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "The image cross-attention layer works alongside text cross-attention so image details are retained.",
+   "ref": "Course: 03 IP-Adapter",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M019",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "How does pipeline parallelism split a large model across AI chips?",
+   "options": [
+    "By placing groups of consecutive layers on different chips",
+    "By splitting each layer across all chips",
+    "By copying the whole model to every chip",
+    "By splitting the training data into mini-batches"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Pipeline parallelism is a vertical split by layer; splitting within a layer is tensor parallelism.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M020",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In a depth map, how are points that are close to the lens displayed?",
+   "options": [
+    "Darker in color",
+    "Lighter in color",
+    "In red",
+    "Not displayed"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Shorter distance to the lens gives a lighter color; longer distance gives a darker color.",
+   "ref": "Course: 04 ControlNet",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M021",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In August 2022, an open-source AI painting tool that was easy to deploy and use was released. Which tool was it?",
+   "options": [
+    "AARON",
+    "DALL-E",
+    "Stable Diffusion",
+    "GAN"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Stable Diffusion was the open-source tool released in August 2022. DALL-E (OpenAI) appeared in early 2021.",
+   "ref": "Course: 01 AI Painting Development and Applications",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M022",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In data parallelism for distributed training, what does each AI chip do?",
+   "options": [
+    "Holds a different part of the model and the same data",
+    "Holds a copy of the model and computes gradients on different data",
+    "Holds one layer of the model and passes activations onward",
+    "Holds only the optimizer and no model parameters"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Each chip keeps a full model copy and works on a different slice of data; gradients are then synchronized.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M023",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In Huawei Cloud OCR structured information extraction, in what form are the recognition results returned?",
+   "options": [
+    "As a single block of unformatted full text",
+    "As key-value pairs such as field name and value",
+    "As a compressed image of the detected region",
+    "As a list of character coordinates only"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Structured extraction maps each recognized value to its field (for example Name, Date of Birth), so results are key-value pairs rather than raw full text.",
+   "ref": "Course: Chapter 3 Huawei Cloud EI - OCR API Services",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M024",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In image-to-image generation, which parameter affects how much the generated image differs from the input image?",
+   "options": [
+    "Time tag",
+    "Denoising strength",
+    "Batch size",
+    "Negative prompt"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Denoising strength controls the difference between output and input image.",
+   "ref": "Course: 02 Stable Diffusion Basics",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M025",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In ModelArts Lite, which acceleration component is responsible for data caching?",
+   "options": [
+    "InferTurbo",
+    "TrainTurbo",
+    "CANN",
+    "DataTurbo"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "InferTurbo accelerates inference, TrainTurbo accelerates training and DataTurbo handles data caching.",
+   "ref": "Course: Chapter 4 Introduction to Huawei Cloud ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M026",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In requirement analysis, in which step does the team check whether data is available, whether an AI algorithm exists, whether precision meets expectations, and whether cost is acceptable?",
+   "options": [
+    "Benefits analysis",
+    "Feasibility analysis",
+    "Background analysis",
+    "Requirement description"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "These questions are the content of the feasibility analysis.",
+   "ref": "Course: Chapter 2 AI Application Integration Requirement Analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M027",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In the AI application test framework, which role is responsible for data labeling and data quality checks?",
+   "options": [
+    "AI development engineer",
+    "Data engineer",
+    "Test engineer",
+    "Security engineer"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Data engineers handle data collection, cleaning, integration, labeling and quality checks.",
+   "ref": "Course: Chapter 7 AI Application Integration Product Testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M028",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In the CRISP principle for prompts, which element is illustrated by requiring conclusions to be backed by reliable sources and tagging missing data as 'To be verified'?",
+   "options": [
+    "Context",
+    "Instruction",
+    "Specificity",
+    "Prevention"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Prevention sets boundaries that avoid subjective speculation and unreliable output.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M029",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In the intelligent body temperature monitoring system, which step of the problem abstraction is handled by non-AI technology?",
+   "options": [
+    "Calculating the temperature of the selected area using thermal imaging software",
+    "Finding a person in a visible light image",
+    "Selecting the exposed skin area in the visible light image",
+    "Aligning the visible light image with the thermal image"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Finding people, selecting skin areas, and aligning images use computer vision. Temperature calculation uses thermal imaging.",
+   "ref": "Course: Chapter 2 AI Application Integration Requirement Analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M030",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In the styled logo poster practice, what is IP-Adapter used for?",
+   "options": [
+    "Image prompts that control the poster style",
+    "Detecting body key points",
+    "Compressing the image into latent space",
+    "Generating the contour image"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "IP-Adapter provides image prompts; ControlNet provides refined control.",
+   "ref": "Course: 05 Generating a Styled Logo Poster",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M031",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In the three levels of computer vision, at which level are objects and scenes (such as a tiger on sand) recognized?",
+   "options": [
+    "Pixel level: image enhancement",
+    "Advanced level: image understanding",
+    "Middle level: image analysis",
+    "Foundation level: image processing"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "The advanced level is image understanding (objects and scenes), the middle level analyzes edges, direction, and texture, and the foundation level processes pixels.",
+   "ref": "Course: Chapter 2 AI Application Integration Requirement Analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M032",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "In the three-layer hierarchy of AI models, how are L1 domain-specific models obtained?",
+   "options": [
+    "By fine-tuning with manually labeled samples for a specific task",
+    "By incrementally training an L0 foundation model on domain-specific datasets",
+    "By training a small model from scratch on edge nodes",
+    "By applying only prompt engineering to an L0 model"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "L1 models transfer broad L0 capabilities to an industry using domain data; L2 uses fine-tuning on labeled samples and techniques such as RAG and CoT.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M033",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Samples that have not been learned by the AI model are called what?",
+   "options": [
+    "Samples of unknown classes",
+    "Hard samples that people can identify",
+    "Clean samples",
+    "Cold start samples"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Samples of unknown classes are those the model has not learned; hard samples are poorly recognized ones.",
+   "ref": "Course: Chapter 7 AI Application Integration Product Testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M034",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "To deploy AI models on edge or mobile devices, smaller models must be obtained from large ones. Which technique is used for this?",
+   "options": [
+    "Model distillation",
+    "Federated learning",
+    "Adversarial training",
+    "Data labeling"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Model distillation extracts smaller models from large models so they can run on the edge or mobile devices. Federated learning addresses data sharing, not model size.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M035",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What does the CLIP text encoder in Stable Diffusion produce?",
+   "options": [
+    "A noise image",
+    "A feature vector of the text that can be compared with the image's feature vector",
+    "A compressed latent image",
+    "A time tag for each denoising step"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "CLIP encodes the prompt into a feature vector comparable with image features.",
+   "ref": "Course: 02 Stable Diffusion Basics",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M036",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What happens in the forward diffusion phase of a diffusion model?",
+   "options": [
+    "Noise is gradually added to the data until it is almost random noise.",
+    "A trained network gradually restores clean data from noise.",
+    "The image is compressed into a smaller latent space.",
+    "Text is converted into a feature vector."
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Forward diffusion adds noise along a predefined path; reverse diffusion removes it.",
+   "ref": "Course: 02 Stable Diffusion Basics",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M037",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the core technology of IP-Adapter?",
+   "options": [
+    "Zero convolution",
+    "Decoupled cross-attention",
+    "Edge detection",
+    "Variational autoencoding"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "IP-Adapter uses decoupled cross-attention with a separate image-feature layer.",
+   "ref": "Course: 03 IP-Adapter",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M038",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What is the main benefit of auto parallelism in MindSpore?",
+   "options": [
+    "It removes the need for GPUs",
+    "The optimal parallel strategy is determined automatically without manually splitting parameters",
+    "It keeps the model on a single chip to avoid communication",
+    "It converts the model into a smaller one"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "MindSpore models computation and communication overhead to pick a strategy that minimizes training time, so parameters need no manual splitting.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M039",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What problem does the Model Context Protocol (MCP) mainly solve?",
+   "options": [
+    "It standardizes how LLMs interact with external tools and data sources",
+    "It compresses LLMs for deployment on edge devices",
+    "It speeds up distributed gradient synchronization",
+    "It labels training data automatically"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "MCP is an open protocol, likened to a USB-C port for AI, that removes the need to adapt each tool separately.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M040",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "What role does Huawei Cloud AI Gallery play in the AI ecosystem?",
+   "options": [
+    "It is a chip series used for AI inference",
+    "It is a framework for training models on Ascend",
+    "It is a camera device for edge video analytics",
+    "It connects AI asset publishers with subscribers, bridging supply and demand"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Publishers publish AI assets (models, data, algorithms, etc.) and subscribers subscribe to and use them.",
+   "ref": "Course: Chapter 1.2 AI Overview - Huawei AI Solutions",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M041",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Where does bias in an AI system mainly come from?",
+   "options": [
+    "From the hardware accelerator that runs the model",
+    "From the number of parameters in the model",
+    "From the activation functions in the neural network",
+    "From the data the system is trained on"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "AI bias reflects and perpetuates human biases present in the training data.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M042",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which component of Huawei's full-stack AI solution is a chip operator library with highly automated operator development tools?",
+   "options": [
+    "HiLens",
+    "ModelArts",
+    "MindSpore",
+    "CANN"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "CANN handles chip enablement. MindSpore is a framework and ModelArts is application enablement.",
+   "ref": "Course: Chapter 1.2 AI Overview - Huawei AI Solutions",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M043",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which distributed training framework was developed by Microsoft and uses ZeRO for data parallelism?",
+   "options": [
+    "Megatron-LM",
+    "DeepSpeed",
+    "MindSpore",
+    "TensorFlow"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "DeepSpeed is Microsoft's framework; Megatron-LM is from NVIDIA.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M044",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which Huawei Cloud tool is an online platform for retrieving and debugging APIs and generating example code?",
+   "options": [
+    "API Explorer",
+    "ModelArts CodeLab",
+    "API Gateway",
+    "AI Gallery"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "API Explorer is the online debugging tool for APIs and it can also generate sample code.",
+   "ref": "Course: Chapter 3 Huawei Cloud EI - OCR API Services",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M045",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which Huawei framework provides unified training and inference with cloud-edge-device synergy?",
+   "options": [
+    "CANN",
+    "AI Gallery",
+    "Ascend",
+    "MindSpore"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "MindSpore is the unified training and inference framework; Ascend is the chip family and CANN the operator layer.",
+   "ref": "Course: Chapter 1.2 AI Overview - Huawei AI Solutions",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M046",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which mechanism allows a Transformer-based LLM to process all input tokens in parallel and capture broader context?",
+   "options": [
+    "Self-attention",
+    "Backpropagation",
+    "Max pooling",
+    "Recurrent memory"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "Self-attention lets each token relate to all other tokens in parallel, unlike traditional models that rely on limited information.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M047",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which metric is a recognized precision metric for object detection?",
+   "options": [
+    "mAP (mean average precision)",
+    "BLEU",
+    "Word error rate (WER)",
+    "FPS"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "mAP is used for object detection; BLEU for machine translation and WER for speech recognition. FPS is a performance metric.",
+   "ref": "Course: Chapter 7 AI Application Integration Product Testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M048",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which mid-level computer vision task determines which object or scene each pixel in an image belongs to?",
+   "options": [
+    "Detection",
+    "Super-resolution",
+    "Classification",
+    "Segmentation"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Segmentation works at the pixel level; classification determines object types and detection locates and identifies objects.",
+   "ref": "Course: Chapter 2 AI Application Integration Requirement Analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M049",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which ModelArts capability offers an in-cloud notebook with free compute power for exploring and learning cases such as MindSpore ones?",
+   "options": [
+    "ModelArts CodeLab",
+    "ModelArts Lite",
+    "AI Gallery",
+    "Model repository"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "CodeLab is the in-cloud notebook service that gives free compute power and case access for AI exploration and teaching.",
+   "ref": "Course: Chapter 4 Introduction to Huawei Cloud ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M050",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which of the following best describes the purpose of federated learning?",
+   "options": [
+    "Combining CV and NLP models into one multimodal model",
+    "Compressing a large model into a smaller one for edge devices",
+    "Training AI models without pooling data into one centralized location, so data security is protected",
+    "Automatically labeling large volumes of training data at a low cost"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Federated learning lets developers use more data for training while the data stays where it is, protecting data security.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M051",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which of the following correctly describes the relationship between AI, machine learning (ML), and deep learning (DL)?",
+   "options": [
+    "DL and ML are unrelated branches that both sit outside AI",
+    "ML is a subset of DL, and DL is the core way to make computers intelligent",
+    "DL is a subset of ML, and ML is the core way to make computers intelligent",
+    "AI is a subset of ML, and ML is a subset of DL"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Deep learning is a subset of machine learning, and machine learning is the fundamental way to make computers intelligent within AI.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M052",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which of the following is a typical application of generative AI rather than analytical AI?",
+   "options": [
+    "Identifying a person from facial feature information",
+    "Recognizing text in images that contain text",
+    "Generating complete code based on the context",
+    "Mining associations between users and items for recommendations"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Code generation, text creation, and image generation create new content (generative). Face recognition, recommendation, and text recognition classify or predict from data (analytical).",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M053",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which of the following lists the steps of the poster generation procedure in the correct order?",
+   "options": [
+    "Control style, define contours, define objects, choose style",
+    "Define contours, choose style, control style, define objects",
+    "Choose style, define contours, define objects, control style",
+    "Choose style, define objects, define contours, control style"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Style choice (Stable Diffusion), contours (ControlNet), objects (ControlNet), then style control (IP-Adapter).",
+   "ref": "Course: 05 Generating a Styled Logo Poster",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M054",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which of the following lists the three key steps of RAG in the correct order?",
+   "options": [
+    "Generation, Retrieval, Augmentation",
+    "Augmentation, Retrieval, Generation",
+    "Retrieval, Augmentation, Generation",
+    "Retrieval, Generation, Augmentation"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "RAG retrieves related content, augments the LLM input with it as reference documents, and then generates the answer.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M055",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which of the following sets lists the three factors that powered deep learning and the explosion of AI?",
+   "options": [
+    "Algorithm, scenario, and storage",
+    "Data, framework, and chip design",
+    "Compute, data, and algorithm",
+    "Compute, scenario, and framework"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Ubiquitous computing power, explosive data growth, and fast model iteration (algorithms) drove the AI explosion.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M056",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which pairing of typical model basis and content type is correct for AIGC?",
+   "options": [
+    "Both image generation and natural language dialog are based only on rule-based algorithms",
+    "Both image generation and natural language dialog are based only on Diffusion models",
+    "Image generation is typically Transformer-based; natural language dialog such as ChatGPT is based on Diffusion models",
+    "Image generation is typically based on Diffusion models; natural language dialog such as ChatGPT is Transformer-based"
+   ],
+   "answer": [
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Typical image generation models use Diffusion, while ChatGPT-style dialog models are Transformer-based.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M057",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which sequence correctly lists the stages of the TrafficGo smart traffic solution?",
+   "options": [
+    "Understand, sense, optimize, diagnose, evaluate",
+    "Sense, diagnose, understand, evaluate, optimize",
+    "Sense, understand, diagnose, optimize, evaluate",
+    "Evaluate, sense, understand, diagnose, optimize"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "TrafficGo senses traffic data, understands patterns, diagnoses congestion, optimizes signals, then evaluates the results.",
+   "ref": "Course: Chapter 1.2 AI Overview - Huawei AI Solutions",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M058",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which speech interaction challenge is caused by differences in speakers' vocal cord conditions, accents, and speaking styles?",
+   "options": [
+    "Transport channel quality",
+    "Dirty training data",
+    "Input variation",
+    "Model validity"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "These speaker differences are described as input variation.",
+   "ref": "Course: Chapter 2 AI Application Integration Requirement Analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M059",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which statement about GPUs and dedicated AI chips such as Ascend is correct?",
+   "options": [
+    "GPUs are more versatile, while dedicated AI chips have a simpler architecture and more advanced capabilities",
+    "CPUs are replacing both GPUs and dedicated AI chips for AI computing",
+    "GPUs have a simpler architecture, while dedicated AI chips are more versatile",
+    "Dedicated AI chips and GPUs have identical architectures and capabilities"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": true,
+   "explanation": "GPUs are more general-purpose, while dedicated AI chips such as Ascend use a simpler, specialised architecture that delivers much higher AI computing power. This is why the industry is moving from CPUs and GPUs to dedicated AI chips.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M060",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which technologies did early AI painting applications mainly rely on?",
+   "options": [
+    "Diffusion models",
+    "Traditional computer graphics such as vector graphics and basic image synthesis",
+    "Text-conditioned latent diffusion",
+    "Generative adversarial networks trained on large image sets"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Early applications used traditional computer graphics. Deep learning breakthroughs (CNNs, GANs) came later.",
+   "ref": "Course: 01 AI Painting Development and Applications",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M061",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "Which technology, proposed in 2014, made it possible to generate high-quality images and became a milestone for AI painting?",
+   "options": [
+    "Convolutional neural network (CNN)",
+    "Generative adversarial network (GAN)",
+    "Vector graphics rendering",
+    "The AARON drawing program"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Ian Goodfellow proposed the GAN in 2014 as a powerful model for generating high-quality images. AARON dates from the 1950s.",
+   "ref": "Course: 01 AI Painting Development and Applications",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M062",
+   "source": "material",
+   "also_in": [],
+   "type": "single",
+   "points": 3,
+   "question": "With which container orchestration system is ModelArts Lite fully compatible, enabling zero-cost migration and adaptation?",
+   "options": [
+    "Docker Swarm",
+    "Apache Mesos",
+    "Kubernetes",
+    "OpenStack"
+   ],
+   "answer": [
+    2
+   ],
+   "shuffle": true,
+   "explanation": "ModelArts Lite supports standard Kubernetes APIs and popular third-party plugins.",
+   "ref": "Course: Chapter 4 Introduction to Huawei Cloud ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M063",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "In a facial recognition scenario, which of the following are examples of feature factors that affect recognition performance?",
+   "options": [
+    "Exposure and shooting angle",
+    "Weather and background",
+    "Age and skin tone of the person",
+    "Learning rate of the optimizer"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Feature factors cover shooting, environment and attribute factors.",
+   "ref": "Course: Chapter 7 AI Application Integration Product Testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M064",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are advantages of intelligent signal optimization in smart traffic over the old approach based on magnetic sensors?",
+   "options": [
+    "More complete multi-dimensional data collection at intelligent intersections",
+    "Signal timing that relies mainly on human experience",
+    "Signal timing that considers motor vehicles, non-motor vehicles, and pedestrians",
+    "Adaptive control based on reinforcement learning"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Reliance on human experience is the weakness of the old approach, not an advantage.",
+   "ref": "Course: Chapter 1.2 AI Overview - Huawei AI Solutions",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M065",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are advantages of RAG?",
+   "options": [
+    "It improves factual accuracy and consistency",
+    "It alleviates AI hallucinations",
+    "Responses are grounded in the latest data, not just pre-training datasets",
+    "It removes the need for any external knowledge base"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "RAG grounds answers in retrieved external knowledge, which reduces hallucinations; it depends on a knowledge base.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M066",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are advantages of the Huawei Cloud OCR Lite solution?",
+   "options": [
+    "High accuracy through deep learning algorithms",
+    "Recognition of certificates with complex backgrounds, distortion and tilt",
+    "Easy integration through RESTful APIs",
+    "Customer data is used to retrain public models"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Lite stresses accuracy, support for complex scenarios and ease of use; on data security, customer data is used only for identification, not for other purposes.",
+   "ref": "Course: Chapter 3 Huawei Cloud EI - OCR API Services",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M067",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are AI development frameworks?",
+   "options": [
+    "MindSpore",
+    "PyTorch",
+    "Ascend",
+    "TensorFlow"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "MindSpore, TensorFlow, PyTorch, and Caffe are frameworks. Ascend is a chip in the infrastructure layer.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M068",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are challenges faced by computer vision?",
+   "options": [
+    "Scale variation",
+    "Accent variation",
+    "Background interference",
+    "Illumination change"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Accent variation is a speech interaction challenge, not a computer vision challenge.",
+   "ref": "Course: Chapter 2 AI Application Integration Requirement Analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M069",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are characteristics of foundation models?",
+   "options": [
+    "A vast number of parameters",
+    "Training on massive datasets",
+    "Large compute demand",
+    "They need task-specific retraining for every new task",
+    "They can only handle one task per model"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Foundation models are large in parameters, data and compute, and generalize across tasks without task-specific retraining.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M070",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are characteristics of ModelArts Lite?",
+   "options": [
+    "Serverless NPU containers",
+    "Standard Kubernetes APIs with zero-cost migration",
+    "Three-layer acceleration for training and inference on NPUs",
+    "Workloads must be rewritten for a proprietary API"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "ModelArts Lite offers serverless NPU containers, Kubernetes compatibility and three-layer acceleration, so workloads need no proprietary rewrite.",
+   "ref": "Course: Chapter 4 Introduction to Huawei Cloud ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M071",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are components of the Stable Diffusion model structure?",
+   "options": [
+    "CLIP text encoder",
+    "U-Net with scheduler",
+    "VAE",
+    "GAN discriminator"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Stable Diffusion consists of a text encoder (CLIP), a diffusion model (U-Net + scheduler) and a VAE image decoder.",
+   "ref": "Course: 02 Stable Diffusion Basics",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M072",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are contour ControlNet models?",
+   "options": [
+    "Canny",
+    "Lineart_anime",
+    "SoftEdge",
+    "Depth",
+    "OpenPose"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Depth belongs to the depth models and OpenPose to the object models.",
+   "ref": "Course: 04 ControlNet",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M073",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are core components of an AI agent?",
+   "options": [
+    "Planning",
+    "Memory",
+    "Tools",
+    "Action",
+    "Quantization"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "An agent's core components are Planning, Memory, Tools and Action.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M074",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are data-related challenges to operationalizing AI?",
+   "options": [
+    "Data acquisition",
+    "Data labeling",
+    "Chip fabrication",
+    "Data governance"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Training data challenges are grouped into acquisition, governance, and labeling. Chip fabrication is not a data challenge.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M075",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are difficulties mentioned for implementing AI in industries?",
+   "options": [
+    "Fast algorithm updates make algorithm selection and tuning difficult",
+    "AI compute power is scarce and model training is expensive",
+    "There is a severe shortage of AI talent",
+    "Models cannot yet match human accuracy on image classification"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "The listed challenges include algorithm tuning, scarce expensive compute and a talent shortage. Models such as EfficientNet have already surpassed human-level image classification accuracy.",
+   "ref": "Course: Chapter 4 Introduction to Huawei Cloud ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M076",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are disadvantages of Chain-of-Thought prompting?",
+   "options": [
+    "Factual hallucinations may occur",
+    "If one step goes wrong, later steps cannot auto-correct",
+    "Instructions must be carefully designed",
+    "It cannot be applied to multi-step reasoning tasks"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "CoT is suited to complex multi-step reasoning, but its steps can propagate errors and need careful instruction design.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M077",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are disadvantages of RAG?",
+   "options": [
+    "It depends heavily on search accuracy and performance",
+    "It depends heavily on the data quality of the knowledge base",
+    "The process is complex and may introduce noise",
+    "It cannot use up-to-date information"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "RAG's weaknesses are dependence on retrieval and knowledge base quality and added complexity; grounding in the latest data is an advantage.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M078",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are done with ControlNet in the practice?",
+   "options": [
+    "Generating a preview from the contour image",
+    "Generating an image from the object posture control image",
+    "Choosing the poster style by text-to-image",
+    "Providing the reference image as a style prompt"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Style choice uses Stable Diffusion text-to-image and style prompts use IP-Adapter.",
+   "ref": "Course: 05 Generating a Styled Logo Poster",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M079",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are features of Huawei Cloud invoice OCR?",
+   "options": [
+    "It can recognize and classify several invoice types combined in a single image",
+    "It can take images from scanners or mobile phones",
+    "It can export location data to an Excel file for statistical analysis",
+    "It supports only VAT special invoices"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Invoice OCR handles many invoice types, including multiple invoices in one image, accepts several image sources and converts results to Excel. It is not limited to VAT special invoices.",
+   "ref": "Course: Chapter 3 Huawei Cloud EI - OCR API Services",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M080",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are features of Huawei Cloud ModelArts?",
+   "options": [
+    "Built-in models and algorithms to accelerate development",
+    "Model training that is limited to a single local GPU workstation",
+    "Device-edge-cloud deployment",
+    "A distributed cluster that cuts training time from weeks to minutes"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "ModelArts offers built-in models and algorithms, device-edge-cloud deployment and distributed cluster training that cuts training time from weeks to minutes. Training is not limited to one local workstation; it runs on cloud resources.",
+   "ref": "Course: Chapter 1.2 AI Overview - Huawei AI Solutions",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M081",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are features of the ModelArts IDE and development environment?",
+   "options": [
+    "Local IDE plus ModelArts plugins for remote development",
+    "A cloud development environment with AI compute resources and cloud storage",
+    "A development environment that can be saved as an image for training and inference",
+    "Development is possible only inside a web browser with no local IDE support"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "ModelArts lets you develop remotely from a local IDE with plugins and save the environment as an image; it does not restrict you to a browser.",
+   "ref": "Course: Chapter 4 Introduction to Huawei Cloud ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M082",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are in the requirement description of the intelligent body temperature monitoring system?",
+   "options": [
+    "The temperature measurement error must be no more than 0.3 degrees Celsius",
+    "Only thermal cameras are needed, with no visible light cameras",
+    "The location of all people must be identified and temperatures measured within 1 second",
+    "Thermal imaging cameras and common HD cameras are deployed in public places"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Both thermal imaging cameras and common HD cameras are required.",
+   "ref": "Course: Chapter 2 AI Application Integration Requirement Analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M083",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are included in the \"all-scenario\" part of Huawei's full-stack, all-scenario AI solutions?",
+   "options": [
+    "Application enablement",
+    "Consumer devices",
+    "Cloud",
+    "Edge computing"
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "All-scenario covers consumer devices, cloud, edge computing, and industrial IoT devices. Application enablement belongs to the full-stack side.",
+   "ref": "Course: Chapter 1.2 AI Overview - Huawei AI Solutions",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M084",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are inputs of the U-Net in Stable Diffusion?",
+   "options": [
+    "A noisy image",
+    "A time tag",
+    "Other condition variables",
+    "The final decoded pixel image"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "U-Net takes a noisy image, a time tag and condition variables, and outputs noise.",
+   "ref": "Course: 02 Stable Diffusion Basics",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M085",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are listed as challenges to operationalizing AI?",
+   "options": [
+    "AI bias",
+    "Poor explainability",
+    "Privacy issues",
+    "Overly complex development frameworks"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Explainability, bias, and privacy are listed as challenges, while frameworks are described as becoming easier to use.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M086",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are methods of cold start data collection?",
+   "options": [
+    "Collecting historical data offline",
+    "Obtaining network data with crawlers in compliance with laws and regulations",
+    "Purchasing data from third-party data companies",
+    "Collecting data from the service backend after release"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Backend collection after release is online data backflow.",
+   "ref": "Course: Chapter 7 AI Application Integration Product Testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M087",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are methods or techniques for using LLMs?",
+   "options": [
+    "Prompt",
+    "Chain-of-Thought",
+    "RAG",
+    "Agent",
+    "Gradient synchronization"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Prompts, CoT, RAG and agents are ways to use LLMs; gradient synchronization is a training concept.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M088",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are mid-level computer vision tasks?",
+   "options": [
+    "Segmentation",
+    "Classification",
+    "Detection",
+    "Sentiment analysis"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Sentiment analysis is an NLP task.",
+   "ref": "Course: Chapter 2 AI Application Integration Requirement Analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M089",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are ModelArts inference service types?",
+   "options": [
+    "Real-time service",
+    "Batch service",
+    "Edge service",
+    "Distributed training service"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Models can be deployed as real-time, batch or edge services; distributed training is part of the training platform, not an inference service type.",
+   "ref": "Course: Chapter 4 Introduction to Huawei Cloud ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M090",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are performance metrics for AI applications?",
+   "options": [
+    "QPS",
+    "ROUGE",
+    "FLOPs",
+    "F1 score"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "ROUGE and F1 are precision metrics; QPS and FLOPs measure performance.",
+   "ref": "Course: Chapter 7 AI Application Integration Product Testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M091",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are recommended when writing the text-to-image prompt used to choose a poster style?",
+   "options": [
+    "Define a simple solid-color background to highlight style elements.",
+    "Define a simple object for intuitive display.",
+    "Use a complex, crowded background to show more detail.",
+    "Describe many different objects in one prompt."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "shuffle": true,
+   "explanation": "Simple backgrounds and objects make the style easier to judge.",
+   "ref": "Course: 05 Generating a Styled Logo Poster",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M092",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are typical applications of AIGC image generation?",
+   "options": [
+    "Generating creative ad images based on product features",
+    "Designing maps of virtual worlds in game development",
+    "Generating storyboards and scenes in film and television production",
+    "Replacing network routing decisions in telecom backbones"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "AIGC image generation is used in advertising, games, e-commerce and film/TV. Routing is unrelated.",
+   "ref": "Course: 01 AI Painting Development and Applications",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M093",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are typical applications of analytical AI?",
+   "options": [
+    "Generating a complete copy from prompt text",
+    "Recommendation systems that mine associations between users and items",
+    "Text recognition from images",
+    "Facial recognition"
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Analytical AI classifies, predicts, and detects from data. Generating copy from a prompt is a generative AI application.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M094",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following are typical technologies of generative AI?",
+   "options": [
+    "Prompting",
+    "Transformer",
+    "Convolutional neural network (CNN)",
+    "Diffusion"
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Transformer, Diffusion, and Prompting are listed for generative AI. CNN is listed for analytical AI.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M095",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following belong to Card OCR in Huawei Cloud OCR?",
+   "options": [
+    "ID card recognition",
+    "Passport recognition",
+    "Bank card recognition",
+    "Electronic waybill recognition",
+    "Financial report recognition"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "ID cards, passports and bank cards are Card OCR. Electronic waybills and financial reports are Domain OCR.",
+   "ref": "Course: Chapter 3 Huawei Cloud EI - OCR API Services",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M096",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following contributed to the rapid progress of AI painting thanks to deep learning breakthroughs?",
+   "options": [
+    "Convolutional neural networks (CNNs)",
+    "Generative adversarial networks (GANs)",
+    "Vector graphics",
+    "Basic image synthesis"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "shuffle": true,
+   "explanation": "CNNs and GANs were the deep learning breakthroughs; vector graphics and basic image synthesis are early traditional techniques.",
+   "ref": "Course: 01 AI Painting Development and Applications",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M097",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following function modules does ModelArts provide?",
+   "options": [
+    "ExeML",
+    "Data management",
+    "Inference platform",
+    "AI Gallery",
+    "Relational database hosting"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "ModelArts covers ExeML, data management, development environment, training, inference and AI Gallery; database hosting is not one of its modules.",
+   "ref": "Course: Chapter 4 Introduction to Huawei Cloud ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M098",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following statements about AI application development compared with conventional software development are true?",
+   "options": [
+    "The development phase includes preparing data and training and tuning models",
+    "Product design is skipped because the model replaces it",
+    "Maintenance pays special attention to data and models",
+    "Testing covers both systems and models"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "AI development has no step that skips design; it adds data and model work to development, testing, and maintenance.",
+   "ref": "Course: Chapter 2 AI Application Integration Requirement Analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M099",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following statements about ControlNet are true?",
+   "options": [
+    "It is a neural network that controls pre-trained image diffusion models such as Stable Diffusion.",
+    "It lets users input an adjustment image to control image generation.",
+    "It guides diffusion models in converting text to images.",
+    "It is an independent generator that does not need a diffusion model."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "ControlNet adds guidance to an existing diffusion model.",
+   "ref": "Course: 04 ControlNet",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M100",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following statements about data analysis and understanding are true?",
+   "options": [
+    "Sample distribution analysis checks whether the dataset covers comprehensive data.",
+    "Negative sample analysis studies samples with poor test performance to find factors for optimizing the model.",
+    "Hard samples include samples that people can identify but AI finds difficult.",
+    "Hard samples are samples from classes the model has never learned."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Never-learned classes are samples of unknown classes, a separate category from hard samples.",
+   "ref": "Course: Chapter 7 AI Application Integration Product Testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M101",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following statements about depth-type ControlNet models are true?",
+   "options": [
+    "They restrict image content based on the distance between elements and the lens.",
+    "NormalMap stores surface normal information in the RGB channels, corresponding to the X, Y and Z axes.",
+    "A normal map reflects light and shadow distribution without changing the object structure.",
+    "Canny and MLSD belong to this category."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Canny and MLSD are contour models; Depth and NormalMap are depth models.",
+   "ref": "Course: 04 ControlNet",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M102",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following statements about diffusion models are true?",
+   "options": [
+    "Forward diffusion is usually predefined and follows a specified path.",
+    "Reverse diffusion usually requires a trained deep neural network.",
+    "During inference, the input is random noise that follows a Gaussian distribution.",
+    "During inference, the input is a clean, fully denoised image."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Inference starts from Gaussian noise, not from a clean image.",
+   "ref": "Course: 02 Stable Diffusion Basics",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M103",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following statements about distributed training compared with traditional single-device training are correct?",
+   "options": [
+    "It uses multiple computing devices with scalable capacity",
+    "It significantly accelerates training of large-scale models through parallel computing",
+    "It requires data to be synchronized between devices, causing high transmission overhead",
+    "It minimizes data transmission overhead because all data stays on one device"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "Distributed training scales across devices but incurs synchronization overhead; keeping data on one device describes traditional training.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M104",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following statements about foundation models are true?",
+   "options": [
+    "They must be trained from scratch separately for every downstream task",
+    "They are pre-trained on broad, diverse datasets",
+    "They are large-scale deep learning models with billions or even trillions of parameters",
+    "They can be adapted to downstream tasks through zero-shot or few-shot learning"
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Foundation models are pre-trained once and then adapted, so retraining from scratch for each task is not required.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M105",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following statements about future trends of foundation models are true?",
+   "options": [
+    "CV and NLP models are expected to converge into multimodal models with a unified architecture",
+    "Model sizes have stopped growing because they already exceed human brain neuron connections",
+    "Industry-tailored models can be obtained by further training general models on industry data",
+    "Some models have reached 500 billion parameters and are still growing"
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "Models are approaching or surpassing the number of neuron connections in the human brain yet are still growing, so the last option is false.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M106",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following statements about how AI changes content creation are true?",
+   "options": [
+    "AI can provide design ideas and generate materials for human creators.",
+    "AI can combine steps such as sketch drawing and material collection into one.",
+    "AI significantly shortens the creation period.",
+    "AI requires more manual steps than the traditional creation process."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "AI merges steps and speeds up creation; it does not add manual steps.",
+   "ref": "Course: 01 AI Painting Development and Applications",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M107",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following statements about Huawei Cloud HiLens are true?",
+   "options": [
+    "It is a multimodal AI application development platform with device-cloud synergy",
+    "HiLens Studio serves as its development environment",
+    "It supports both online and offline deployment",
+    "It can only process text data"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "HiLens handles video, image, speech, and IR data, so it is not limited to text.",
+   "ref": "Course: Chapter 1.2 AI Overview - Huawei AI Solutions",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M108",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following statements about IP-Adapter are true?",
+   "options": [
+    "It works with the diffusion model to control the style of generated images.",
+    "It can capture the style and theme of a reference image.",
+    "The IP-Adapter node can analyze facial features in an image to generate another image with similar facial features.",
+    "It can generate images independently without a diffusion model."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "shuffle": true,
+   "explanation": "IP-Adapter is an add-on to a diffusion model, not a standalone generator.",
+   "ref": "Course: 03 IP-Adapter",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M109",
+   "source": "material",
+   "also_in": [],
+   "type": "multi",
+   "points": 4,
+   "question": "Which of the following steps are part of the general OCR recognition process?",
+   "options": [
+    "Identifying the character area",
+    "Dividing the area into individual characters",
+    "Classifying and recognizing the characters",
+    "Post-processing and correcting errors",
+    "Synthesizing speech from the recognized text"
+   ],
+   "answer": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "shuffle": true,
+   "explanation": "OCR locates the text area, splits characters, classifies them and then post-processes errors; speech synthesis is a different capability.",
+   "ref": "Course: Chapter 3 Huawei Cloud EI - OCR API Services",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M110",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "A foundation model can deliver good performance on many tasks, such as NLP, image recognition and speech recognition, without task-specific retraining.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "Generalization across tasks is a defining trait of foundation models.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M111",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "An OCR package purchased in one Huawei Cloud region can also be used in other regions.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "Packages are region-specific; for example an AP-Bangkok package is valid only in AP-Bangkok.",
+   "ref": "Course: Chapter 3 Huawei Cloud EI - OCR API Services",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M112",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "Analytical AI generates new data samples by learning how data is generated.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "That describes generative AI; analytical AI learns the data distribution to classify, predict, group, and detect exceptions.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M113",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "Ascend is Huawei's unified AI training and inference framework.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "Ascend is a series of AI IPs and chips; the unified training and inference framework is MindSpore.",
+   "ref": "Course: Chapter 1.2 AI Overview - Huawei AI Solutions",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M114",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "Bias in an AI system comes from the data it is trained on.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "Biased training data leads to biased outputs that reflect social inequality.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M115",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "Compared with dedicated AI chips, GPUs have a simpler architecture and more advanced capabilities.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "It is the opposite: GPUs are more versatile, while dedicated AI chips have a simpler architecture and more advanced capabilities.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M116",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "Deep learning is a superset of machine learning that includes machine learning as one of its methods.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "Deep learning is a subset of machine learning, not a superset.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M117",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "Early AI painting applications relied mainly on generative adversarial networks.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "Early applications used traditional computer graphics; GANs were proposed in 2014.",
+   "ref": "Course: 01 AI Painting Development and Applications",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M118",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "Federated learning requires all data to be pooled in a centralized location before models can be trained.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "Federated learning trains models without pooling data centrally.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M119",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "FPS measures the number of requests an AI application API responds to per second.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "That is QPS; FPS is the rate at which frames are captured or displayed.",
+   "ref": "Course: Chapter 7 AI Application Integration Product Testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M120",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "Huawei Cloud e-waybill OCR can recognize multiple waybills concurrently.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "The e-waybill OCR extracts main information and supports recognizing several waybills at the same time.",
+   "ref": "Course: Chapter 3 Huawei Cloud EI - OCR API Services",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M121",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "Huawei Cloud Pangu models require each scenario to be developed separately in silos, with no knowledge shared across scenarios.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "Pangu models are pre-trained and generalize across scenarios, replacing siloed AI development.",
+   "ref": "Course: Chapter 1.2 AI Overview - Huawei AI Solutions",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M122",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "In 2012, researchers trained a deep learning model on a large number of cat face images, and the model could generate blurred cat face images.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "This was an early milestone of deep-learning-based image generation.",
+   "ref": "Course: 01 AI Painting Development and Applications",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M123",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "In AI Gallery, AI experts and education institutions can provide AI content such as courses and papers.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "AI Gallery connects supply and demand; education providers supply AI content, enterprises and developers supply assets and use cases.",
+   "ref": "Course: Chapter 4 Introduction to Huawei Cloud ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M124",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "In computer vision, classification locates and identifies the objects in an image.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "Classification determines the type of objects; detection locates and identifies them.",
+   "ref": "Course: Chapter 2 AI Application Integration Requirement Analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M125",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "In data parallelism, the total batch size equals the number of AI chips multiplied by the batch size on each chip.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "Each chip processes its own batch, so the totals multiply.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M126",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "In diffusion model inference, predicting the noise is easier than directly predicting the denoised image.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "This is why the model predicts and removes noise step by step.",
+   "ref": "Course: 02 Stable Diffusion Basics",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M127",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "In facial recognition scenarios, constraints such as no masks and looking straight ahead guide users to take high-quality images and improve the recognition rate.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "Constraints based on feature factors improve input quality.",
+   "ref": "Course: Chapter 7 AI Application Integration Product Testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M128",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "In forward diffusion, the amount of noise added at each step is learned by the model during training.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "Forward diffusion is usually fixed; the noise per step follows a predefined noise schedule.",
+   "ref": "Course: 02 Stable Diffusion Basics",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M129",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "In Huawei's full-stack AI solutions, \"full-stack\" covers IPs and chips, chip enablement, frameworks, and application enablement.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "These four layers make up the full stack.",
+   "ref": "Course: Chapter 1.2 AI Overview - Huawei AI Solutions",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M130",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "In IP-Adapter, the image feature cross-attention layer works in parallel with the text feature cross-attention layer.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "This decoupled design lets image and text features be handled separately.",
+   "ref": "Course: 03 IP-Adapter",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M131",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "In the ModelArts model repository, memory for inference specifications is allocated with a granularity of 1 GB.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "The memory granularity is 1 MB, while CPU, GPU and Ascend 310 can be set in steps of 0.01.",
+   "ref": "Course: Chapter 4 Introduction to Huawei Cloud ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M132",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "In the requirement analysis process, feasibility analysis is performed before the service problem is abstracted into an AI technical problem.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "Problem abstraction comes first; feasibility analysis then checks data, algorithms, precision, and cost.",
+   "ref": "Course: Chapter 2 AI Application Integration Requirement Analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M133",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "In the temperature monitoring example, no dataset is needed to train the face detection model.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "Mature face detection algorithms are available from suppliers and open-source libraries, so no training dataset is needed.",
+   "ref": "Course: Chapter 2 AI Application Integration Requirement Analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M134",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "IP-Adapter and ControlNet cannot be used at the same time when generating the poster.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "The practice combines Stable Diffusion, IP-Adapter and ControlNet.",
+   "ref": "Course: 05 Generating a Styled Logo Poster",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M135",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "IP-Adapter can generate images independently, without a diffusion model.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "It works with a diffusion model such as Stable Diffusion to control style.",
+   "ref": "Course: 03 IP-Adapter",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M136",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "L2 scenario-specific models are obtained by fine-tuning domain-specific models with manually labeled samples.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "L2 adapts domain-specific models to specific tasks and can also be enhanced with prompt engineering, CoT, agents and RAG.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M137",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "Machine learning is the core of AI and the fundamental way to make computers intelligent.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "ML is described as the core of AI.",
+   "ref": "Course: Chapter 1.1 A Brief Introduction to AI",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M138",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "ModelArts CodeLab requires users to buy GPU compute power before they can run a notebook.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "CodeLab provides free compute power and serverless instance management with automatic resource reclamation.",
+   "ref": "Course: Chapter 4 Introduction to Huawei Cloud ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M139",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "ModelArts is a one-stop AI development platform that covers data preprocessing, training and model deployment on devices, edge devices and the cloud.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "This is the platform's core positioning.",
+   "ref": "Course: Chapter 4 Introduction to Huawei Cloud ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M140",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "ModelArts supports GPU and Ascend dual-stack AI computing power for training.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "The training platform runs on GPU and Ascend dual-stack compute and manages clusters of up to 10,000 nodes.",
+   "ref": "Course: Chapter 4 Introduction to Huawei Cloud ModelArts",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M141",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "NPUs can be more energy-efficient than GPUs for specific neural network tasks.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "NPUs use a massively parallel architecture inspired by the brain, which makes them more energy-efficient for such tasks.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M142",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "OCR can recognize both printed and handwritten characters.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "The OCR process described covers both printed and handwritten text.",
+   "ref": "Course: Chapter 3 Huawei Cloud EI - OCR API Services",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M143",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "OpenPose records details such as clothing and hairstyle of a person to restore the image.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "OpenPose ignores clothing, hairstyle and background and captures posture.",
+   "ref": "Course: 04 ControlNet",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M144",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "Problem abstraction in requirement analysis converts service problems into AI technical problems through modeling and abstraction.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "This is the definition of the problem abstraction step.",
+   "ref": "Course: Chapter 2 AI Application Integration Requirement Analysis",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M145",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "Stable Diffusion is a text-conditioned latent diffusion model.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "It works in latent space and is conditioned on text.",
+   "ref": "Course: 02 Stable Diffusion Basics",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M146",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "Tensor parallelism places groups of consecutive layers on different AI chips.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "That describes pipeline parallelism; tensor parallelism splits individual layers across chips.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M147",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "The Canny model is derived from the edge detection algorithm in image processing.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "Canny extracts edge features of the source image to keep its layout.",
+   "ref": "Course: 04 ControlNet",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M148",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "The dataset building process includes data collection, data cleansing, and data analysis and understanding.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "These are the three stages of data construction.",
+   "ref": "Course: Chapter 7 AI Application Integration Product Testing",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M149",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "The Model Context Protocol (MCP) was proposed by Google in 2022.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "MCP is an open protocol proposed by Anthropic in 2024.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M150",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "When defining the contours of the poster, a contour image is generated by a preprocessing model.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "The preprocessing model produces the contour image, which ControlNet then uses.",
+   "ref": "Course: 05 Generating a Styled Logo Poster",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M151",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "With auto parallelism in MindSpore, developers must still split model parameters manually.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    1
+   ],
+   "shuffle": false,
+   "explanation": "Auto parallelism removes manual parameter splitting; manual splitting is what hybrid parallelism needs in PyTorch.",
+   "ref": "Course: Chapter 5 An Introduction to AI Foundation Models and LLMs",
+   "note": "",
+   "outside_outline": false,
+   "disputed": false
+  },
+  {
+   "id": "M152",
+   "source": "material",
+   "also_in": [],
+   "type": "tf",
+   "points": 3,
+   "question": "With OptVerse AI Solver, Tianjin Port reduced the time needed to develop a plan from 24 hours to 10 minutes.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": [
+    0
+   ],
+   "shuffle": false,
+   "explanation": "This is the stated outcome of the intelligent planning platform.",
+   "ref": "Course: Chapter 1.2 AI Overview - Huawei AI Solutions",
    "note": "",
    "outside_outline": false,
    "disputed": false

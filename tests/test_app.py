@@ -147,6 +147,16 @@ def test_explanations_never_name_option_letters_on_shuffled_questions():
     assert not [q["id"] for q in BANK.values() if q["shuffle"] and letter_ref.search(q["explanation"])]
 
 
+def test_course_material_questions_name_their_chapter_and_are_not_official():
+    import logic as L
+    course = [q for q in BANK.values() if q["source"] == "material"]
+    assert len(course) == SOURCES["material"]["count"] >= 150
+    assert {q["type"] for q in course} == {"single", "multi", "tf"}
+    assert all(q["ref"].startswith("Course: ") and q["explanation"].strip() for q in course)
+    assert all(len(q["answer"]) < len(q["options"]) for q in course if q["type"] == "multi")
+    assert "material" not in L.OFFICIAL_SOURCES
+
+
 def test_official_huawei_section_totals_100_points():
     assert sum(q["points"] for q in BANK.values() if q["source"] == "huawei") == 100
 

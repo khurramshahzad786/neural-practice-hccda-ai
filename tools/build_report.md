@@ -1,8 +1,8 @@
 # Build report
 
-- Records per source: Huawei Practice Exam 905, Online Practice Portal 108, Scribd Practice Set 80, HCCDA-AI Preparation Guide 40, CSDN Community Question Bank 45, Teacher Practice Set 30
-- Question groups after de-duplication: 291
-- Unique questions in bank: 291
+- Records per source: Huawei Practice Exam 905, Online Practice Portal 108, Scribd Practice Set 80, HCCDA-AI Preparation Guide 40, CSDN Community Question Bank 45, Teacher Practice Set 30, Huawei Course Material 152
+- Question groups after de-duplication: 443
+- Unique questions in bank: 443
 - Answer conflicts inside a source (majority vote used): 0
 - Cross-source disagreements (most trusted source used): 1
 - Unresolved (excluded): 0
